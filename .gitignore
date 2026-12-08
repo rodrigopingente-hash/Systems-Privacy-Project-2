@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# IDEs
+.idea/
+.vscode/
+
+# Operating systems
+.DS_Store
+Thumbs.db
+
+# Experimental captures
+*.pcap
+*.pcapng
+shadow.data/
+
+# Private keys and credentials
+*.key
+*.pem
+.env
+**/keys/
+**/control_auth_cookie
+**/secret_id_key
+**/secret_onion_key*
+**/ed25519_master_id_secret_key
+**/ed25519_signing_secret_key
+
+# LaTeX generated files
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz
