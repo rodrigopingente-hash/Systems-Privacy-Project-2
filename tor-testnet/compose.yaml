@@ -1,0 +1,51 @@
+services:
+  da1:
+    image: testing-tor:latest
+    container_name: da1
+    command: ["sudo", "-u", "debian-tor", "tor", "-f", "/etc/tor/torrc", "--DataDirectory", "/var/lib/tor/.tor"]
+    volumes:
+      - ./config/da1.torrc:/etc/tor/torrc:ro
+      - da1-data:/var/lib/tor/.tor
+    networks:
+      testing-tor:
+        ipv4_address: 10.5.1.10
+
+  da2:
+    image: testing-tor:latest
+    container_name: da2
+    command: ["sudo", "-u", "debian-tor", "tor", "-f", "/etc/tor/torrc", "--DataDirectory", "/var/lib/tor/.tor"]
+    volumes:
+      - ./config/da2.torrc:/etc/tor/torrc:ro
+      - da2-data:/var/lib/tor/.tor
+    networks:
+      testing-tor:
+        ipv4_address: 10.5.1.11
+
+  da3:
+    image: testing-tor:latest
+    container_name: da3
+    command: ["sudo", "-u", "debian-tor", "tor", "-f", "/etc/tor/torrc", "--DataDirectory", "/var/lib/tor/.tor"]
+    volumes:
+      - ./config/da3.torrc:/etc/tor/torrc:ro
+      - da3-data:/var/lib/tor/.tor
+    networks:
+      testing-tor:
+        ipv4_address: 10.5.1.12
+
+networks:
+  testing-tor:
+    external: true
+    name: testing-tor
+
+volumes:
+  da1-data:
+    external: true
+    name: testing-tor-da1-data
+
+  da2-data:
+    external: true
+    name: testing-tor-da2-data
+
+  da3-data:
+    external: true
+    name: testing-tor-da3-data
