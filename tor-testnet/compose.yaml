@@ -65,6 +65,13 @@ services:
       testing-tor:
         ipv4_address: 10.5.1.30
 
+  webserver:
+    image: nginx@sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3
+    container_name: webserver
+    networks:
+      testing-tor:
+        ipv4_address: 10.5.1.50
+
 networks:
   testing-tor:
     external: true
