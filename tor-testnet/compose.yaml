@@ -32,6 +32,39 @@ services:
       testing-tor:
         ipv4_address: 10.5.1.12
 
+  guard1:
+    image: testing-tor:latest
+    container_name: guard1
+    command: ["sudo", "-u", "debian-tor", "tor", "-f", "/etc/tor/torrc", "--DataDirectory", "/var/lib/tor/.tor"]
+    volumes:
+      - ./config/guard1.torrc:/etc/tor/torrc:ro
+      - guard1-data:/var/lib/tor/.tor
+    networks:
+      testing-tor:
+        ipv4_address: 10.5.1.20
+
+  middle1:
+    image: testing-tor:latest
+    container_name: middle1
+    command: ["sudo", "-u", "debian-tor", "tor", "-f", "/etc/tor/torrc", "--DataDirectory", "/var/lib/tor/.tor"]
+    volumes:
+      - ./config/middle1.torrc:/etc/tor/torrc:ro
+      - middle1-data:/var/lib/tor/.tor
+    networks:
+      testing-tor:
+        ipv4_address: 10.5.1.21
+
+  exit1:
+    image: testing-tor:latest
+    container_name: exit1
+    command: ["sudo", "-u", "debian-tor", "tor", "-f", "/etc/tor/torrc", "--DataDirectory", "/var/lib/tor/.tor"]
+    volumes:
+      - ./config/exit1.torrc:/etc/tor/torrc:ro
+      - exit1-data:/var/lib/tor/.tor
+    networks:
+      testing-tor:
+        ipv4_address: 10.5.1.30
+
 networks:
   testing-tor:
     external: true
@@ -49,3 +82,15 @@ volumes:
   da3-data:
     external: true
     name: testing-tor-da3-data
+
+  guard1-data:
+    external: true
+    name: testing-tor-guard1-data
+
+  middle1-data:
+    external: true
+    name: testing-tor-middle1-data
+
+  exit1-data:
+    external: true
+    name: testing-tor-exit1-data
