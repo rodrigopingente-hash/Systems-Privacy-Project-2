@@ -1,0 +1,101 @@
+﻿[
+    {
+        "Name": "testing-tor",
+        "Id": "47b9b142ce9fa20b45679b2c4eea9dee96b35c6624769b0d039b4ff2be56758c",
+        "Created": "2026-12-08T16:47:08.919736701Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": {},
+            "Config": [
+                {
+                    "Subnet": "10.5.0.0/16",
+                    "Gateway": "10.5.0.1"
+                }
+            ]
+        },
+        "Internal": true,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {
+            "com.docker.network.enable_ipv4": "true",
+            "com.docker.network.enable_ipv6": "false"
+        },
+        "Labels": {},
+        "Containers": {
+            "021bea153dc05843773e4713ffed158e1645739fc8eed119c9421786eda07533": {
+                "Name": "client1",
+                "EndpointID": "986470724e695ba5ca5347e01a1379e69c30e2819eef7f7a1a88dfb0df215252",
+                "MacAddress": "92:57:38:84:4d:9c",
+                "IPv4Address": "10.5.1.60/16",
+                "IPv6Address": ""
+            },
+            "0a0be6cb62e7d4274136f956b13cf79a922b490a2b2ac82346e5f1028b929f06": {
+                "Name": "da3",
+                "EndpointID": "a7798213baa2636e2004723414914406c96b5eaff713ec40cf1155847d9ffc58",
+                "MacAddress": "26:69:22:5c:9b:57",
+                "IPv4Address": "10.5.1.12/16",
+                "IPv6Address": ""
+            },
+            "501babd03bd4a74042100e79f159795ac97e8e40d0088664c2eda3054b627b17": {
+                "Name": "da2",
+                "EndpointID": "16abafe46c54416560de8b8ad0fd5c8deed8a8659f0cf081faeb67172e29c119",
+                "MacAddress": "4a:23:5d:5e:64:d0",
+                "IPv4Address": "10.5.1.11/16",
+                "IPv6Address": ""
+            },
+            "5a003a5485c6c8b18faaaaaf8d7a1085ab5f2e09748ff79ec246e39ed7f2e56b": {
+                "Name": "middle1",
+                "EndpointID": "deace67e57ffdd00886b52f7a6283bab285ce7cdd1e6b7c66e7ee04235b321e2",
+                "MacAddress": "62:91:7d:6b:1f:1a",
+                "IPv4Address": "10.5.1.21/16",
+                "IPv6Address": ""
+            },
+            "96b3a3dae32a35c4977f6dca15a324a3a7131465032f7f39d31d9c1eed9ff37e": {
+                "Name": "exit1",
+                "EndpointID": "e263f41bb8226fc1880b4841054be5a9bbb4d1e799595855e07e028125bf166c",
+                "MacAddress": "de:56:e0:e8:c4:3d",
+                "IPv4Address": "10.5.1.30/16",
+                "IPv6Address": ""
+            },
+            "a730605b6b7df32e773ce2cb181fe49a379202e4e0d9dbeb9cdeaffdb322b0d0": {
+                "Name": "da1",
+                "EndpointID": "d0b2456cd0467d17ce40fe747078f4b49a3d61b6022cceb86423a901073b82be",
+                "MacAddress": "a2:0c:ab:7e:eb:79",
+                "IPv4Address": "10.5.1.10/16",
+                "IPv6Address": ""
+            },
+            "cf416d5e50a468f62bfad3c49f14a91d65d679cd7822499ed787a5bad8cb30ef": {
+                "Name": "webserver",
+                "EndpointID": "d4fa7e71c8775670c04c830b8c4105b87072e27b831ee143758060831d455d7d",
+                "MacAddress": "1e:0a:3f:d9:e1:0d",
+                "IPv4Address": "10.5.1.50/16",
+                "IPv6Address": ""
+            },
+            "e401eaf77a63542f99da471119defe2b85e016f8c98b858393a0c5346f6f6a8b": {
+                "Name": "guard1",
+                "EndpointID": "2e9c38db5b28e3967646a63922143ddaca79dea026001a6446c4c63ef31f8744",
+                "MacAddress": "aa:54:06:b5:6f:92",
+                "IPv4Address": "10.5.1.20/16",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "10.5.0.0/16": {
+                        "IPsInUse": 11,
+                        "DynamicIPsAvailable": 65525
+                    }
+                }
+            }
+        }
+    }
+]

@@ -72,6 +72,17 @@ services:
       testing-tor:
         ipv4_address: 10.5.1.50
 
+  client1:
+    image: testing-tor:latest
+    container_name: client1
+    command: ["sudo", "-u", "debian-tor", "tor", "-f", "/etc/tor/torrc", "--DataDirectory", "/var/lib/tor/.tor"]
+    volumes:
+      - ./config/client1.torrc:/etc/tor/torrc:ro
+      - client1-data:/var/lib/tor/.tor
+    networks:
+      testing-tor:
+        ipv4_address: 10.5.1.60
+
 networks:
   testing-tor:
     external: true
@@ -101,3 +112,7 @@ volumes:
   exit1-data:
     external: true
     name: testing-tor-exit1-data
+
+  client1-data:
+    external: true
+    name: testing-tor-client1-data

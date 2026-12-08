@@ -1,0 +1,9 @@
+﻿NAME        IMAGE                                                                           COMMAND                  SERVICE     CREATED          STATUS          PORTS
+client1     testing-tor:latest                                                              "sudo -u debian-tor ÔÇª"   client1     14 minutes ago   Up 14 minutes   
+da1         testing-tor:latest                                                              "sudo -u debian-tor ÔÇª"   da1         45 minutes ago   Up 45 minutes   
+da2         testing-tor:latest                                                              "sudo -u debian-tor ÔÇª"   da2         45 minutes ago   Up 45 minutes   
+da3         testing-tor:latest                                                              "sudo -u debian-tor ÔÇª"   da3         45 minutes ago   Up 45 minutes   
+exit1       testing-tor:latest                                                              "sudo -u debian-tor ÔÇª"   exit1       32 minutes ago   Up 32 minutes   
+guard1      testing-tor:latest                                                              "sudo -u debian-tor ÔÇª"   guard1      32 minutes ago   Up 32 minutes   
+middle1     testing-tor:latest                                                              "sudo -u debian-tor ÔÇª"   middle1     32 minutes ago   Up 32 minutes   
+webserver   nginx@sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3   "/docker-entrypoint.ÔÇª"   webserver   23 minutes ago   Up 23 minutes   80/tcp
