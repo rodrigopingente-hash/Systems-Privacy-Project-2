@@ -1,0 +1,1274 @@
+﻿repro-guard1     | Dec 08 19:01:35.740 [notice] Tor 0.4.9.18 running on Linux with Libevent 2.1.13-stable, OpenSSL 3.5.10, Zlib 1.3.1, Liblzma 5.8.1, Libzstd 1.5.7 and Glibc 2.41 as libc.
+repro-middle1    | Dec 08 19:01:36.047 [notice] Tor 0.4.9.18 running on Linux with Libevent 2.1.13-stable, OpenSSL 3.5.10, Zlib 1.3.1, Liblzma 5.8.1, Libzstd 1.5.7 and Glibc 2.41 as libc.
+repro-exit1      | Dec 08 19:01:35.877 [notice] Tor 0.4.9.18 running on Linux with Libevent 2.1.13-stable, OpenSSL 3.5.10, Zlib 1.3.1, Liblzma 5.8.1, Libzstd 1.5.7 and Glibc 2.41 as libc.
+repro-middle1    | Dec 08 19:01:36.047 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+repro-da2        | Dec 08 19:01:36.369 [notice] Tor 0.4.9.18 running on Linux with Libevent 2.1.13-stable, OpenSSL 3.5.10, Zlib 1.3.1, Liblzma 5.8.1, Libzstd 1.5.7 and Glibc 2.41 as libc.
+repro-middle1    | Dec 08 19:01:36.050 [notice] Read configuration file "/etc/tor/torrc".
+repro-da2        | Dec 08 19:01:36.369 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+repro-da1        | Dec 08 19:01:36.194 [notice] Tor 0.4.9.18 running on Linux with Libevent 2.1.13-stable, OpenSSL 3.5.10, Zlib 1.3.1, Liblzma 5.8.1, Libzstd 1.5.7 and Glibc 2.41 as libc.
+repro-da2        | Dec 08 19:01:36.372 [notice] Read configuration file "/etc/tor/torrc".
+repro-middle1    | Dec 08 19:01:36.050 [notice] Based on detected system memory, MaxMemInQueues is set to 6282 MB. You can override this by setting MaxMemInQueues by hand.
+repro-da1        | Dec 08 19:01:36.194 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+repro-da3        | Dec 08 19:01:35.450 [notice] Tor 0.4.9.18 running on Linux with Libevent 2.1.13-stable, OpenSSL 3.5.10, Zlib 1.3.1, Liblzma 5.8.1, Libzstd 1.5.7 and Glibc 2.41 as libc.
+repro-da1        | Dec 08 19:01:36.198 [notice] Read configuration file "/etc/tor/torrc".
+repro-da1        | Dec 08 19:01:36.198 [notice] Based on detected system memory, MaxMemInQueues is set to 6282 MB. You can override this by setting MaxMemInQueues by hand.
+repro-da3        | Dec 08 19:01:35.450 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+repro-exit1      | Dec 08 19:01:35.877 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+repro-da3        | Dec 08 19:01:35.453 [notice] Read configuration file "/etc/tor/torrc".
+repro-da3        | Dec 08 19:01:35.454 [notice] Based on detected system memory, MaxMemInQueues is set to 6282 MB. You can override this by setting MaxMemInQueues by hand.
+repro-middle1    | Dec 08 19:01:36.050 [warn] You have used DirAuthority or AlternateDirAuthority to specify alternate directory authorities in your configuration. This is potentially dangerous: it can make you look different from all other Tor users, and hurt your anonymity. Even if you've specified the same authorities as Tor uses by default, the defaults could change in the future. Be sure you know what you're doing.
+repro-exit1      | Dec 08 19:01:35.880 [notice] Read configuration file "/etc/tor/torrc".
+repro-webserver  | /docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration
+repro-exit1      | Dec 08 19:01:35.881 [notice] Based on detected system memory, MaxMemInQueues is set to 6282 MB. You can override this by setting MaxMemInQueues by hand.
+repro-client1    | Dec 08 19:01:35.593 [notice] Tor 0.4.9.18 running on Linux with Libevent 2.1.13-stable, OpenSSL 3.5.10, Zlib 1.3.1, Liblzma 5.8.1, Libzstd 1.5.7 and Glibc 2.41 as libc.
+repro-webserver  | /docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
+repro-da2        | Dec 08 19:01:36.374 [notice] Based on detected system memory, MaxMemInQueues is set to 6282 MB. You can override this by setting MaxMemInQueues by hand.
+repro-guard1     | Dec 08 19:01:35.740 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+repro-webserver  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/10-listen-on-ipv6-by-default.sh
+repro-da1        | Dec 08 19:01:36.198 [notice] By default, Tor does not run as an exit relay. If you want to be an exit relay, set ExitRelay to 1. To suppress this message in the future, set ExitRelay to 0.
+repro-exit1      | Dec 08 19:01:35.881 [warn] You have used DirAuthority or AlternateDirAuthority to specify alternate directory authorities in your configuration. This is potentially dangerous: it can make you look different from all other Tor users, and hurt your anonymity. Even if you've specified the same authorities as Tor uses by default, the defaults could change in the future. Be sure you know what you're doing.
+repro-da3        | Dec 08 19:01:35.454 [notice] By default, Tor does not run as an exit relay. If you want to be an exit relay, set ExitRelay to 1. To suppress this message in the future, set ExitRelay to 0.
+repro-client1    | Dec 08 19:01:35.594 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+repro-da3        | Dec 08 19:01:35.454 [warn] You have used DirAuthority or AlternateDirAuthority to specify alternate directory authorities in your configuration. This is potentially dangerous: it can make you look different from all other Tor users, and hurt your anonymity. Even if you've specified the same authorities as Tor uses by default, the defaults could change in the future. Be sure you know what you're doing.
+repro-client1    | Dec 08 19:01:35.597 [notice] Read configuration file "/etc/tor/torrc".
+repro-da3        | Dec 08 19:01:35.454 [warn] TestingTorNetwork is set. This will make your node almost unusable in the public Tor network, and is therefore only advised if you are building a testing Tor network!
+repro-da2        | Dec 08 19:01:36.374 [notice] By default, Tor does not run as an exit relay. If you want to be an exit relay, set ExitRelay to 1. To suppress this message in the future, set ExitRelay to 0.
+repro-webserver  | 10-listen-on-ipv6-by-default.sh: info: Getting the checksum of /etc/nginx/conf.d/default.conf
+repro-da1        | Dec 08 19:01:36.198 [warn] You have used DirAuthority or AlternateDirAuthority to specify alternate directory authorities in your configuration. This is potentially dangerous: it can make you look different from all other Tor users, and hurt your anonymity. Even if you've specified the same authorities as Tor uses by default, the defaults could change in the future. Be sure you know what you're doing.
+repro-da1        | Dec 08 19:01:36.198 [warn] TestingTorNetwork is set. This will make your node almost unusable in the public Tor network, and is therefore only advised if you are building a testing Tor network!
+repro-da1        | Dec 08 19:01:36.199 [notice] Opening Control listener on 127.0.0.1:9051
+repro-middle1    | Dec 08 19:01:36.051 [warn] TestingTorNetwork is set. This will make your node almost unusable in the public Tor network, and is therefore only advised if you are building a testing Tor network!
+repro-exit1      | Dec 08 19:01:35.881 [warn] TestingTorNetwork is set. This will make your node almost unusable in the public Tor network, and is therefore only advised if you are building a testing Tor network!
+repro-middle1    | Dec 08 19:01:36.051 [notice] Opening Control listener on 127.0.0.1:9051
+repro-middle1    | Dec 08 19:01:36.051 [notice] Opened Control listener connection (ready) on 127.0.0.1:9051
+repro-exit1      | Dec 08 19:01:35.881 [notice] Opening Control listener on 127.0.0.1:9051
+repro-webserver  | 10-listen-on-ipv6-by-default.sh: info: Enabled listen on IPv6 in /etc/nginx/conf.d/default.conf
+repro-da3        | Dec 08 19:01:35.454 [notice] Opening Control listener on 127.0.0.1:9051
+repro-da3        | Dec 08 19:01:35.454 [notice] Opened Control listener connection (ready) on 127.0.0.1:9051
+repro-guard1     | Dec 08 19:01:35.743 [notice] Read configuration file "/etc/tor/torrc".
+repro-da2        | Dec 08 19:01:36.374 [warn] You have used DirAuthority or AlternateDirAuthority to specify alternate directory authorities in your configuration. This is potentially dangerous: it can make you look different from all other Tor users, and hurt your anonymity. Even if you've specified the same authorities as Tor uses by default, the defaults could change in the future. Be sure you know what you're doing.
+repro-guard1     | Dec 08 19:01:35.745 [notice] Based on detected system memory, MaxMemInQueues is set to 6282 MB. You can override this by setting MaxMemInQueues by hand.
+repro-da2        | Dec 08 19:01:36.374 [warn] TestingTorNetwork is set. This will make your node almost unusable in the public Tor network, and is therefore only advised if you are building a testing Tor network!
+repro-client1    | Dec 08 19:01:35.598 [warn] You have used DirAuthority or AlternateDirAuthority to specify alternate directory authorities in your configuration. This is potentially dangerous: it can make you look different from all other Tor users, and hurt your anonymity. Even if you've specified the same authorities as Tor uses by default, the defaults could change in the future. Be sure you know what you're doing.
+repro-webserver  | /docker-entrypoint.sh: Sourcing /docker-entrypoint.d/15-local-resolvers.envsh
+repro-client1    | Dec 08 19:01:35.598 [warn] TestingTorNetwork is set. This will make your node almost unusable in the public Tor network, and is therefore only advised if you are building a testing Tor network!
+repro-webserver  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/20-envsubst-on-templates.sh
+repro-da3        | Dec 08 19:01:35.454 [notice] Opening OR listener on 0.0.0.0:9001
+repro-da3        | Dec 08 19:01:35.454 [notice] Opened OR listener connection (ready) on 0.0.0.0:9001
+repro-exit1      | Dec 08 19:01:35.882 [notice] Opened Control listener connection (ready) on 127.0.0.1:9051
+repro-exit1      | Dec 08 19:01:35.882 [notice] Opening OR listener on 0.0.0.0:9001
+repro-da2        | Dec 08 19:01:36.374 [notice] Opening Control listener on 127.0.0.1:9051
+repro-middle1    | Dec 08 19:01:36.051 [notice] Opening OR listener on 0.0.0.0:9001
+repro-webserver  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/30-tune-worker-processes.sh
+repro-webserver  | /docker-entrypoint.sh: Configuration complete; ready for start up
+repro-da3        | Dec 08 19:01:35.454 [notice] Opening Directory listener on 0.0.0.0:80
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: using the "epoll" event method
+repro-da3        | Dec 08 19:01:35.454 [notice] Opened Directory listener connection (ready) on 0.0.0.0:80
+repro-client1    | Dec 08 19:01:35.598 [notice] Opening Socks listener on 127.0.0.1:9050
+repro-da2        | Dec 08 19:01:36.374 [notice] Opened Control listener connection (ready) on 127.0.0.1:9051
+repro-middle1    | Dec 08 19:01:36.051 [notice] Opened OR listener connection (ready) on 0.0.0.0:9001
+repro-guard1     | Dec 08 19:01:35.745 [warn] You have used DirAuthority or AlternateDirAuthority to specify alternate directory authorities in your configuration. This is potentially dangerous: it can make you look different from all other Tor users, and hurt your anonymity. Even if you've specified the same authorities as Tor uses by default, the defaults could change in the future. Be sure you know what you're doing.
+repro-middle1    | Dec 08 19:01:36.000 [notice] Parsing GEOIP IPv4 file /usr/share/tor/geoip.
+repro-guard1     | Dec 08 19:01:35.745 [warn] TestingTorNetwork is set. This will make your node almost unusable in the public Tor network, and is therefore only advised if you are building a testing Tor network!
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: nginx/1.31.10
+repro-da3        | Dec 08 19:01:35.000 [notice] Set list of supported TLS groups to: ?*X25519MLKEM768 / ?SecP256r1MLKEM768 / *P-256:?X25519:?P-224
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: built by gcc 14.2.0 (Debian 14.2.0-19) 
+repro-da2        | Dec 08 19:01:36.374 [notice] Opening OR listener on 0.0.0.0:9001
+repro-middle1    | Dec 08 19:01:36.000 [notice] Parsing GEOIP IPv6 file /usr/share/tor/geoip6.
+repro-da3        | Dec 08 19:01:35.000 [notice] Your Tor server's identity key fingerprint is 'da3 7503BF770D140EF153F461127485CEF39ADAAE96'
+repro-exit1      | Dec 08 19:01:35.882 [notice] Opened OR listener connection (ready) on 0.0.0.0:9001
+repro-da3        | Dec 08 19:01:35.000 [notice] Your Tor server's identity key ed25519 fingerprint is 'da3 /YDKNYi9a17gEwW009wcTBn0O2HtNykuMopyxiWx/5Q'
+repro-guard1     | Dec 08 19:01:35.745 [notice] Opening Control listener on 127.0.0.1:9051
+repro-guard1     | Dec 08 19:01:35.745 [notice] Opened Control listener connection (ready) on 127.0.0.1:9051
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: OS: Linux 6.18.58.1-microsoft-standard-WSL2
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+repro-middle1    | Dec 08 19:01:36.000 [notice] Configured to measure statistics. Look for the *-stats files that will first be written to the data directory in 24 hours from now.
+repro-exit1      | Dec 08 19:01:35.000 [notice] Parsing GEOIP IPv4 file /usr/share/tor/geoip.
+repro-middle1    | Dec 08 19:01:36.000 [notice] You are running a new relay. Thanks for helping the Tor network! If you wish to know what will happen in the upcoming weeks regarding its usage, have a look at https://blog.torproject.org/lifecycle-of-a-new-relay
+repro-client1    | Dec 08 19:01:35.598 [notice] Opened Socks listener connection (ready) on 127.0.0.1:9050
+repro-middle1    | Dec 08 19:01:36.000 [notice] It looks like I need to generate and sign a new medium-term signing key, because I don't have one. To do that, I need to load (or create) the permanent master identity key. If the master identity key was not moved or encrypted with a passphrase, this will be done automatically and no further action is required. Otherwise, provide the necessary data using 'tor --keygen' to do it manually.
+repro-middle1    | Dec 08 19:01:36.000 [notice] Set list of supported TLS groups to: ?*X25519MLKEM768 / ?SecP256r1MLKEM768 / *P-256:?X25519:?P-224
+repro-middle1    | Dec 08 19:01:36.000 [notice] Your Tor server's identity key fingerprint is 'middle1 E33E5DD5A4CB046A3675917466315BFA10156287'
+repro-middle1    | Dec 08 19:01:36.000 [notice] Your Tor server's identity key ed25519 fingerprint is 'middle1 Q4NOWKnFntKZ6zTx4052Jn6+jvHBPwJPEdTr18HQ1Rw'
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker processes
+repro-middle1    | Dec 08 19:01:36.000 [notice] Bootstrapped 0% (starting): Starting
+repro-middle1    | Dec 08 19:01:36.000 [notice] Starting with guard context "default"
+repro-middle1    | Dec 08 19:01:37.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-guard1     | Dec 08 19:01:35.745 [notice] Opening OR listener on 0.0.0.0:9001
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 29
+repro-guard1     | Dec 08 19:01:35.745 [notice] Opened OR listener connection (ready) on 0.0.0.0:9001
+repro-guard1     | Dec 08 19:01:35.000 [notice] Parsing GEOIP IPv4 file /usr/share/tor/geoip.
+repro-exit1      | Dec 08 19:01:35.000 [notice] Parsing GEOIP IPv6 file /usr/share/tor/geoip6.
+repro-guard1     | Dec 08 19:01:35.000 [notice] Parsing GEOIP IPv6 file /usr/share/tor/geoip6.
+repro-exit1      | Dec 08 19:01:36.000 [notice] Configured to measure statistics. Look for the *-stats files that will first be written to the data directory in 24 hours from now.
+repro-exit1      | Dec 08 19:01:36.000 [notice] You are running a new relay. Thanks for helping the Tor network! If you wish to know what will happen in the upcoming weeks regarding its usage, have a look at https://blog.torproject.org/lifecycle-of-a-new-relay
+repro-exit1      | Dec 08 19:01:36.000 [notice] It looks like I need to generate and sign a new medium-term signing key, because I don't have one. To do that, I need to load (or create) the permanent master identity key. If the master identity key was not moved or encrypted with a passphrase, this will be done automatically and no further action is required. Otherwise, provide the necessary data using 'tor --keygen' to do it manually.
+repro-exit1      | Dec 08 19:01:36.000 [notice] Set list of supported TLS groups to: ?*X25519MLKEM768 / ?SecP256r1MLKEM768 / *P-256:?X25519:?P-224
+repro-exit1      | Dec 08 19:01:36.000 [notice] Your Tor server's identity key fingerprint is 'exit1 13BC67DAF473990E8E5AB6A60B52069A50293468'
+repro-da3        | Dec 08 19:01:35.000 [warn] Cannot open fingerprint file '/var/lib/tor/.tor/approved-routers'. That's ok.
+repro-middle1    | Dec 08 19:01:37.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-middle1    | Dec 08 19:01:38.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-da3        | Dec 08 19:01:35.000 [notice] Parsing GEOIP IPv4 file /usr/share/tor/geoip.
+repro-middle1    | Dec 08 19:01:38.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:01:36.000 [notice] Your Tor server's identity key ed25519 fingerprint is 'exit1 H9TYf7Rh/Pq1otgBOR/ZHMMyf6JMyeAsHQxoMpp2ib8'
+repro-da3        | Dec 08 19:01:35.000 [notice] Parsing GEOIP IPv6 file /usr/share/tor/geoip6.
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 30
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 31
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 32
+repro-guard1     | Dec 08 19:01:35.000 [notice] Configured to measure statistics. Look for the *-stats files that will first be written to the data directory in 24 hours from now.
+repro-exit1      | Dec 08 19:01:36.000 [notice] Bootstrapped 0% (starting): Starting
+repro-exit1      | Dec 08 19:01:36.000 [notice] Starting with guard context "default"
+repro-middle1    | Dec 08 19:01:39.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:01:37.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-guard1     | Dec 08 19:01:35.000 [notice] You are running a new relay. Thanks for helping the Tor network! If you wish to know what will happen in the upcoming weeks regarding its usage, have a look at https://blog.torproject.org/lifecycle-of-a-new-relay
+repro-da1        | Dec 08 19:01:36.199 [notice] Opened Control listener connection (ready) on 127.0.0.1:9051
+repro-da1        | Dec 08 19:01:36.199 [notice] Opening OR listener on 0.0.0.0:9001
+repro-client1    | Dec 08 19:01:35.598 [notice] Opening Control listener on 127.0.0.1:9051
+repro-da2        | Dec 08 19:01:36.374 [notice] Opened OR listener connection (ready) on 0.0.0.0:9001
+repro-client1    | Dec 08 19:01:35.598 [notice] Opened Control listener connection (ready) on 127.0.0.1:9051
+repro-da2        | Dec 08 19:01:36.374 [notice] Opening Directory listener on 0.0.0.0:80
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 33
+repro-guard1     | Dec 08 19:01:35.000 [notice] It looks like I need to generate and sign a new medium-term signing key, because I don't have one. To do that, I need to load (or create) the permanent master identity key. If the master identity key was not moved or encrypted with a passphrase, this will be done automatically and no further action is required. Otherwise, provide the necessary data using 'tor --keygen' to do it manually.
+repro-da3        | Dec 08 19:01:35.000 [notice] Configured to measure statistics. Look for the *-stats files that will first be written to the data directory in 24 hours from now.
+repro-da3        | Dec 08 19:01:35.000 [notice] Bootstrapped 0% (starting): Starting
+repro-client1    | Dec 08 19:01:35.000 [notice] Parsing GEOIP IPv4 file /usr/share/tor/geoip.
+repro-middle1    | Dec 08 19:01:40.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-middle1    | Dec 08 19:01:43.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-middle1    | Dec 08 19:01:45.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-middle1    | Dec 08 19:01:48.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-middle1    | Dec 08 19:01:54.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-middle1    | Dec 08 19:01:55.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:01:36.375 [notice] Opened Directory listener connection (ready) on 0.0.0.0:80
+repro-exit1      | Dec 08 19:01:37.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:01:36.000 [notice] Set list of supported TLS groups to: ?*X25519MLKEM768 / ?SecP256r1MLKEM768 / *P-256:?X25519:?P-224
+repro-da1        | Dec 08 19:01:36.199 [notice] Opened OR listener connection (ready) on 0.0.0.0:9001
+repro-da1        | Dec 08 19:01:36.199 [notice] Opening Directory listener on 0.0.0.0:80
+repro-da1        | Dec 08 19:01:36.199 [notice] Opened Directory listener connection (ready) on 0.0.0.0:80
+repro-middle1    | Dec 08 19:01:57.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:01:39.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:01:39.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-middle1    | Dec 08 19:01:58.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:01:43.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-middle1    | Dec 08 19:02:00.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:01:44.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-middle1    | Dec 08 19:02:02.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:01:48.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-middle1    | Dec 08 19:02:07.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:01:57.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-middle1    | Dec 08 19:02:09.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:02:07.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-middle1    | Dec 08 19:02:19.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:02:13.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-middle1    | Dec 08 19:02:24.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:02:30.000 [notice] Self-testing indicates your ORPort 10.6.1.30:9001 is reachable from the outside. Excellent. Publishing server descriptor.
+repro-exit1      | Dec 08 19:02:59.000 [notice] I learned some more directory information, but not enough to build a circuit: We have no usable consensus.
+repro-exit1      | Dec 08 19:02:59.000 [notice] The current consensus has no exit nodes. Tor can only build internal paths, such as paths to onion services.
+repro-exit1      | Dec 08 19:02:59.000 [notice] I learned some more directory information, but not enough to build a circuit: We need more microdescriptors: we have 0/6, and can only build 0% of likely paths. (We have 0% of guards bw, 0% of midpoint bw, and 0% of end bw (no exits in consensus, using mid) = 0% of path bw.)
+repro-middle1    | Dec 08 19:02:27.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-guard1     | Dec 08 19:01:36.000 [notice] Set list of supported TLS groups to: ?*X25519MLKEM768 / ?SecP256r1MLKEM768 / *P-256:?X25519:?P-224
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 34
+repro-da1        | Dec 08 19:01:36.000 [notice] Set list of supported TLS groups to: ?*X25519MLKEM768 / ?SecP256r1MLKEM768 / *P-256:?X25519:?P-224
+repro-da1        | Dec 08 19:01:36.000 [notice] Your Tor server's identity key fingerprint is 'da1 8BCEBA050993138DC988C3DB87EA1B9501603C0B'
+repro-da1        | Dec 08 19:01:36.000 [notice] Your Tor server's identity key ed25519 fingerprint is 'da1 U/BK+wOaR+aMXSwFA6U2fHoFHO4PHy7FdX68dfi0nHk'
+repro-exit1      | Dec 08 19:02:59.000 [notice] The current consensus contains exit nodes. Tor can build exit and internal paths.
+repro-da2        | Dec 08 19:01:36.000 [notice] Your Tor server's identity key fingerprint is 'da2 E3A0CB408C60E624FDED120383F28A1E8E726DD9'
+repro-exit1      | Dec 08 19:03:00.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:00.000 [warn] Failed to choose an exit server
+repro-middle1    | Dec 08 19:02:29.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:03:00.000 [notice] Bootstrapped 15% (handshake_done): Handshake with a relay done
+repro-exit1      | Dec 08 19:03:00.000 [notice] Bootstrapped 75% (enough_dirinfo): Loaded enough directory info to build circuits
+repro-da3        | Dec 08 19:01:35.000 [notice] Starting with guard context "default"
+repro-exit1      | Dec 08 19:03:00.000 [notice] Bootstrapped 90% (ap_handshake_done): Handshake finished with a relay to build circuits
+repro-da3        | Dec 08 19:01:35.000 [warn] Could not open "/var/lib/tor/.tor/sr-state": No such file or directory
+repro-da2        | Dec 08 19:01:36.000 [notice] Your Tor server's identity key ed25519 fingerprint is 'da2 MFkuOE+yZ6IKNfNr3/l4uLYoeTWFbBIZEhOeylGBTqI'
+repro-middle1    | Dec 08 19:02:30.000 [notice] Self-testing indicates your ORPort 10.6.1.21:9001 is reachable from the outside. Excellent. Publishing server descriptor.
+repro-middle1    | Dec 08 19:02:32.000 [notice] I learned some more directory information, but not enough to build a circuit: We have no usable consensus.
+repro-middle1    | Dec 08 19:02:32.000 [notice] The current consensus has no exit nodes. Tor can only build internal paths, such as paths to onion services.
+repro-exit1      | Dec 08 19:03:00.000 [notice] Bootstrapped 95% (circuit_create): Establishing a Tor circuit
+repro-da1        | Dec 08 19:01:36.000 [warn] Cannot open fingerprint file '/var/lib/tor/.tor/approved-routers'. That's ok.
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 35
+repro-da1        | Dec 08 19:01:36.000 [notice] Parsing GEOIP IPv4 file /usr/share/tor/geoip.
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 36
+repro-exit1      | Dec 08 19:03:00.000 [notice] Our circuit 0 (id: 1) died due to an invalid selected path, purpose Unlinked conflux circuit. This may be a torrc configuration issue, or a bug.
+repro-da1        | Dec 08 19:01:36.000 [notice] Parsing GEOIP IPv6 file /usr/share/tor/geoip6.
+repro-da1        | Dec 08 19:01:36.000 [notice] Configured to measure statistics. Look for the *-stats files that will first be written to the data directory in 24 hours from now.
+repro-da3        | Dec 08 19:01:35.000 [warn] SR: Unable to read SR state file "/var/lib/tor/.tor/sr-state"
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 37
+repro-da3        | Dec 08 19:01:36.000 [notice] Scheduling voting.  Known authority IDs are BC31BB78E05FDC069C0E5BC0A1189293510DFCB3, D4A859B52886334028838706B6328BB8E6560148, C308B360A5B24DEA7361997785C5F15625A36DAB. Mine is C308B360A5B24DEA7361997785C5F15625A36DAB.
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 38
+repro-da2        | Dec 08 19:01:36.000 [warn] Cannot open fingerprint file '/var/lib/tor/.tor/approved-routers'. That's ok.
+repro-da2        | Dec 08 19:01:36.000 [notice] Parsing GEOIP IPv4 file /usr/share/tor/geoip.
+repro-exit1      | Dec 08 19:03:01.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:01.000 [warn] Failed to choose an exit server
+repro-middle1    | Dec 08 19:02:32.000 [notice] I learned some more directory information, but not enough to build a circuit: We need more microdescriptors: we have 0/6, and can only build 0% of likely paths. (We have 0% of guards bw, 0% of midpoint bw, and 0% of end bw (no exits in consensus, using mid) = 0% of path bw.)
+repro-exit1      | Dec 08 19:03:01.000 [notice] Bootstrapped 100% (done): Done
+repro-middle1    | Dec 08 19:02:32.000 [notice] The current consensus contains exit nodes. Tor can build exit and internal paths.
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 39
+repro-middle1    | Dec 08 19:02:33.000 [notice] Bootstrapped 15% (handshake_done): Handshake with a relay done
+repro-client1    | Dec 08 19:01:35.000 [notice] Parsing GEOIP IPv6 file /usr/share/tor/geoip6.
+repro-da1        | Dec 08 19:01:36.000 [notice] Bootstrapped 0% (starting): Starting
+repro-exit1      | Dec 08 19:03:02.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da2        | Dec 08 19:01:36.000 [notice] Parsing GEOIP IPv6 file /usr/share/tor/geoip6.
+repro-exit1      | Dec 08 19:03:02.000 [warn] Failed to choose an exit server
+repro-da2        | Dec 08 19:01:36.000 [notice] Configured to measure statistics. Look for the *-stats files that will first be written to the data directory in 24 hours from now.
+repro-exit1      | Dec 08 19:03:03.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da2        | Dec 08 19:01:36.000 [notice] Bootstrapped 0% (starting): Starting
+repro-exit1      | Dec 08 19:03:03.000 [warn] Failed to choose an exit server
+repro-da2        | Dec 08 19:01:36.000 [notice] Starting with guard context "default"
+repro-da3        | Dec 08 19:01:36.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 40
+repro-middle1    | Dec 08 19:02:33.000 [notice] Bootstrapped 75% (enough_dirinfo): Loaded enough directory info to build circuits
+repro-da3        | Dec 08 19:01:36.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-middle1    | Dec 08 19:02:33.000 [notice] Bootstrapped 90% (ap_handshake_done): Handshake finished with a relay to build circuits
+repro-middle1    | Dec 08 19:02:33.000 [notice] Bootstrapped 95% (circuit_create): Establishing a Tor circuit
+repro-da3        | Dec 08 19:01:36.000 [warn] We just marked ourself as down. Are your external addresses reachable?
+repro-guard1     | Dec 08 19:01:36.000 [notice] Your Tor server's identity key fingerprint is 'guard1 A922502169F7383528DAA5AB45B37E9F8EB7DB7A'
+repro-da3        | Dec 08 19:01:37.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-client1    | Dec 08 19:01:35.000 [notice] Set list of supported TLS groups to: ?*X25519MLKEM768 / ?SecP256r1MLKEM768 / *P-256:?X25519:?P-224
+repro-client1    | Dec 08 19:01:35.000 [notice] Bootstrapped 0% (starting): Starting
+repro-client1    | Dec 08 19:01:35.000 [notice] Starting with guard context "default"
+repro-middle1    | Dec 08 19:02:33.000 [notice] All current guards excluded by path restriction type 2; using an additional guard.
+repro-client1    | Dec 08 19:01:36.000 [notice] Bootstrapped 5% (conn): Connecting to a relay
+repro-da2        | Dec 08 19:01:36.000 [warn] Could not open "/var/lib/tor/.tor/sr-state": No such file or directory
+repro-middle1    | Dec 08 19:02:33.000 [notice] Bootstrapped 100% (done): Done
+repro-guard1     | Dec 08 19:01:36.000 [notice] Your Tor server's identity key ed25519 fingerprint is 'guard1 C5K+MztMRnkw6cxwrHelsD74zxWt11e4ZAmEbTTRA1Q'
+repro-da2        | Dec 08 19:01:36.000 [warn] SR: Unable to read SR state file "/var/lib/tor/.tor/sr-state"
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 41
+repro-guard1     | Dec 08 19:01:36.000 [notice] Bootstrapped 0% (starting): Starting
+repro-guard1     | Dec 08 19:01:36.000 [notice] Starting with guard context "default"
+repro-middle1    | Dec 08 19:02:37.000 [notice] Performing bandwidth self-test...done.
+repro-exit1      | Dec 08 19:03:04.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-client1    | Dec 08 19:01:36.000 [notice] Bootstrapped 10% (conn_done): Connected to a relay
+repro-client1    | Dec 08 19:01:36.000 [notice] Bootstrapped 14% (handshake): Handshaking with a relay
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 42
+repro-da3        | Dec 08 19:01:37.000 [notice] Self-testing indicates your ORPort 10.6.1.12:9001 is reachable from the outside. Excellent. Publishing server descriptor.
+repro-exit1      | Dec 08 19:03:04.000 [warn] Failed to choose an exit server
+repro-da3        | Dec 08 19:01:38.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:03:05.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da1        | Dec 08 19:01:36.000 [notice] Starting with guard context "default"
+repro-exit1      | Dec 08 19:03:05.000 [warn] Failed to choose an exit server
+repro-da1        | Dec 08 19:01:36.000 [warn] Could not open "/var/lib/tor/.tor/sr-state": No such file or directory
+repro-exit1      | Dec 08 19:03:06.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 43
+repro-guard1     | Dec 08 19:01:37.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-client1    | Dec 08 19:01:36.000 [notice] Bootstrapped 15% (handshake_done): Handshake with a relay done
+repro-guard1     | Dec 08 19:01:37.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-guard1     | Dec 08 19:01:38.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-guard1     | Dec 08 19:01:39.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-client1    | Dec 08 19:01:36.000 [notice] Bootstrapped 20% (onehop_create): Establishing an encrypted directory connection
+repro-da1        | Dec 08 19:01:36.000 [warn] SR: Unable to read SR state file "/var/lib/tor/.tor/sr-state"
+repro-client1    | Dec 08 19:01:36.000 [notice] Bootstrapped 25% (requesting_status): Asking for networkstatus consensus
+repro-da1        | Dec 08 19:01:36.000 [notice] Self-testing indicates your ORPort 10.6.1.10:9001 is reachable from the outside. Excellent. Publishing server descriptor.
+repro-da2        | Dec 08 19:01:37.000 [notice] Scheduling voting.  Known authority IDs are BC31BB78E05FDC069C0E5BC0A1189293510DFCB3, D4A859B52886334028838706B6328BB8E6560148, C308B360A5B24DEA7361997785C5F15625A36DAB. Mine is D4A859B52886334028838706B6328BB8E6560148.
+repro-da2        | Dec 08 19:01:37.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:01:37.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-da3        | Dec 08 19:01:40.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:01:38.000 [notice] Self-testing indicates your ORPort 10.6.1.11:9001 is reachable from the outside. Excellent. Publishing server descriptor.
+repro-da2        | Dec 08 19:01:39.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-da3        | Dec 08 19:01:41.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 44
+repro-guard1     | Dec 08 19:01:40.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:01:39.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-guard1     | Dec 08 19:01:40.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:03:06.000 [warn] Failed to choose an exit server
+repro-da1        | Dec 08 19:01:37.000 [notice] Scheduling voting.  Known authority IDs are BC31BB78E05FDC069C0E5BC0A1189293510DFCB3, D4A859B52886334028838706B6328BB8E6560148, C308B360A5B24DEA7361997785C5F15625A36DAB. Mine is BC31BB78E05FDC069C0E5BC0A1189293510DFCB3.
+repro-exit1      | Dec 08 19:03:07.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da3        | Dec 08 19:01:42.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-da1        | Dec 08 19:01:37.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:01:41.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:01:42.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:01:45.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:01:45.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:01:50.000 [notice] da1 posted a vote to me from 10.6.1.10.
+repro-da2        | Dec 08 19:01:50.000 [notice] Time to vote.
+repro-da2        | Dec 08 19:01:50.000 [notice] Choosing valid-after time in vote as 2026-12-08 19:02:30: consensus_set=0, last_interval=150
+repro-da2        | Dec 08 19:01:50.000 [notice] Retrieved da2's vote from self.
+repro-da2        | Dec 08 19:01:50.000 [notice] Vote posted.
+repro-da2        | Dec 08 19:01:50.000 [notice] Uploaded my vote to dirserver 10.6.1.10:80
+repro-da2        | Dec 08 19:01:50.000 [notice] Uploaded my vote to dirserver 10.6.1.12:80
+repro-da2        | Dec 08 19:01:50.000 [notice] da3 posted a vote to me from 10.6.1.12.
+repro-guard1     | Dec 08 19:01:41.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:01:52.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:01:57.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:02:00.000 [notice] Time to fetch any votes that we're missing.
+repro-da2        | Dec 08 19:02:10.000 [notice] Got a signature from 10.6.1.10. Queuing it for the next consensus.
+repro-guard1     | Dec 08 19:01:43.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-middle1    | Dec 08 19:05:45.000 [notice] All current guards excluded by path restriction type 2; using an additional guard. [2 similar message(s) suppressed in last 240 seconds]
+repro-da3        | Dec 08 19:01:43.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-middle1    | Dec 08 19:08:51.000 [notice] All current guards excluded by path restriction type 2; using an additional guard. [2 similar message(s) suppressed in last 240 seconds]
+repro-da3        | Dec 08 19:01:46.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-da1        | Dec 08 19:01:37.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-da1        | Dec 08 19:01:39.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-da1        | Dec 08 19:01:39.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-client1    | Dec 08 19:01:36.000 [notice] Bootstrapped 30% (loading_status): Loading networkstatus consensus
+repro-exit1      | Dec 08 19:03:07.000 [warn] Failed to choose an exit server
+repro-client1    | Dec 08 19:01:36.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:9001 while fetching consensus directory.
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 45
+repro-da3        | Dec 08 19:01:50.000 [notice] da1 posted a vote to me from 10.6.1.10.
+repro-da1        | Dec 08 19:01:44.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 46
+repro-exit1      | Dec 08 19:03:08.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 47
+repro-exit1      | Dec 08 19:03:08.000 [warn] Failed to choose an exit server
+repro-client1    | Dec 08 19:01:37.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:9001 while fetching consensus directory.
+repro-da3        | Dec 08 19:01:50.000 [notice] da2 posted a vote to me from 10.6.1.11.
+repro-da1        | Dec 08 19:01:46.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-guard1     | Dec 08 19:01:43.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 48
+repro-guard1     | Dec 08 19:01:48.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-guard1     | Dec 08 19:01:50.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 49
+repro-exit1      | Dec 08 19:03:09.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-webserver  | 2026/12/08 19:01:35 [notice] 1#1: start worker process 50
+repro-exit1      | Dec 08 19:03:09.000 [warn] Failed to choose an exit server
+repro-guard1     | Dec 08 19:01:51.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-client1    | Dec 08 19:01:38.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:9001 while fetching consensus directory.
+repro-client1    | Dec 08 19:01:39.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:9001 while fetching consensus directory.
+repro-da2        | Dec 08 19:02:10.000 [notice] Time to compute a consensus.
+repro-da2        | Dec 08 19:02:10.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=10 M=1 E=1 D=1 T=13
+repro-exit1      | Dec 08 19:03:10.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da1        | Dec 08 19:01:48.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-webserver  | 10.6.1.30 - - [08/Dec/2026:19:06:25 +0000] "GET /?validation=reproducibility HTTP/1.1" 200 896 "-" "curl/8.14.1" "-"
+repro-da2        | Dec 08 19:02:10.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 4.950000 != Mtotal 4.050000. G=9 M=0 E=0 D=0 T=9. Wgg=0.550000 Wgd=0.000000 Wmg=0.450000 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+repro-client1    | Dec 08 19:01:40.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:9001 while fetching consensus directory.
+repro-client1    | Dec 08 19:01:41.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:9001 while fetching consensus directory.
+repro-da3        | Dec 08 19:01:50.000 [notice] Time to vote.
+repro-da3        | Dec 08 19:01:50.000 [notice] Choosing valid-after time in vote as 2026-12-08 19:02:30: consensus_set=0, last_interval=150
+repro-da3        | Dec 08 19:01:50.000 [notice] Retrieved da3's vote from self.
+repro-guard1     | Dec 08 19:01:52.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-da3        | Dec 08 19:01:50.000 [notice] Vote posted.
+repro-da3        | Dec 08 19:01:50.000 [notice] Uploaded my vote to dirserver 10.6.1.10:80
+repro-guard1     | Dec 08 19:01:52.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-da3        | Dec 08 19:01:50.000 [notice] Uploaded my vote to dirserver 10.6.1.11:80
+repro-da1        | Dec 08 19:01:49.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-da1        | Dec 08 19:01:49.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-da1        | Dec 08 19:01:50.000 [notice] Time to vote.
+repro-client1    | Dec 08 19:01:43.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:9001 while fetching consensus directory.
+repro-da1        | Dec 08 19:01:50.000 [notice] Choosing valid-after time in vote as 2026-12-08 19:02:30: consensus_set=0, last_interval=150
+repro-client1    | Dec 08 19:01:47.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:9001 while fetching consensus directory.
+repro-da1        | Dec 08 19:01:50.000 [notice] Retrieved da1's vote from self.
+repro-da2        | Dec 08 19:02:10.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=10 M=1 E=1 D=1 T=13
+repro-da1        | Dec 08 19:01:50.000 [notice] Vote posted.
+repro-da1        | Dec 08 19:01:50.000 [notice] Uploaded my vote to dirserver 10.6.1.11:80
+repro-exit1      | Dec 08 19:03:10.000 [warn] Failed to choose an exit server
+repro-da3        | Dec 08 19:01:52.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-client1    | Dec 08 19:01:53.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:9001 while fetching consensus directory.
+repro-guard1     | Dec 08 19:01:57.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-client1    | Dec 08 19:02:07.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:9001 while fetching consensus directory.
+repro-da1        | Dec 08 19:01:50.000 [notice] Uploaded my vote to dirserver 10.6.1.12:80
+repro-da3        | Dec 08 19:02:00.000 [notice] Time to fetch any votes that we're missing.
+repro-da3        | Dec 08 19:02:00.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-da3        | Dec 08 19:02:01.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-client1    | Dec 08 19:02:17.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:9001 while fetching consensus directory.
+repro-exit1      | Dec 08 19:03:11.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:11.000 [warn] Failed to choose an exit server
+repro-da1        | Dec 08 19:01:50.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:03:12.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:12.000 [warn] Failed to choose an exit server
+repro-client1    | Dec 08 19:02:40.000 [notice] I learned some more directory information, but not enough to build a circuit: We have no usable consensus.
+repro-exit1      | Dec 08 19:03:13.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da1        | Dec 08 19:01:50.000 [notice] da2 posted a vote to me from 10.6.1.11.
+repro-exit1      | Dec 08 19:03:13.000 [warn] Failed to choose an exit server
+repro-guard1     | Dec 08 19:01:59.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:03:14.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-client1    | Dec 08 19:02:40.000 [notice] Bootstrapped 40% (loading_keys): Loading authority key certs
+repro-guard1     | Dec 08 19:02:00.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-guard1     | Dec 08 19:02:02.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:02:10.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 4.950000 != Mtotal 4.050000. G=9 M=0 E=0 D=0 T=9. Wgg=0.550000 Wgd=0.000000 Wmg=0.450000 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+repro-exit1      | Dec 08 19:03:14.000 [warn] Failed to choose an exit server
+repro-da2        | Dec 08 19:02:10.000 [notice] Added a signature for da1 from pending.
+repro-exit1      | Dec 08 19:03:15.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da2        | Dec 08 19:02:10.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-ns.
+repro-exit1      | Dec 08 19:03:15.000 [warn] Failed to choose an exit server
+repro-da1        | Dec 08 19:01:50.000 [notice] da3 posted a vote to me from 10.6.1.12.
+repro-guard1     | Dec 08 19:02:04.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:02:10.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-microdesc.
+repro-guard1     | Dec 08 19:02:11.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:02:10.000 [notice] Added 2 pending signatures while building consensus.
+repro-client1    | Dec 08 19:02:40.000 [notice] The current consensus has no exit nodes. Tor can only build internal paths, such as paths to onion services.
+repro-da2        | Dec 08 19:02:10.000 [notice] Consensus computed; uploading signature(s)
+repro-da2        | Dec 08 19:02:10.000 [notice] Signature(s) posted.
+repro-da3        | Dec 08 19:02:04.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-da3        | Dec 08 19:02:10.000 [notice] Got a signature from 10.6.1.10. Queuing it for the next consensus.
+repro-guard1     | Dec 08 19:02:30.000 [notice] Self-testing indicates your ORPort 10.6.1.20:9001 is reachable from the outside. Excellent. Publishing server descriptor.
+repro-da3        | Dec 08 19:02:10.000 [notice] Got a signature from 10.6.1.11. Queuing it for the next consensus.
+repro-da2        | Dec 08 19:02:10.000 [notice] Uploaded signature(s) to dirserver 10.6.1.12:80
+repro-da3        | Dec 08 19:02:10.000 [notice] Time to compute a consensus.
+repro-da2        | Dec 08 19:02:10.000 [notice] Uploaded signature(s) to dirserver 10.6.1.10:80
+repro-da1        | Dec 08 19:01:51.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-guard1     | Dec 08 19:02:43.000 [notice] I learned some more directory information, but not enough to build a circuit: We have no usable consensus.
+repro-guard1     | Dec 08 19:02:43.000 [notice] The current consensus has no exit nodes. Tor can only build internal paths, such as paths to onion services.
+repro-da1        | Dec 08 19:01:53.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-da3        | Dec 08 19:02:10.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=10 M=1 E=1 D=1 T=13
+repro-guard1     | Dec 08 19:02:43.000 [notice] I learned some more directory information, but not enough to build a circuit: We need more microdescriptors: we have 0/6, and can only build 0% of likely paths. (We have 0% of guards bw, 0% of midpoint bw, and 0% of end bw (no exits in consensus, using mid) = 0% of path bw.)
+repro-guard1     | Dec 08 19:02:43.000 [notice] The current consensus contains exit nodes. Tor can build exit and internal paths.
+repro-guard1     | Dec 08 19:02:44.000 [notice] Bootstrapped 15% (handshake_done): Handshake with a relay done
+repro-guard1     | Dec 08 19:02:44.000 [notice] Bootstrapped 75% (enough_dirinfo): Loaded enough directory info to build circuits
+repro-da1        | Dec 08 19:01:54.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-client1    | Dec 08 19:02:40.000 [notice] Bootstrapped 45% (requesting_descriptors): Asking for relay descriptors
+repro-da1        | Dec 08 19:01:59.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:02:10.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-da1        | Dec 08 19:02:00.000 [notice] Time to fetch any votes that we're missing.
+repro-exit1      | Dec 08 19:03:16.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da1        | Dec 08 19:02:03.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:03:16.000 [warn] Failed to choose an exit server
+repro-da1        | Dec 08 19:02:06.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-da3        | Dec 08 19:02:10.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 4.950000 != Mtotal 4.050000. G=9 M=0 E=0 D=0 T=9. Wgg=0.550000 Wgd=0.000000 Wmg=0.450000 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+repro-da1        | Dec 08 19:02:10.000 [notice] Time to compute a consensus.
+repro-da1        | Dec 08 19:02:10.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=10 M=1 E=1 D=1 T=13
+repro-da3        | Dec 08 19:02:10.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=10 M=1 E=1 D=1 T=13
+repro-da1        | Dec 08 19:02:10.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 4.950000 != Mtotal 4.050000. G=9 M=0 E=0 D=0 T=9. Wgg=0.550000 Wgd=0.000000 Wmg=0.450000 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+repro-da3        | Dec 08 19:02:10.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 4.950000 != Mtotal 4.050000. G=9 M=0 E=0 D=0 T=9. Wgg=0.550000 Wgd=0.000000 Wmg=0.450000 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+repro-da3        | Dec 08 19:02:10.000 [notice] Added a signature for da1 from pending.
+repro-client1    | Dec 08 19:02:40.000 [notice] I learned some more directory information, but not enough to build a circuit: We need more microdescriptors: we have 0/6, and can only build 0% of likely paths. (We have 0% of guards bw, 0% of midpoint bw, and 0% of end bw (no exits in consensus, using mid) = 0% of path bw.)
+repro-da2        | Dec 08 19:02:10.000 [notice] Got a signature from 10.6.1.12. Adding it to the pending consensus.
+repro-client1    | Dec 08 19:02:40.000 [notice] Bootstrapped 50% (loading_descriptors): Loading relay descriptors
+repro-da2        | Dec 08 19:02:10.000 [notice] Added a signature for da3 from 10.6.1.12.
+repro-client1    | Dec 08 19:02:40.000 [notice] The current consensus contains exit nodes. Tor can build exit and internal paths.
+repro-da3        | Dec 08 19:02:10.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-ns.
+repro-da1        | Dec 08 19:02:10.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=10 M=1 E=1 D=1 T=13
+repro-da1        | Dec 08 19:02:10.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 4.950000 != Mtotal 4.050000. G=9 M=0 E=0 D=0 T=9. Wgg=0.550000 Wgd=0.000000 Wmg=0.450000 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+repro-da1        | Dec 08 19:02:10.000 [notice] Consensus computed; uploading signature(s)
+repro-da2        | Dec 08 19:02:18.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-da1        | Dec 08 19:02:10.000 [notice] Signature(s) posted.
+repro-da2        | Dec 08 19:02:20.000 [notice] Time to fetch any signatures that we're missing.
+repro-exit1      | Dec 08 19:03:17.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:17.000 [warn] Failed to choose an exit server
+repro-guard1     | Dec 08 19:02:44.000 [notice] Bootstrapped 90% (ap_handshake_done): Handshake finished with a relay to build circuits
+repro-exit1      | Dec 08 19:03:18.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-guard1     | Dec 08 19:02:44.000 [notice] Bootstrapped 95% (circuit_create): Establishing a Tor circuit
+repro-exit1      | Dec 08 19:03:18.000 [warn] Failed to choose an exit server
+repro-client1    | Dec 08 19:02:40.000 [notice] Bootstrapped 75% (enough_dirinfo): Loaded enough directory info to build circuits
+repro-exit1      | Dec 08 19:03:19.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-client1    | Dec 08 19:02:41.000 [notice] Bootstrapped 90% (ap_handshake_done): Handshake finished with a relay to build circuits
+repro-exit1      | Dec 08 19:03:19.000 [warn] Failed to choose an exit server
+repro-da1        | Dec 08 19:02:10.000 [notice] Uploaded signature(s) to dirserver 10.6.1.11:80
+repro-exit1      | Dec 08 19:03:20.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da1        | Dec 08 19:02:10.000 [notice] Uploaded signature(s) to dirserver 10.6.1.12:80
+repro-exit1      | Dec 08 19:03:20.000 [warn] Failed to choose an exit server
+repro-da1        | Dec 08 19:02:10.000 [notice] Got a signature from 10.6.1.11. Adding it to the pending consensus.
+repro-exit1      | Dec 08 19:03:21.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da1        | Dec 08 19:02:10.000 [notice] Added a signature for da2 from 10.6.1.11.
+repro-da2        | Dec 08 19:02:30.000 [notice] Time to publish the consensus and discard old votes
+repro-da1        | Dec 08 19:02:10.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-ns.
+repro-da2        | Dec 08 19:02:30.000 [notice] Published ns consensus
+repro-da3        | Dec 08 19:02:10.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-microdesc.
+repro-da3        | Dec 08 19:02:10.000 [notice] Added a signature for da2 from pending.
+repro-da1        | Dec 08 19:02:10.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-microdesc.
+repro-guard1     | Dec 08 19:02:44.000 [notice] All current guards excluded by path restriction type 2; using an additional guard.
+repro-da1        | Dec 08 19:02:10.000 [notice] Got a signature from 10.6.1.12. Adding it to the pending consensus.
+repro-exit1      | Dec 08 19:03:21.000 [warn] Failed to choose an exit server
+repro-da3        | Dec 08 19:02:10.000 [notice] Added 4 pending signatures while building consensus.
+repro-exit1      | Dec 08 19:03:22.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-guard1     | Dec 08 19:02:44.000 [notice] Bootstrapped 100% (done): Done
+repro-client1    | Dec 08 19:02:41.000 [notice] Bootstrapped 95% (circuit_create): Establishing a Tor circuit
+repro-guard1     | Dec 08 19:03:02.000 [notice] Performing bandwidth self-test...done.
+repro-client1    | Dec 08 19:02:41.000 [notice] All current guards excluded by path restriction type 2; using an additional guard.
+repro-da2        | Dec 08 19:02:30.000 [notice] Published microdesc consensus
+repro-client1    | Dec 08 19:02:41.000 [notice] Bootstrapped 100% (done): Done
+repro-client1    | Dec 08 19:05:44.000 [notice] All current guards excluded by path restriction type 2; using an additional guard. [2 similar message(s) suppressed in last 240 seconds]
+repro-client1    | Dec 08 19:06:25.000 [warn] Your application (using socks5 to port 80) is giving Tor only an IP address. Applications that do DNS resolves themselves may leak information. Consider using Socks4A (e.g. via privoxy or socat) instead. For more information, please see https://2019.www.torproject.org/docs/faq.html.en#WarningsAboutSOCKSandDNSInformationLeaks.
+repro-client1    | Dec 08 19:08:50.000 [notice] All current guards excluded by path restriction type 2; using an additional guard. [3 similar message(s) suppressed in last 240 seconds]
+repro-guard1     | Dec 08 19:05:45.000 [notice] All current guards excluded by path restriction type 2; using an additional guard. [2 similar message(s) suppressed in last 240 seconds]
+repro-guard1     | Dec 08 19:08:51.000 [notice] All current guards excluded by path restriction type 2; using an additional guard. [2 similar message(s) suppressed in last 240 seconds]
+repro-da2        | Dec 08 19:02:30.000 [notice] Bootstrapped 15% (handshake_done): Handshake with a relay done
+repro-da3        | Dec 08 19:02:10.000 [notice] Consensus computed; uploading signature(s)
+repro-da2        | Dec 08 19:02:30.000 [notice] Bootstrapped 75% (enough_dirinfo): Loaded enough directory info to build circuits
+repro-da2        | Dec 08 19:02:30.000 [notice] Bootstrapped 90% (ap_handshake_done): Handshake finished with a relay to build circuits
+repro-da1        | Dec 08 19:02:10.000 [notice] Added a signature for da3 from 10.6.1.12.
+repro-da1        | Dec 08 19:02:14.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-da1        | Dec 08 19:02:16.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-da1        | Dec 08 19:02:20.000 [notice] Time to fetch any signatures that we're missing.
+repro-da1        | Dec 08 19:02:21.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-da1        | Dec 08 19:02:22.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-da1        | Dec 08 19:02:24.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.12:80 while fetching consensus directory.
+repro-da1        | Dec 08 19:02:30.000 [notice] Time to publish the consensus and discard old votes
+repro-da2        | Dec 08 19:02:30.000 [notice] Bootstrapped 95% (circuit_create): Establishing a Tor circuit
+repro-da2        | Dec 08 19:02:30.000 [notice] Bootstrapped 100% (done): Done
+repro-da1        | Dec 08 19:02:30.000 [notice] Published ns consensus
+repro-da3        | Dec 08 19:02:10.000 [notice] Signature(s) posted.
+repro-da1        | Dec 08 19:02:30.000 [notice] Published microdesc consensus
+repro-da2        | Dec 08 19:02:37.000 [notice] Performing bandwidth self-test...done.
+repro-da1        | Dec 08 19:02:30.000 [notice] Bootstrapped 15% (handshake_done): Handshake with a relay done
+repro-da2        | Dec 08 19:04:20.000 [notice] da1 posted a vote to me from 10.6.1.10.
+repro-da3        | Dec 08 19:02:10.000 [notice] Uploaded signature(s) to dirserver 10.6.1.10:80
+repro-da1        | Dec 08 19:02:30.000 [notice] Bootstrapped 75% (enough_dirinfo): Loaded enough directory info to build circuits
+repro-da2        | Dec 08 19:04:20.000 [notice] Time to vote.
+repro-da1        | Dec 08 19:02:30.000 [notice] Bootstrapped 90% (ap_handshake_done): Handshake finished with a relay to build circuits
+repro-da2        | Dec 08 19:04:20.000 [notice] Choosing valid-after time in vote as 2026-12-08 19:05:00: consensus_set=1, last_interval=300
+repro-exit1      | Dec 08 19:03:22.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:23.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da3        | Dec 08 19:02:10.000 [notice] Uploaded signature(s) to dirserver 10.6.1.11:80
+repro-da2        | Dec 08 19:04:20.000 [notice] Retrieved da2's vote from self.
+repro-da3        | Dec 08 19:02:16.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-da2        | Dec 08 19:04:20.000 [notice] Vote posted.
+repro-da3        | Dec 08 19:02:20.000 [notice] Time to fetch any signatures that we're missing.
+repro-exit1      | Dec 08 19:03:23.000 [warn] Failed to choose an exit server
+repro-da2        | Dec 08 19:04:20.000 [notice] Uploaded my vote to dirserver 10.6.1.10:80
+repro-exit1      | Dec 08 19:03:24.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da2        | Dec 08 19:04:20.000 [notice] Uploaded my vote to dirserver 10.6.1.12:80
+repro-da2        | Dec 08 19:04:20.000 [notice] da3 posted a vote to me from 10.6.1.12.
+repro-da3        | Dec 08 19:02:27.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.10:80 while fetching consensus directory.
+repro-da1        | Dec 08 19:02:30.000 [notice] Bootstrapped 95% (circuit_create): Establishing a Tor circuit
+repro-da3        | Dec 08 19:02:28.000 [warn] Received http status code 404 ("Not found") from server 10.6.1.11:80 while fetching consensus directory.
+repro-exit1      | Dec 08 19:03:24.000 [warn] Failed to choose an exit server
+repro-da3        | Dec 08 19:02:30.000 [notice] Time to publish the consensus and discard old votes
+repro-da2        | Dec 08 19:04:30.000 [notice] Time to fetch any votes that we're missing.
+repro-exit1      | Dec 08 19:03:25.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da2        | Dec 08 19:04:40.000 [notice] Got a signature from 10.6.1.10. Queuing it for the next consensus.
+repro-exit1      | Dec 08 19:03:25.000 [warn] Failed to choose an exit server
+repro-da2        | Dec 08 19:04:40.000 [notice] Time to compute a consensus.
+repro-da1        | Dec 08 19:02:30.000 [notice] Bootstrapped 100% (done): Done
+repro-da3        | Dec 08 19:02:30.000 [notice] Published ns consensus
+repro-exit1      | Dec 08 19:03:26.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da1        | Dec 08 19:02:37.000 [notice] Performing bandwidth self-test...done.
+repro-exit1      | Dec 08 19:03:26.000 [warn] Failed to choose an exit server
+repro-da1        | Dec 08 19:04:20.000 [notice] Time to vote.
+repro-exit1      | Dec 08 19:03:27.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da1        | Dec 08 19:04:20.000 [notice] Choosing valid-after time in vote as 2026-12-08 19:05:00: consensus_set=1, last_interval=300
+repro-da1        | Dec 08 19:04:20.000 [notice] Retrieved da1's vote from self.
+repro-da1        | Dec 08 19:04:20.000 [notice] Vote posted.
+repro-da1        | Dec 08 19:04:20.000 [notice] Uploaded my vote to dirserver 10.6.1.12:80
+repro-da2        | Dec 08 19:04:40.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=721 M=1 E=1 D=54 T=777
+repro-da3        | Dec 08 19:02:30.000 [notice] Published microdesc consensus
+repro-da2        | Dec 08 19:04:40.000 [notice] Bandwidth-weight Case 3a (E scarce) is verified and valid.
+repro-da1        | Dec 08 19:04:20.000 [notice] Uploaded my vote to dirserver 10.6.1.11:80
+repro-exit1      | Dec 08 19:03:27.000 [warn] Failed to choose an exit server
+repro-da2        | Dec 08 19:04:40.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=721 M=1 E=1 D=54 T=777
+repro-da1        | Dec 08 19:04:20.000 [notice] da2 posted a vote to me from 10.6.1.11.
+repro-da2        | Dec 08 19:04:40.000 [notice] Bandwidth-weight Case 3a (E scarce) is verified and valid.
+repro-da2        | Dec 08 19:04:40.000 [notice] Added a signature for da1 from pending.
+repro-da1        | Dec 08 19:04:20.000 [notice] da3 posted a vote to me from 10.6.1.12.
+repro-da3        | Dec 08 19:02:30.000 [notice] Bootstrapped 15% (handshake_done): Handshake with a relay done
+repro-da1        | Dec 08 19:04:30.000 [notice] Time to fetch any votes that we're missing.
+repro-da3        | Dec 08 19:02:30.000 [notice] Bootstrapped 75% (enough_dirinfo): Loaded enough directory info to build circuits
+repro-da2        | Dec 08 19:04:40.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-ns.
+repro-exit1      | Dec 08 19:03:28.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da3        | Dec 08 19:02:30.000 [notice] Bootstrapped 90% (ap_handshake_done): Handshake finished with a relay to build circuits
+repro-da2        | Dec 08 19:04:40.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-microdesc.
+repro-da2        | Dec 08 19:04:40.000 [notice] Added 2 pending signatures while building consensus.
+repro-exit1      | Dec 08 19:03:28.000 [warn] Failed to choose an exit server
+repro-da2        | Dec 08 19:04:40.000 [notice] Consensus computed; uploading signature(s)
+repro-exit1      | Dec 08 19:03:29.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da3        | Dec 08 19:02:30.000 [notice] Bootstrapped 95% (circuit_create): Establishing a Tor circuit
+repro-exit1      | Dec 08 19:03:29.000 [warn] Failed to choose an exit server
+repro-da2        | Dec 08 19:04:40.000 [notice] Signature(s) posted.
+repro-exit1      | Dec 08 19:03:29.000 [notice] Performing bandwidth self-test...done.
+repro-exit1      | Dec 08 19:03:30.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da3        | Dec 08 19:02:30.000 [notice] Bootstrapped 100% (done): Done
+repro-da1        | Dec 08 19:04:40.000 [notice] Time to compute a consensus.
+repro-da1        | Dec 08 19:04:40.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=721 M=1 E=1 D=54 T=777
+repro-da2        | Dec 08 19:04:40.000 [notice] Uploaded signature(s) to dirserver 10.6.1.12:80
+repro-da1        | Dec 08 19:04:40.000 [notice] Bandwidth-weight Case 3a (E scarce) is verified and valid.
+repro-exit1      | Dec 08 19:03:30.000 [warn] Failed to choose an exit server
+repro-da2        | Dec 08 19:04:40.000 [notice] Uploaded signature(s) to dirserver 10.6.1.10:80
+repro-da1        | Dec 08 19:04:40.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=721 M=1 E=1 D=54 T=777
+repro-da2        | Dec 08 19:04:40.000 [notice] Got a signature from 10.6.1.12. Adding it to the pending consensus.
+repro-da1        | Dec 08 19:04:40.000 [notice] Bandwidth-weight Case 3a (E scarce) is verified and valid.
+repro-da3        | Dec 08 19:02:36.000 [notice] Performing bandwidth self-test...done.
+repro-da2        | Dec 08 19:04:40.000 [notice] Added a signature for da3 from 10.6.1.12.
+repro-da2        | Dec 08 19:04:50.000 [notice] Time to fetch any signatures that we're missing.
+repro-exit1      | Dec 08 19:03:31.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:31.000 [warn] Failed to choose an exit server
+repro-da1        | Dec 08 19:04:40.000 [notice] Consensus computed; uploading signature(s)
+repro-da3        | Dec 08 19:04:20.000 [notice] da1 posted a vote to me from 10.6.1.10.
+repro-da1        | Dec 08 19:04:40.000 [notice] Signature(s) posted.
+repro-exit1      | Dec 08 19:03:32.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da2        | Dec 08 19:05:00.000 [notice] Time to publish the consensus and discard old votes
+repro-da3        | Dec 08 19:04:20.000 [notice] da2 posted a vote to me from 10.6.1.11.
+repro-exit1      | Dec 08 19:03:32.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:33.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:33.000 [warn] Failed to choose an exit server
+repro-da2        | Dec 08 19:05:00.000 [notice] Published ns consensus
+repro-da3        | Dec 08 19:04:20.000 [notice] Time to vote.
+repro-da3        | Dec 08 19:04:20.000 [notice] Choosing valid-after time in vote as 2026-12-08 19:05:00: consensus_set=1, last_interval=300
+repro-exit1      | Dec 08 19:03:34.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da3        | Dec 08 19:04:20.000 [notice] Retrieved da3's vote from self.
+repro-exit1      | Dec 08 19:03:34.000 [warn] Failed to choose an exit server
+repro-da1        | Dec 08 19:04:40.000 [notice] Uploaded signature(s) to dirserver 10.6.1.12:80
+repro-exit1      | Dec 08 19:03:35.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:35.000 [warn] Failed to choose an exit server
+repro-da1        | Dec 08 19:04:40.000 [notice] Uploaded signature(s) to dirserver 10.6.1.11:80
+repro-da3        | Dec 08 19:04:20.000 [notice] Vote posted.
+repro-da1        | Dec 08 19:04:40.000 [notice] Got a signature from 10.6.1.11. Adding it to the pending consensus.
+repro-exit1      | Dec 08 19:03:36.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da3        | Dec 08 19:04:20.000 [notice] Uploaded my vote to dirserver 10.6.1.10:80
+repro-exit1      | Dec 08 19:03:36.000 [warn] Failed to choose an exit server
+repro-da3        | Dec 08 19:04:20.000 [notice] Uploaded my vote to dirserver 10.6.1.11:80
+repro-exit1      | Dec 08 19:03:37.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da3        | Dec 08 19:04:30.000 [notice] Time to fetch any votes that we're missing.
+repro-da3        | Dec 08 19:04:40.000 [notice] Got a signature from 10.6.1.10. Queuing it for the next consensus.
+repro-da3        | Dec 08 19:04:40.000 [notice] Got a signature from 10.6.1.11. Queuing it for the next consensus.
+repro-da3        | Dec 08 19:04:40.000 [notice] Time to compute a consensus.
+repro-da3        | Dec 08 19:04:40.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=721 M=1 E=1 D=54 T=777
+repro-exit1      | Dec 08 19:03:37.000 [warn] Failed to choose an exit server
+repro-da1        | Dec 08 19:04:40.000 [notice] Added a signature for da2 from 10.6.1.11.
+repro-da3        | Dec 08 19:04:40.000 [notice] Bandwidth-weight Case 3a (E scarce) is verified and valid.
+repro-da1        | Dec 08 19:04:40.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-ns.
+repro-da1        | Dec 08 19:04:40.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-microdesc.
+repro-da1        | Dec 08 19:04:40.000 [notice] Got a signature from 10.6.1.12. Adding it to the pending consensus.
+repro-da3        | Dec 08 19:04:40.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=721 M=1 E=1 D=54 T=777
+repro-da3        | Dec 08 19:04:40.000 [notice] Bandwidth-weight Case 3a (E scarce) is verified and valid.
+repro-da3        | Dec 08 19:04:40.000 [notice] Added a signature for da1 from pending.
+repro-da1        | Dec 08 19:04:40.000 [notice] Added a signature for da3 from 10.6.1.12.
+repro-da3        | Dec 08 19:04:40.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-ns.
+repro-da3        | Dec 08 19:04:40.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-microdesc.
+repro-exit1      | Dec 08 19:03:38.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da3        | Dec 08 19:04:40.000 [notice] Added a signature for da2 from pending.
+repro-da3        | Dec 08 19:04:40.000 [notice] Added 4 pending signatures while building consensus.
+repro-da1        | Dec 08 19:04:50.000 [notice] Time to fetch any signatures that we're missing.
+repro-da1        | Dec 08 19:05:00.000 [notice] Time to publish the consensus and discard old votes
+repro-exit1      | Dec 08 19:03:38.000 [warn] Failed to choose an exit server
+repro-da1        | Dec 08 19:05:00.000 [notice] Published ns consensus
+repro-da1        | Dec 08 19:05:00.000 [notice] Published microdesc consensus
+repro-exit1      | Dec 08 19:03:39.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da3        | Dec 08 19:04:40.000 [notice] Consensus computed; uploading signature(s)
+repro-exit1      | Dec 08 19:03:39.000 [warn] Failed to choose an exit server
+repro-da2        | Dec 08 19:05:00.000 [notice] Published microdesc consensus
+repro-exit1      | Dec 08 19:03:40.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:40.000 [warn] Failed to choose an exit server
+repro-da3        | Dec 08 19:04:40.000 [notice] Signature(s) posted.
+repro-exit1      | Dec 08 19:03:41.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:41.000 [warn] Failed to choose an exit server
+repro-da3        | Dec 08 19:04:40.000 [notice] Uploaded signature(s) to dirserver 10.6.1.10:80
+repro-da3        | Dec 08 19:04:40.000 [notice] Uploaded signature(s) to dirserver 10.6.1.11:80
+repro-da3        | Dec 08 19:04:50.000 [notice] Time to fetch any signatures that we're missing.
+repro-exit1      | Dec 08 19:03:42.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-da3        | Dec 08 19:05:00.000 [notice] Time to publish the consensus and discard old votes
+repro-da3        | Dec 08 19:05:00.000 [notice] Published ns consensus
+repro-exit1      | Dec 08 19:03:42.000 [warn] Failed to choose an exit server
+repro-da3        | Dec 08 19:05:00.000 [notice] Published microdesc consensus
+repro-exit1      | Dec 08 19:03:43.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:43.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:44.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:44.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:45.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:45.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:46.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:46.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:47.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:47.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:48.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:48.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:49.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:49.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:50.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:50.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:51.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:51.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:52.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:52.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:53.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:53.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:54.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:54.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:55.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:55.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:56.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:56.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:57.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:57.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:58.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:58.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:03:59.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:03:59.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:00.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:00.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:01.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:01.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:02.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:02.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:03.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:03.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:04.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:04.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:05.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:05.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:06.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:06.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:07.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:07.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:08.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:08.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:09.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:09.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:10.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:10.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:11.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:11.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:12.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:12.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:13.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:13.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:14.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:14.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:15.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:15.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:16.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:16.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:17.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:17.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:18.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:18.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:19.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:19.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:20.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:20.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:21.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:21.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:22.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:22.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:23.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:23.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:24.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:24.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:25.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:25.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:26.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:26.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:27.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:27.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:28.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:28.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:29.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:29.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:30.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:30.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:31.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:31.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:32.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:32.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:33.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:33.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:34.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:34.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:35.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:35.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:36.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:36.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:37.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:37.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:38.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:38.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:39.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:39.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:40.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:40.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:41.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:41.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:42.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:42.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:43.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:43.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:44.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:44.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:45.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:45.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:46.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:46.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:47.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:47.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:48.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:48.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:49.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:49.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:50.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:50.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:51.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:51.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:52.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:52.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:53.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:53.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:54.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:54.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:55.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:55.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:56.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:56.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:57.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:57.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:58.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:58.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:04:59.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:04:59.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:00.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:00.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:01.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:01.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:02.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:02.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:03.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:03.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:04.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:04.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:05.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:05.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:06.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:06.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:07.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:07.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:08.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:08.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:09.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:09.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:10.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:10.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:11.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:11.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:12.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:12.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:13.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:13.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:14.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:14.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:15.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:15.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:16.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:16.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:17.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:17.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:18.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:18.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:19.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:19.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:20.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:20.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:21.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:21.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:22.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:22.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:23.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:23.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:24.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:24.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:25.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:25.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:26.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:26.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:27.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:27.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:28.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:28.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:29.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:29.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:30.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:30.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:31.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:31.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:32.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:32.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:33.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:33.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:34.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:34.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:35.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:35.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:36.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:36.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:37.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:37.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:38.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:38.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:39.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:39.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:40.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:40.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:41.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:41.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:42.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:42.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:43.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:43.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:44.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:44.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:45.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:45.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:46.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:46.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:47.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:47.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:48.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:48.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:49.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:49.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:50.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:50.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:51.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:51.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:52.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:52.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:53.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:53.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:54.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:54.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:55.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:55.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:56.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:56.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:57.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:57.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:58.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:58.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:05:59.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:05:59.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:00.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:00.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:01.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:01.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:02.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:02.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:03.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:03.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:04.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:04.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:05.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:05.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:06.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:06.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:07.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:07.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:08.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:08.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:09.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:09.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:10.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:10.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:11.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:11.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:12.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:12.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:13.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:13.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:14.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:14.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:15.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:15.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:16.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:16.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:17.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:17.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:18.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:18.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:19.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:19.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:20.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:20.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:21.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:21.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:22.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:22.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:23.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:23.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:24.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:24.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:25.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:25.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:26.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:26.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:27.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:27.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:28.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:28.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:29.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:29.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:30.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:30.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:31.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:31.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:32.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:32.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:33.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:33.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:34.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:34.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:35.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:35.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:36.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:36.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:37.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:37.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:38.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:38.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:39.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:39.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:40.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:40.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:41.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:41.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:42.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:42.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:43.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:43.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:44.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:44.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:45.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:45.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:46.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:46.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:47.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:47.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:48.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:48.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:49.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:49.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:50.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:50.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:51.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:51.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:52.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:52.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:53.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:53.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:54.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:54.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:55.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:55.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:56.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:56.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:57.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:57.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:58.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:58.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:06:59.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:06:59.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:00.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:00.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:01.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:01.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:02.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:02.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:03.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:03.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:04.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:04.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:05.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:05.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:06.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:06.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:07.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:07.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:08.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:08.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:09.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:09.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:10.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:10.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:11.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:11.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:12.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:12.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:13.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:13.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:14.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:14.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:15.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:15.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:16.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:16.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:17.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:17.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:18.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:18.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:19.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:19.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:20.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:20.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:21.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:21.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:22.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:22.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:23.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:23.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:24.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:24.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:25.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:25.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:26.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:26.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:27.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:27.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:28.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:28.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:29.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:29.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:30.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:30.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:31.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:31.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:32.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:32.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:33.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:33.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:34.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:34.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:35.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:35.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:36.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:36.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:37.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:37.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:38.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:38.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:39.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:39.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:40.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:40.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:41.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:41.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:42.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:42.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:43.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:43.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:44.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:44.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:45.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:45.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:46.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:46.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:47.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:47.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:48.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:48.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:49.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:49.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:50.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:50.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:51.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:51.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:52.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:52.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:53.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:53.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:54.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:54.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:55.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:55.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:56.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:56.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:57.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:57.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:58.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:58.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:07:59.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:07:59.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:00.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:00.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:01.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:01.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:02.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:02.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:03.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:03.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:04.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:04.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:05.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:05.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:06.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:06.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:07.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:07.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:08.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:08.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:09.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:09.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:10.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:10.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:11.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:11.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:12.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:12.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:13.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:13.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:14.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:14.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:15.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:15.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:16.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:16.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:17.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:17.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:18.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:18.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:19.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:19.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:20.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:20.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:21.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:21.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:22.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:22.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:23.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:23.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:24.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:24.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:25.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:25.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:26.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:26.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:27.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:27.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:28.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:28.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:29.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:29.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:30.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:30.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:31.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:31.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:32.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:32.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:33.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:33.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:34.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:34.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:35.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:35.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:36.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:36.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:37.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:37.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:38.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:38.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:39.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:39.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:40.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:40.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:41.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:41.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:42.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:42.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:43.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:43.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:44.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:44.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:45.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:45.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:46.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:46.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:47.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:47.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:48.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:48.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:49.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:49.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:50.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:50.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:51.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:51.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:52.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:52.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:53.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:53.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:54.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:54.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:55.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:55.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:56.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:56.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:57.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:57.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:58.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:58.000 [warn] Failed to choose an exit server
+repro-exit1      | Dec 08 19:08:59.000 [notice] All routers are down or won't exit -- choosing a doomed exit at random.
+repro-exit1      | Dec 08 19:08:59.000 [warn] Failed to choose an exit server

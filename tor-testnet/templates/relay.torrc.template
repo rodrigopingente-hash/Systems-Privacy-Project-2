@@ -1,0 +1,13 @@
+TestingTorNetwork 1
+AssumeReachable 1
+AddressDisableIPv6 1
+ControlPort 9051
+CookieAuthentication 1
+SocksPort 0
+Nickname {{NICKNAME}}
+Address {{ADDRESS}}
+ContactInfo {{NICKNAME}} <{{NICKNAME}} AT localhost>
+ORPort 9001 IPv4Only
+ExitRelay {{EXIT_RELAY}}
+{{EXIT_POLICY}}
+{{AUTHORITIES}}

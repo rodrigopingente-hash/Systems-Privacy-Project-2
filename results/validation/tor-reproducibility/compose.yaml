@@ -1,0 +1,111 @@
+name: testing-tor-repro
+services:
+  da1:
+    image: testing-tor:latest
+    container_name: repro-da1
+    user: debian-tor
+    command: ["tor", "-f", "/etc/tor/torrc", "--DataDirectory", "/var/lib/tor/.tor"]
+    volumes:
+      - ./config/da1.torrc:/etc/tor/torrc:ro
+      - da1-data:/var/lib/tor/.tor
+    networks:
+      testing-tor-repro:
+        ipv4_address: 10.6.1.10
+  da2:
+    image: testing-tor:latest
+    container_name: repro-da2
+    user: debian-tor
+    command: ["tor", "-f", "/etc/tor/torrc", "--DataDirectory", "/var/lib/tor/.tor"]
+    volumes:
+      - ./config/da2.torrc:/etc/tor/torrc:ro
+      - da2-data:/var/lib/tor/.tor
+    networks:
+      testing-tor-repro:
+        ipv4_address: 10.6.1.11
+  da3:
+    image: testing-tor:latest
+    container_name: repro-da3
+    user: debian-tor
+    command: ["tor", "-f", "/etc/tor/torrc", "--DataDirectory", "/var/lib/tor/.tor"]
+    volumes:
+      - ./config/da3.torrc:/etc/tor/torrc:ro
+      - da3-data:/var/lib/tor/.tor
+    networks:
+      testing-tor-repro:
+        ipv4_address: 10.6.1.12
+  guard1:
+    image: testing-tor:latest
+    container_name: repro-guard1
+    user: debian-tor
+    command: ["tor", "-f", "/etc/tor/torrc", "--DataDirectory", "/var/lib/tor/.tor"]
+    volumes:
+      - ./config/guard1.torrc:/etc/tor/torrc:ro
+      - guard1-data:/var/lib/tor/.tor
+    networks:
+      testing-tor-repro:
+        ipv4_address: 10.6.1.20
+  middle1:
+    image: testing-tor:latest
+    container_name: repro-middle1
+    user: debian-tor
+    command: ["tor", "-f", "/etc/tor/torrc", "--DataDirectory", "/var/lib/tor/.tor"]
+    volumes:
+      - ./config/middle1.torrc:/etc/tor/torrc:ro
+      - middle1-data:/var/lib/tor/.tor
+    networks:
+      testing-tor-repro:
+        ipv4_address: 10.6.1.21
+  exit1:
+    image: testing-tor:latest
+    container_name: repro-exit1
+    user: debian-tor
+    command: ["tor", "-f", "/etc/tor/torrc", "--DataDirectory", "/var/lib/tor/.tor"]
+    volumes:
+      - ./config/exit1.torrc:/etc/tor/torrc:ro
+      - exit1-data:/var/lib/tor/.tor
+    networks:
+      testing-tor-repro:
+        ipv4_address: 10.6.1.30
+  client1:
+    image: testing-tor:latest
+    container_name: repro-client1
+    user: debian-tor
+    command: ["tor", "-f", "/etc/tor/torrc", "--DataDirectory", "/var/lib/tor/.tor"]
+    volumes:
+      - ./config/client1.torrc:/etc/tor/torrc:ro
+      - client1-data:/var/lib/tor/.tor
+    networks:
+      testing-tor-repro:
+        ipv4_address: 10.6.1.60
+  webserver:
+    image: nginx@sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3
+    container_name: repro-webserver
+    networks:
+      testing-tor-repro:
+        ipv4_address: 10.6.1.50
+networks:
+  testing-tor-repro:
+    external: true
+    name: testing-tor-repro
+volumes:
+  da1-data:
+    external: true
+    name: testing-tor-repro-da1-data
+  da2-data:
+    external: true
+    name: testing-tor-repro-da2-data
+  da3-data:
+    external: true
+    name: testing-tor-repro-da3-data
+  guard1-data:
+    external: true
+    name: testing-tor-repro-guard1-data
+  middle1-data:
+    external: true
+    name: testing-tor-repro-middle1-data
+  exit1-data:
+    external: true
+    name: testing-tor-repro-exit1-data
+  client1-data:
+    external: true
+    name: testing-tor-repro-client1-data

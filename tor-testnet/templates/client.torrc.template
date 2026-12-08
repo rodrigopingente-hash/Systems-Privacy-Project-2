@@ -1,0 +1,7 @@
+TestingTorNetwork 1
+ClientOnly 1
+AddressDisableIPv6 1
+SocksPort 127.0.0.1:9050
+ControlPort 9051
+CookieAuthentication 1
+{{AUTHORITIES}}

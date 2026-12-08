@@ -26,8 +26,13 @@ através de experiências controladas e reproduzíveis.
 
 ## Estado do projeto
 
-Preparação inicial do ambiente de desenvolvimento.
+Rede Tor experimental implementada e validada, incluindo a reconstrução automatizada de uma segunda instância.
 
 ## Ambiente de desenvolvimento
 
 Consultar docs/environment/versions.txt.
+
+
+## Documentação técnica
+
+- [Rede Tor experimental e instruções de reconstrução](tor-testnet/README.md)

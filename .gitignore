@@ -37,3 +37,7 @@ shadow.data/
 *.fls
 *.out
 *.synctex.gz
+
+# Configuracoes Tor geradas localmente
+tor-testnet/generated/
+**/authority-passphrase

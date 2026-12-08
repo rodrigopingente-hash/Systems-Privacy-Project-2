@@ -1,0 +1,9 @@
+﻿NAME              IMAGE                                                                           COMMAND                  SERVICE     CREATED         STATUS         PORTS
+repro-client1     testing-tor:latest                                                              "tor -f /etc/tor/torÔÇª"   client1     7 minutes ago   Up 7 minutes   
+repro-da1         testing-tor:latest                                                              "tor -f /etc/tor/torÔÇª"   da1         7 minutes ago   Up 7 minutes   
+repro-da2         testing-tor:latest                                                              "tor -f /etc/tor/torÔÇª"   da2         7 minutes ago   Up 7 minutes   
+repro-da3         testing-tor:latest                                                              "tor -f /etc/tor/torÔÇª"   da3         7 minutes ago   Up 7 minutes   
+repro-exit1       testing-tor:latest                                                              "tor -f /etc/tor/torÔÇª"   exit1       7 minutes ago   Up 7 minutes   
+repro-guard1      testing-tor:latest                                                              "tor -f /etc/tor/torÔÇª"   guard1      7 minutes ago   Up 7 minutes   
+repro-middle1     testing-tor:latest                                                              "tor -f /etc/tor/torÔÇª"   middle1     7 minutes ago   Up 7 minutes   
+repro-webserver   nginx@sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3   "/docker-entrypoint.ÔÇª"   webserver   7 minutes ago   Up 7 minutes   80/tcp

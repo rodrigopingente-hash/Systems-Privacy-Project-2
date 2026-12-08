@@ -11,3 +11,6 @@ torrc text eol=lf
 results/validation/tor-authorities/*-consensus.txt -text
 results/validation/tor-relays/*-consensus.txt -text
 results/validation/tor-client/consensus-final-validation.txt -text
+*.template text eol=lf
+*.ps1 text eol=lf
+results/validation/tor-reproducibility/*-consensus.txt -text

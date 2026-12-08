@@ -1,0 +1,101 @@
+﻿[
+    {
+        "Name": "testing-tor-repro",
+        "Id": "bf543bfd515200736ff3219a76b6cc694eda550052700bbe1ef87fa9c1410b61",
+        "Created": "2026-12-08T18:26:23.000488076Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": {},
+            "Config": [
+                {
+                    "Subnet": "10.6.0.0/16",
+                    "Gateway": "10.6.0.1"
+                }
+            ]
+        },
+        "Internal": true,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {
+            "com.docker.network.enable_ipv4": "true",
+            "com.docker.network.enable_ipv6": "false"
+        },
+        "Labels": {},
+        "Containers": {
+            "19a136fd026a811f29cd933c19b036eb297f39cb6ebbd38c7e891ea287f49979": {
+                "Name": "repro-webserver",
+                "EndpointID": "e057ce6f606b4bed98f1e7da53c3eca896e4503ef229433b91062b920ca90b3d",
+                "MacAddress": "22:5e:0d:fa:d2:1c",
+                "IPv4Address": "10.6.1.50/16",
+                "IPv6Address": ""
+            },
+            "2cd874d46f1f3fc0dd1c37dc746a4ca88250061fdd85d9a2d7db3c46ecda3cdc": {
+                "Name": "repro-middle1",
+                "EndpointID": "e6d4f1758050d56361985c588437c7e31b33f21d448f2639608fb2161777ae13",
+                "MacAddress": "f6:7f:d0:71:81:70",
+                "IPv4Address": "10.6.1.21/16",
+                "IPv6Address": ""
+            },
+            "4bcc4606d41e83c8905a6e3323daf073825e7c122a5ff852bf7b7e1628676f10": {
+                "Name": "repro-exit1",
+                "EndpointID": "64c12caef82d481fd0c51335e7579da856f6de3eceb4461734147581af7fe404",
+                "MacAddress": "b2:d9:a6:b0:fa:d9",
+                "IPv4Address": "10.6.1.30/16",
+                "IPv6Address": ""
+            },
+            "6661a286070f91de7ffc82af30ef9ce8487b3e95cf4f59c1c08fd98754436bb3": {
+                "Name": "repro-da2",
+                "EndpointID": "601aad447f8dd90b7e3c6117184434b53180b20f307700189f2612329dc61169",
+                "MacAddress": "a6:16:fd:33:cc:3a",
+                "IPv4Address": "10.6.1.11/16",
+                "IPv6Address": ""
+            },
+            "8e6784ac424869ab47f371a29a4b2dfb3b76e6d191b75b7de27d76099642711b": {
+                "Name": "repro-da1",
+                "EndpointID": "0b50878878ea52a7c1e419ffe5c273d0d6d02eb53b870444f914c7cd31d42d90",
+                "MacAddress": "92:c5:66:f7:4f:02",
+                "IPv4Address": "10.6.1.10/16",
+                "IPv6Address": ""
+            },
+            "ed6c0807ffc3eed8687c6176c5782bdfe18e0036086d468c5a41b920c2bc0bbd": {
+                "Name": "repro-da3",
+                "EndpointID": "833c0b24776616f38438d78891b9567fb1a3f322ddd571a4944d2057cf017005",
+                "MacAddress": "0e:70:88:ca:9f:d1",
+                "IPv4Address": "10.6.1.12/16",
+                "IPv6Address": ""
+            },
+            "f6480185833dbfb6befe027a3463034b6415540c9feb98e5a6fea360c08eecd5": {
+                "Name": "repro-client1",
+                "EndpointID": "af674b668680cf69f3caedf405201e425cf0bc6674ea84ac83a19ba23fcfd69b",
+                "MacAddress": "e2:0b:22:93:59:ea",
+                "IPv4Address": "10.6.1.60/16",
+                "IPv6Address": ""
+            },
+            "f9d640ee293aca8444d0d374284ad9bb9d3ab39bdf0eb7972a7dda865c8c2d95": {
+                "Name": "repro-guard1",
+                "EndpointID": "311c022fc57da56508f63bf7703ef85cd97a9b073be6ca12f445fe3cfa0fc61d",
+                "MacAddress": "82:e0:b1:fc:d9:31",
+                "IPv4Address": "10.6.1.20/16",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "10.6.0.0/16": {
+                        "IPsInUse": 11,
+                        "DynamicIPsAvailable": 65525
+                    }
+                }
+            }
+        }
+    }
+]
