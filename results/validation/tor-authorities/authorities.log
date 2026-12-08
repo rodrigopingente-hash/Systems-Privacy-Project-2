@@ -1,0 +1,1288 @@
+﻿da3  | Dec 08 17:25:43.232 [notice] Tor 0.4.9.18 running on Linux with Libevent 2.1.13-stable, OpenSSL 3.5.10, Zlib 1.3.1, Liblzma 5.8.1, Libzstd 1.5.7 and Glibc 2.41 as libc.
+da3  | Dec 08 17:25:43.232 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+da3  | Dec 08 17:25:43.235 [notice] Read configuration file "/etc/tor/torrc".
+da3  | Dec 08 17:25:43.236 [notice] Based on detected system memory, MaxMemInQueues is set to 6282 MB. You can override this by setting MaxMemInQueues by hand.
+da3  | Dec 08 17:25:43.236 [notice] By default, Tor does not run as an exit relay. If you want to be an exit relay, set ExitRelay to 1. To suppress this message in the future, set ExitRelay to 0.
+da3  | Dec 08 17:25:43.236 [warn] You have used DirAuthority or AlternateDirAuthority to specify alternate directory authorities in your configuration. This is potentially dangerous: it can make you look different from all other Tor users, and hurt your anonymity. Even if you've specified the same authorities as Tor uses by default, the defaults could change in the future. Be sure you know what you're doing.
+da3  | Dec 08 17:25:43.236 [warn] TestingTorNetwork is set. This will make your node almost unusable in the public Tor network, and is therefore only advised if you are building a testing Tor network!
+da1  | Dec 08 17:25:43.081 [notice] Tor 0.4.9.18 running on Linux with Libevent 2.1.13-stable, OpenSSL 3.5.10, Zlib 1.3.1, Liblzma 5.8.1, Libzstd 1.5.7 and Glibc 2.41 as libc.
+da3  | Dec 08 17:25:43.236 [notice] Opening Control listener on 127.0.0.1:9051
+da3  | Dec 08 17:25:43.237 [notice] Opened Control listener connection (ready) on 127.0.0.1:9051
+da1  | Dec 08 17:25:43.081 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+da2  | Dec 08 17:25:43.374 [notice] Tor 0.4.9.18 running on Linux with Libevent 2.1.13-stable, OpenSSL 3.5.10, Zlib 1.3.1, Liblzma 5.8.1, Libzstd 1.5.7 and Glibc 2.41 as libc.
+da1  | Dec 08 17:25:43.085 [notice] Read configuration file "/etc/tor/torrc".
+da1  | Dec 08 17:25:43.086 [notice] Based on detected system memory, MaxMemInQueues is set to 6282 MB. You can override this by setting MaxMemInQueues by hand.
+da1  | Dec 08 17:25:43.086 [notice] By default, Tor does not run as an exit relay. If you want to be an exit relay, set ExitRelay to 1. To suppress this message in the future, set ExitRelay to 0.
+da2  | Dec 08 17:25:43.374 [notice] Tor can't help you if you use it wrong! Learn how to be safe at https://support.torproject.org/faq/staying-anonymous/
+da2  | Dec 08 17:25:43.378 [notice] Read configuration file "/etc/tor/torrc".
+da2  | Dec 08 17:25:43.379 [notice] Based on detected system memory, MaxMemInQueues is set to 6282 MB. You can override this by setting MaxMemInQueues by hand.
+da1  | Dec 08 17:25:43.086 [warn] You have used DirAuthority or AlternateDirAuthority to specify alternate directory authorities in your configuration. This is potentially dangerous: it can make you look different from all other Tor users, and hurt your anonymity. Even if you've specified the same authorities as Tor uses by default, the defaults could change in the future. Be sure you know what you're doing.
+da1  | Dec 08 17:25:43.086 [warn] TestingTorNetwork is set. This will make your node almost unusable in the public Tor network, and is therefore only advised if you are building a testing Tor network!
+da1  | Dec 08 17:25:43.086 [notice] Opening Control listener on 127.0.0.1:9051
+da1  | Dec 08 17:25:43.086 [notice] Opened Control listener connection (ready) on 127.0.0.1:9051
+da3  | Dec 08 17:25:43.237 [notice] Opening OR listener on 0.0.0.0:9001
+da3  | Dec 08 17:25:43.237 [notice] Opened OR listener connection (ready) on 0.0.0.0:9001
+da3  | Dec 08 17:25:43.237 [notice] Opening Directory listener on 0.0.0.0:80
+da3  | Dec 08 17:25:43.237 [notice] Opened Directory listener connection (ready) on 0.0.0.0:80
+da3  | Dec 08 17:25:43.000 [notice] Set list of supported TLS groups to: ?*X25519MLKEM768 / ?SecP256r1MLKEM768 / *P-256:?X25519:?P-224
+da3  | Dec 08 17:25:43.000 [notice] Your Tor server's identity key fingerprint is 'da3 67F413C5E867C585C01EDCAB66A2B223C7FA2E2E'
+da2  | Dec 08 17:25:43.379 [notice] By default, Tor does not run as an exit relay. If you want to be an exit relay, set ExitRelay to 1. To suppress this message in the future, set ExitRelay to 0.
+da3  | Dec 08 17:25:43.000 [notice] Your Tor server's identity key ed25519 fingerprint is 'da3 E4DYGRD2SeKkpzMhsWNUwaDWHgInRYYu8iu7HaoEKI8'
+da3  | Dec 08 17:25:43.000 [warn] Cannot open fingerprint file '/var/lib/tor/.tor/approved-routers'. That's ok.
+da2  | Dec 08 17:25:43.379 [warn] You have used DirAuthority or AlternateDirAuthority to specify alternate directory authorities in your configuration. This is potentially dangerous: it can make you look different from all other Tor users, and hurt your anonymity. Even if you've specified the same authorities as Tor uses by default, the defaults could change in the future. Be sure you know what you're doing.
+da3  | Dec 08 17:25:43.000 [notice] Parsing GEOIP IPv4 file /usr/share/tor/geoip.
+da3  | Dec 08 17:25:43.000 [notice] Parsing GEOIP IPv6 file /usr/share/tor/geoip6.
+da3  | Dec 08 17:25:43.000 [notice] Configured to measure statistics. Look for the *-stats files that will first be written to the data directory in 24 hours from now.
+da3  | Dec 08 17:25:43.000 [notice] Bootstrapped 0% (starting): Starting
+da3  | Dec 08 17:25:43.000 [notice] Starting with guard context "default"
+da1  | Dec 08 17:25:43.086 [notice] Opening OR listener on 0.0.0.0:9001
+da3  | Dec 08 17:25:43.000 [warn] Could not open "/var/lib/tor/.tor/sr-state": No such file or directory
+da1  | Dec 08 17:25:43.086 [notice] Opened OR listener connection (ready) on 0.0.0.0:9001
+da3  | Dec 08 17:25:43.000 [warn] SR: Unable to read SR state file "/var/lib/tor/.tor/sr-state"
+da1  | Dec 08 17:25:43.086 [notice] Opening Directory listener on 0.0.0.0:80
+da2  | Dec 08 17:25:43.379 [warn] TestingTorNetwork is set. This will make your node almost unusable in the public Tor network, and is therefore only advised if you are building a testing Tor network!
+da2  | Dec 08 17:25:43.379 [notice] Opening Control listener on 127.0.0.1:9051
+da3  | Dec 08 17:25:44.000 [notice] Scheduling voting.  Known authority IDs are EF33D059DE52A812E12AD74638041E5E6B3A9D0F, C9AA968879F7AEA74372AEEAE8F91A53BA91FF22, 17F101479EE46DB78316457C5EA64E3C5594868C. Mine is 17F101479EE46DB78316457C5EA64E3C5594868C.
+da1  | Dec 08 17:25:43.086 [notice] Opened Directory listener connection (ready) on 0.0.0.0:80
+da3  | Dec 08 17:25:44.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da2  | Dec 08 17:25:43.379 [notice] Opened Control listener connection (ready) on 127.0.0.1:9051
+da2  | Dec 08 17:25:43.379 [notice] Opening OR listener on 0.0.0.0:9001
+da2  | Dec 08 17:25:43.379 [notice] Opened OR listener connection (ready) on 0.0.0.0:9001
+da1  | Dec 08 17:25:43.000 [notice] Set list of supported TLS groups to: ?*X25519MLKEM768 / ?SecP256r1MLKEM768 / *P-256:?X25519:?P-224
+da3  | Dec 08 17:25:44.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da2  | Dec 08 17:25:43.379 [notice] Opening Directory listener on 0.0.0.0:80
+da1  | Dec 08 17:25:43.000 [notice] Your Tor server's identity key fingerprint is 'da1 61FBE04AD233AECD3D2D6102EB847DB99674123A'
+da2  | Dec 08 17:25:43.379 [notice] Opened Directory listener connection (ready) on 0.0.0.0:80
+da1  | Dec 08 17:25:43.000 [notice] Your Tor server's identity key ed25519 fingerprint is 'da1 d7pT1sdZtT5liH9ScGsMdEslrysVn5QFzjjD76iVfBc'
+da3  | Dec 08 17:25:46.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da1  | Dec 08 17:25:43.000 [warn] Cannot open fingerprint file '/var/lib/tor/.tor/approved-routers'. That's ok.
+da3  | Dec 08 17:25:46.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da1  | Dec 08 17:25:43.000 [notice] Parsing GEOIP IPv4 file /usr/share/tor/geoip.
+da3  | Dec 08 17:25:49.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da1  | Dec 08 17:25:43.000 [notice] Parsing GEOIP IPv6 file /usr/share/tor/geoip6.
+da3  | Dec 08 17:25:52.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da2  | Dec 08 17:25:43.000 [notice] Set list of supported TLS groups to: ?*X25519MLKEM768 / ?SecP256r1MLKEM768 / *P-256:?X25519:?P-224
+da2  | Dec 08 17:25:43.000 [notice] Your Tor server's identity key fingerprint is 'da2 9083CD9552391E8108125F6F1421F974466784EC'
+da2  | Dec 08 17:25:43.000 [notice] Your Tor server's identity key ed25519 fingerprint is 'da2 c02OzuiMmz8vj5wbAyLPxCaB2jn3kx0lLX48cS8oKyk'
+da3  | Dec 08 17:25:52.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da2  | Dec 08 17:25:43.000 [warn] Cannot open fingerprint file '/var/lib/tor/.tor/approved-routers'. That's ok.
+da3  | Dec 08 17:26:08.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da1  | Dec 08 17:25:43.000 [notice] Configured to measure statistics. Look for the *-stats files that will first be written to the data directory in 24 hours from now.
+da3  | Dec 08 17:26:11.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da2  | Dec 08 17:25:43.000 [notice] Parsing GEOIP IPv4 file /usr/share/tor/geoip.
+da1  | Dec 08 17:25:43.000 [notice] Bootstrapped 0% (starting): Starting
+da2  | Dec 08 17:25:43.000 [notice] Parsing GEOIP IPv6 file /usr/share/tor/geoip6.
+da1  | Dec 08 17:25:43.000 [notice] Starting with guard context "default"
+da2  | Dec 08 17:25:43.000 [notice] Configured to measure statistics. Look for the *-stats files that will first be written to the data directory in 24 hours from now.
+da2  | Dec 08 17:25:43.000 [notice] Bootstrapped 0% (starting): Starting
+da2  | Dec 08 17:25:43.000 [notice] Starting with guard context "default"
+da2  | Dec 08 17:25:43.000 [warn] Could not open "/var/lib/tor/.tor/sr-state": No such file or directory
+da3  | Dec 08 17:26:17.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da2  | Dec 08 17:25:43.000 [warn] SR: Unable to read SR state file "/var/lib/tor/.tor/sr-state"
+da1  | Dec 08 17:25:43.000 [warn] Could not open "/var/lib/tor/.tor/sr-state": No such file or directory
+da2  | Dec 08 17:25:44.000 [notice] Scheduling voting.  Known authority IDs are EF33D059DE52A812E12AD74638041E5E6B3A9D0F, C9AA968879F7AEA74372AEEAE8F91A53BA91FF22, 17F101479EE46DB78316457C5EA64E3C5594868C. Mine is C9AA968879F7AEA74372AEEAE8F91A53BA91FF22.
+da1  | Dec 08 17:25:43.000 [warn] SR: Unable to read SR state file "/var/lib/tor/.tor/sr-state"
+da2  | Dec 08 17:25:44.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da3  | Dec 08 17:26:22.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da1  | Dec 08 17:25:44.000 [notice] Scheduling voting.  Known authority IDs are EF33D059DE52A812E12AD74638041E5E6B3A9D0F, C9AA968879F7AEA74372AEEAE8F91A53BA91FF22, 17F101479EE46DB78316457C5EA64E3C5594868C. Mine is EF33D059DE52A812E12AD74638041E5E6B3A9D0F.
+da3  | Dec 08 17:26:42.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da1  | Dec 08 17:25:44.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da3  | Dec 08 17:26:50.000 [notice] da1 posted a vote to me from 10.5.1.10.
+da3  | Dec 08 17:26:50.000 [notice] Time to vote.
+da2  | Dec 08 17:25:44.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da3  | Dec 08 17:26:50.000 [notice] Choosing valid-after time in vote as 2026-12-08 17:27:30: consensus_set=0, last_interval=150
+da1  | Dec 08 17:25:44.000 [warn] We just marked ourself as down. Are your external addresses reachable?
+da3  | Dec 08 17:26:50.000 [notice] Retrieved da3's vote from self.
+da2  | Dec 08 17:25:45.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da3  | Dec 08 17:26:50.000 [notice] Vote posted.
+da2  | Dec 08 17:25:46.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da3  | Dec 08 17:26:50.000 [notice] Uploaded my vote to dirserver 10.5.1.11:80
+da3  | Dec 08 17:26:50.000 [notice] Uploaded my vote to dirserver 10.5.1.10:80
+da3  | Dec 08 17:26:50.000 [notice] da2 posted a vote to me from 10.5.1.11.
+da2  | Dec 08 17:25:48.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da3  | Dec 08 17:26:55.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da3  | Dec 08 17:27:00.000 [notice] Time to fetch any votes that we're missing.
+da3  | Dec 08 17:27:10.000 [notice] Got a signature from 10.5.1.10. Queuing it for the next consensus.
+da1  | Dec 08 17:25:44.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da2  | Dec 08 17:25:49.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da1  | Dec 08 17:25:44.000 [warn] We just marked ourself as down. Are your external addresses reachable?
+da3  | Dec 08 17:27:10.000 [notice] Time to compute a consensus.
+da1  | Dec 08 17:25:46.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da3  | Dec 08 17:27:10.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=7 M=1 E=1 D=1 T=10
+da2  | Dec 08 17:25:49.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da3  | Dec 08 17:27:10.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 3.429000 != Mtotal 2.571000. G=6 M=0 E=0 D=0 T=6. Wgg=0.571500 Wgd=0.000000 Wmg=0.428500 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+da3  | Dec 08 17:27:10.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=7 M=1 E=1 D=1 T=10
+da1  | Dec 08 17:25:46.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da3  | Dec 08 17:27:10.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 3.429000 != Mtotal 2.571000. G=6 M=0 E=0 D=0 T=6. Wgg=0.571500 Wgd=0.000000 Wmg=0.428500 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+da1  | Dec 08 17:25:48.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da3  | Dec 08 17:27:10.000 [notice] Added a signature for da1 from pending.
+da1  | Dec 08 17:25:49.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da3  | Dec 08 17:27:10.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-ns.
+da1  | Dec 08 17:25:51.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da2  | Dec 08 17:25:50.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da3  | Dec 08 17:27:10.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-microdesc.
+da2  | Dec 08 17:25:50.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da1  | Dec 08 17:25:52.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da2  | Dec 08 17:25:52.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da1  | Dec 08 17:25:54.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da2  | Dec 08 17:25:52.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da3  | Dec 08 17:27:10.000 [notice] Added 2 pending signatures while building consensus.
+da2  | Dec 08 17:25:55.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da2  | Dec 08 17:26:00.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da1  | Dec 08 17:25:54.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da2  | Dec 08 17:26:02.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da3  | Dec 08 17:27:10.000 [notice] Consensus computed; uploading signature(s)
+da3  | Dec 08 17:27:10.000 [notice] Signature(s) posted.
+da3  | Dec 08 17:27:10.000 [notice] Uploaded signature(s) to dirserver 10.5.1.11:80
+da1  | Dec 08 17:25:56.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da3  | Dec 08 17:27:10.000 [notice] Uploaded signature(s) to dirserver 10.5.1.10:80
+da1  | Dec 08 17:25:57.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da3  | Dec 08 17:27:10.000 [notice] Got a signature from 10.5.1.11. Adding it to the pending consensus.
+da3  | Dec 08 17:27:10.000 [notice] Added a signature for da2 from 10.5.1.11.
+da3  | Dec 08 17:27:18.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da3  | Dec 08 17:27:20.000 [notice] Time to fetch any signatures that we're missing.
+da2  | Dec 08 17:26:02.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da1  | Dec 08 17:26:00.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da1  | Dec 08 17:26:04.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da2  | Dec 08 17:26:12.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da1  | Dec 08 17:26:04.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da1  | Dec 08 17:26:08.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da2  | Dec 08 17:26:14.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da3  | Dec 08 17:27:30.000 [notice] Time to publish the consensus and discard old votes
+da2  | Dec 08 17:26:20.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da3  | Dec 08 17:27:30.000 [notice] Published ns consensus
+da2  | Dec 08 17:26:27.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da3  | Dec 08 17:27:30.000 [notice] The current consensus has no exit nodes. Tor can only build internal paths, such as paths to onion services.
+da2  | Dec 08 17:26:50.000 [notice] da1 posted a vote to me from 10.5.1.10.
+da3  | Dec 08 17:27:30.000 [warn] No available nodes when trying to choose node. Failing.
+da2  | Dec 08 17:26:50.000 [notice] da3 posted a vote to me from 10.5.1.12.
+da3  | Dec 08 17:27:30.000 [notice] Published microdesc consensus
+da2  | Dec 08 17:26:50.000 [notice] Time to vote.
+da3  | Dec 08 17:27:30.000 [warn] Could not find a node that matches the configured _HSLayer2Nodes set
+da2  | Dec 08 17:26:50.000 [notice] Choosing valid-after time in vote as 2026-12-08 17:27:30: consensus_set=0, last_interval=150
+da1  | Dec 08 17:26:09.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da3  | Dec 08 17:27:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:27:30.000 [notice] Our circuit 0 (id: 1) died due to an invalid selected path, purpose Hidden service: Pre-built vanguard circuit. This may be a torrc configuration issue, or a bug.
+da3  | Dec 08 17:27:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:27:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:27:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:26:50.000 [notice] Retrieved da2's vote from self.
+da3  | Dec 08 17:27:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:26:50.000 [notice] Vote posted.
+da3  | Dec 08 17:27:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:26:50.000 [notice] Uploaded my vote to dirserver 10.5.1.12:80
+da1  | Dec 08 17:26:13.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da3  | Dec 08 17:27:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:27:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:26:50.000 [notice] Uploaded my vote to dirserver 10.5.1.10:80
+da3  | Dec 08 17:27:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:27:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:26:25.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da3  | Dec 08 17:27:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:26:26.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da3  | Dec 08 17:27:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:26:27.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da2  | Dec 08 17:26:53.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da2  | Dec 08 17:26:54.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da2  | Dec 08 17:27:00.000 [notice] Time to fetch any votes that we're missing.
+da3  | Dec 08 17:27:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:01.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da3  | Dec 08 17:27:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:10.000 [notice] Got a signature from 10.5.1.10. Queuing it for the next consensus.
+da2  | Dec 08 17:27:10.000 [notice] Got a signature from 10.5.1.12. Queuing it for the next consensus.
+da1  | Dec 08 17:26:28.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da2  | Dec 08 17:27:10.000 [notice] Time to compute a consensus.
+da3  | Dec 08 17:27:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:26:30.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da3  | Dec 08 17:27:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:27:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:27:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:10.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=7 M=1 E=1 D=1 T=10
+da1  | Dec 08 17:26:35.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da2  | Dec 08 17:27:10.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 3.429000 != Mtotal 2.571000. G=6 M=0 E=0 D=0 T=6. Wgg=0.571500 Wgd=0.000000 Wmg=0.428500 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+da2  | Dec 08 17:27:10.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=7 M=1 E=1 D=1 T=10
+da1  | Dec 08 17:26:37.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da1  | Dec 08 17:26:39.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da2  | Dec 08 17:27:10.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 3.429000 != Mtotal 2.571000. G=6 M=0 E=0 D=0 T=6. Wgg=0.571500 Wgd=0.000000 Wmg=0.428500 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+da2  | Dec 08 17:27:10.000 [notice] Added a signature for da1 from pending.
+da2  | Dec 08 17:27:10.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-ns.
+da1  | Dec 08 17:26:40.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da2  | Dec 08 17:27:10.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-microdesc.
+da3  | Dec 08 17:27:48.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:10.000 [notice] Added a signature for da3 from pending.
+da3  | Dec 08 17:27:49.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:10.000 [notice] Added 4 pending signatures while building consensus.
+da2  | Dec 08 17:27:10.000 [notice] Consensus computed; uploading signature(s)
+da2  | Dec 08 17:27:10.000 [notice] Signature(s) posted.
+da2  | Dec 08 17:27:10.000 [notice] Uploaded signature(s) to dirserver 10.5.1.12:80
+da2  | Dec 08 17:27:10.000 [notice] Uploaded signature(s) to dirserver 10.5.1.10:80
+da3  | Dec 08 17:27:50.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:27:51.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:26:43.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da2  | Dec 08 17:27:15.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.10:80 while fetching consensus directory.
+da1  | Dec 08 17:26:50.000 [notice] Time to vote.
+da1  | Dec 08 17:26:50.000 [notice] Choosing valid-after time in vote as 2026-12-08 17:27:30: consensus_set=0, last_interval=150
+da1  | Dec 08 17:26:50.000 [notice] Retrieved da1's vote from self.
+da3  | Dec 08 17:27:52.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:27:53.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:26:50.000 [notice] Vote posted.
+da2  | Dec 08 17:27:20.000 [notice] Time to fetch any signatures that we're missing.
+da1  | Dec 08 17:26:50.000 [notice] Uploaded my vote to dirserver 10.5.1.11:80
+da1  | Dec 08 17:26:50.000 [notice] Uploaded my vote to dirserver 10.5.1.12:80
+da1  | Dec 08 17:26:50.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da3  | Dec 08 17:27:54.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:26:50.000 [notice] da3 posted a vote to me from 10.5.1.12.
+da3  | Dec 08 17:27:55.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:26:50.000 [notice] da2 posted a vote to me from 10.5.1.11.
+da3  | Dec 08 17:27:56.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:26:52.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.12:80 while fetching consensus directory.
+da3  | Dec 08 17:27:57.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:26:57.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da3  | Dec 08 17:27:58.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:00.000 [notice] Time to fetch any votes that we're missing.
+da3  | Dec 08 17:27:59.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:10.000 [notice] Time to compute a consensus.
+da3  | Dec 08 17:28:00.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:10.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=7 M=1 E=1 D=1 T=10
+da3  | Dec 08 17:28:01.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:02.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:30.000 [notice] Time to publish the consensus and discard old votes
+da3  | Dec 08 17:28:03.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:04.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:10.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 3.429000 != Mtotal 2.571000. G=6 M=0 E=0 D=0 T=6. Wgg=0.571500 Wgd=0.000000 Wmg=0.428500 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+da3  | Dec 08 17:28:05.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:30.000 [notice] Published ns consensus
+da2  | Dec 08 17:27:30.000 [notice] The current consensus has no exit nodes. Tor can only build internal paths, such as paths to onion services.
+da2  | Dec 08 17:27:30.000 [warn] No available nodes when trying to choose node. Failing.
+da3  | Dec 08 17:28:06.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:30.000 [notice] Published microdesc consensus
+da3  | Dec 08 17:28:07.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:30.000 [warn] Could not find a node that matches the configured _HSLayer2Nodes set
+da3  | Dec 08 17:28:08.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:10.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=7 M=1 E=1 D=1 T=10
+da2  | Dec 08 17:27:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:30.000 [notice] Our circuit 0 (id: 1) died due to an invalid selected path, purpose Hidden service: Pre-built vanguard circuit. This may be a torrc configuration issue, or a bug.
+da2  | Dec 08 17:27:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:09.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:10.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 3.429000 != Mtotal 2.571000. G=6 M=0 E=0 D=0 T=6. Wgg=0.571500 Wgd=0.000000 Wmg=0.428500 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+da1  | Dec 08 17:27:10.000 [notice] Consensus computed; uploading signature(s)
+da1  | Dec 08 17:27:10.000 [notice] Signature(s) posted.
+da1  | Dec 08 17:27:10.000 [notice] Uploaded signature(s) to dirserver 10.5.1.11:80
+da1  | Dec 08 17:27:10.000 [notice] Uploaded signature(s) to dirserver 10.5.1.12:80
+da2  | Dec 08 17:27:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:10.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:10.000 [notice] Got a signature from 10.5.1.12. Adding it to the pending consensus.
+da3  | Dec 08 17:28:11.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:12.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:10.000 [notice] Added a signature for da3 from 10.5.1.12.
+da3  | Dec 08 17:28:13.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:10.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-ns.
+da3  | Dec 08 17:28:14.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:10.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-microdesc.
+da3  | Dec 08 17:28:15.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:10.000 [notice] Got a signature from 10.5.1.11. Adding it to the pending consensus.
+da3  | Dec 08 17:28:16.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:17.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:18.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:19.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:20.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:10.000 [notice] Added a signature for da2 from 10.5.1.11.
+da3  | Dec 08 17:28:21.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:20.000 [notice] Time to fetch any signatures that we're missing.
+da3  | Dec 08 17:28:22.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:22.000 [warn] Received http status code 404 ("Not found") from server 10.5.1.11:80 while fetching consensus directory.
+da3  | Dec 08 17:28:23.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:30.000 [notice] Time to publish the consensus and discard old votes
+da3  | Dec 08 17:28:24.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:30.000 [notice] Published ns consensus
+da2  | Dec 08 17:27:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:25.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:30.000 [notice] The current consensus has no exit nodes. Tor can only build internal paths, such as paths to onion services.
+da3  | Dec 08 17:28:26.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:30.000 [warn] No available nodes when trying to choose node. Failing.
+da1  | Dec 08 17:27:30.000 [notice] Published microdesc consensus
+da2  | Dec 08 17:27:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:27.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:28.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:30.000 [warn] Could not find a node that matches the configured _HSLayer2Nodes set
+da1  | Dec 08 17:27:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:30.000 [notice] Our circuit 0 (id: 1) died due to an invalid selected path, purpose Hidden service: Pre-built vanguard circuit. This may be a torrc configuration issue, or a bug.
+da1  | Dec 08 17:27:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:29.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:48.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:49.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:50.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:51.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:52.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:53.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:54.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:56.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:57.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:58.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:27:59.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:00.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:01.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:02.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:03.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:48.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:04.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:49.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:05.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:50.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:06.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:51.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:07.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:52.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:08.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:53.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:09.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:54.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:10.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:55.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:11.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:56.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:12.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:57.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:58.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:27:59.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:00.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:13.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:48.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:49.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:14.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:01.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:02.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:03.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:15.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:04.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:05.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:06.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:50.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:07.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:08.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:16.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:09.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:10.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:17.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:11.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:51.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:12.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:52.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:13.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:53.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:18.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:54.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:14.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:19.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:55.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:20.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:56.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:57.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:58.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:21.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:28:59.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:22.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:00.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:23.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:01.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:15.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:16.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:24.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:17.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:02.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:18.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:19.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:20.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:25.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:21.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:26.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:03.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:27.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:04.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:28.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:05.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:29.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:22.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:23.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:06.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:07.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:24.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:08.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:25.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:09.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:26.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:10.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:27.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:11.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:28.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:12.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:29.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:13.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:14.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:15.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:16.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:17.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:18.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:19.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:20.000 [notice] da1 posted a vote to me from 10.5.1.10.
+da2  | Dec 08 17:28:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:48.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:49.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:50.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:51.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:52.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:20.000 [notice] Time to vote.
+da1  | Dec 08 17:28:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:20.000 [notice] Choosing valid-after time in vote as 2026-12-08 17:30:00: consensus_set=1, last_interval=300
+da1  | Dec 08 17:28:48.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:20.000 [notice] Retrieved da3's vote from self.
+da3  | Dec 08 17:29:20.000 [notice] Vote posted.
+da2  | Dec 08 17:28:53.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:20.000 [notice] Uploaded my vote to dirserver 10.5.1.10:80
+da3  | Dec 08 17:29:20.000 [notice] Uploaded my vote to dirserver 10.5.1.11:80
+da1  | Dec 08 17:28:49.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:54.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:55.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:50.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:56.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:51.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:57.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:20.000 [notice] da2 posted a vote to me from 10.5.1.11.
+da1  | Dec 08 17:28:52.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:20.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:53.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:58.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:54.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:55.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:28:59.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:21.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:56.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:57.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:58.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:22.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:28:59.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:23.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:00.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:24.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:01.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:00.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:25.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:01.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:26.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:02.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:03.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:02.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:27.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:03.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:04.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:29.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:05.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:06.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:07.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:08.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:09.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:10.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:11.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:12.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:13.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:14.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:15.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:04.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:16.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:05.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:06.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:17.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:07.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:18.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:08.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:09.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:30.000 [notice] Time to fetch any votes that we're missing.
+da3  | Dec 08 17:29:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:10.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:11.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:12.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:13.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:14.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:15.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:19.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:16.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:17.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:18.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:19.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:20.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:20.000 [notice] Time to vote.
+da2  | Dec 08 17:29:20.000 [notice] da1 posted a vote to me from 10.5.1.10.
+da1  | Dec 08 17:29:20.000 [notice] Choosing valid-after time in vote as 2026-12-08 17:30:00: consensus_set=1, last_interval=300
+da3  | Dec 08 17:29:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:20.000 [notice] da3 posted a vote to me from 10.5.1.12.
+da1  | Dec 08 17:29:20.000 [notice] Retrieved da1's vote from self.
+da2  | Dec 08 17:29:20.000 [notice] Time to vote.
+da3  | Dec 08 17:29:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:20.000 [notice] Choosing valid-after time in vote as 2026-12-08 17:30:00: consensus_set=1, last_interval=300
+da3  | Dec 08 17:29:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:20.000 [notice] Retrieved da2's vote from self.
+da3  | Dec 08 17:29:40.000 [notice] Got a signature from 10.5.1.10. Queuing it for the next consensus.
+da3  | Dec 08 17:29:40.000 [notice] Time to compute a consensus.
+da2  | Dec 08 17:29:20.000 [notice] Vote posted.
+da3  | Dec 08 17:29:40.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=7 M=1 E=1 D=1 T=10
+da2  | Dec 08 17:29:20.000 [notice] Uploaded my vote to dirserver 10.5.1.10:80
+da1  | Dec 08 17:29:20.000 [notice] Vote posted.
+da3  | Dec 08 17:29:40.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 3.429000 != Mtotal 2.571000. G=6 M=0 E=0 D=0 T=6. Wgg=0.571500 Wgd=0.000000 Wmg=0.428500 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+da1  | Dec 08 17:29:20.000 [notice] Uploaded my vote to dirserver 10.5.1.12:80
+da2  | Dec 08 17:29:20.000 [notice] Uploaded my vote to dirserver 10.5.1.12:80
+da1  | Dec 08 17:29:20.000 [notice] Uploaded my vote to dirserver 10.5.1.11:80
+da3  | Dec 08 17:29:40.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=7 M=1 E=1 D=1 T=10
+da1  | Dec 08 17:29:20.000 [notice] da3 posted a vote to me from 10.5.1.12.
+da3  | Dec 08 17:29:40.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 3.429000 != Mtotal 2.571000. G=6 M=0 E=0 D=0 T=6. Wgg=0.571500 Wgd=0.000000 Wmg=0.428500 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+da2  | Dec 08 17:29:21.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:20.000 [notice] da2 posted a vote to me from 10.5.1.11.
+da3  | Dec 08 17:29:40.000 [notice] Added a signature for da1 from pending.
+da1  | Dec 08 17:29:20.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:22.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:21.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:23.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:22.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:23.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:24.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:24.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:25.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:25.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:26.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:26.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:27.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:28.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:40.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-ns.
+da3  | Dec 08 17:29:40.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-microdesc.
+da3  | Dec 08 17:29:40.000 [notice] Added 2 pending signatures while building consensus.
+da2  | Dec 08 17:29:29.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:40.000 [notice] Consensus computed; uploading signature(s)
+da1  | Dec 08 17:29:27.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:40.000 [notice] Signature(s) posted.
+da1  | Dec 08 17:29:28.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:40.000 [notice] Uploaded signature(s) to dirserver 10.5.1.11:80
+da3  | Dec 08 17:29:40.000 [notice] Uploaded signature(s) to dirserver 10.5.1.10:80
+da3  | Dec 08 17:29:40.000 [notice] Got a signature from 10.5.1.11. Adding it to the pending consensus.
+da3  | Dec 08 17:29:40.000 [notice] Added a signature for da2 from 10.5.1.11.
+da3  | Dec 08 17:29:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:29.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:30.000 [notice] Time to fetch any votes that we're missing.
+da2  | Dec 08 17:29:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:30.000 [notice] Time to fetch any votes that we're missing.
+da3  | Dec 08 17:29:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:48.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:49.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:50.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:50.000 [notice] Time to fetch any signatures that we're missing.
+da3  | Dec 08 17:29:51.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:52.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:53.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:54.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:40.000 [notice] Got a signature from 10.5.1.10. Queuing it for the next consensus.
+da2  | Dec 08 17:29:40.000 [notice] Got a signature from 10.5.1.12. Queuing it for the next consensus.
+da3  | Dec 08 17:29:55.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:29:56.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:40.000 [notice] Time to compute a consensus.
+da3  | Dec 08 17:29:57.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:40.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=7 M=1 E=1 D=1 T=10
+da3  | Dec 08 17:29:58.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:40.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 3.429000 != Mtotal 2.571000. G=6 M=0 E=0 D=0 T=6. Wgg=0.571500 Wgd=0.000000 Wmg=0.428500 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+da3  | Dec 08 17:29:59.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:40.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=7 M=1 E=1 D=1 T=10
+da3  | Dec 08 17:30:00.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:40.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 3.429000 != Mtotal 2.571000. G=6 M=0 E=0 D=0 T=6. Wgg=0.571500 Wgd=0.000000 Wmg=0.428500 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+da1  | Dec 08 17:29:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:00.000 [notice] Time to publish the consensus and discard old votes
+da3  | Dec 08 17:30:00.000 [notice] Published ns consensus
+da3  | Dec 08 17:30:00.000 [warn] No available nodes when trying to choose node. Failing.
+da2  | Dec 08 17:29:40.000 [notice] Added a signature for da1 from pending.
+da1  | Dec 08 17:29:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:40.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-ns.
+da1  | Dec 08 17:29:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:40.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-microdesc.
+da1  | Dec 08 17:29:40.000 [notice] Time to compute a consensus.
+da3  | Dec 08 17:30:00.000 [notice] Published microdesc consensus
+da3  | Dec 08 17:30:01.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:40.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=7 M=1 E=1 D=1 T=10
+da3  | Dec 08 17:30:02.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:03.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:40.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 3.429000 != Mtotal 2.571000. G=6 M=0 E=0 D=0 T=6. Wgg=0.571500 Wgd=0.000000 Wmg=0.428500 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+da1  | Dec 08 17:29:40.000 [notice] Computed bandwidth weights for Case 3a (E scarce) with v10: G=7 M=1 E=1 D=1 T=10
+da1  | Dec 08 17:29:40.000 [warn] Bw Weight Failure for Case 3a (E scarce): NStotal 3.429000 != Mtotal 2.571000. G=6 M=0 E=0 D=0 T=6. Wgg=0.571500 Wgd=0.000000 Wmg=0.428500 Wme=0.000000 Wmd=0.000000 Wee=1.000000 Wed=1.000000
+da3  | Dec 08 17:30:04.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:40.000 [notice] Consensus computed; uploading signature(s)
+da1  | Dec 08 17:29:40.000 [notice] Signature(s) posted.
+da2  | Dec 08 17:29:40.000 [notice] Added a signature for da3 from pending.
+da3  | Dec 08 17:30:05.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:40.000 [notice] Uploaded signature(s) to dirserver 10.5.1.11:80
+da3  | Dec 08 17:30:06.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:40.000 [notice] Uploaded signature(s) to dirserver 10.5.1.12:80
+da3  | Dec 08 17:30:07.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:40.000 [notice] Got a signature from 10.5.1.12. Adding it to the pending consensus.
+da3  | Dec 08 17:30:08.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:40.000 [notice] Added a signature for da3 from 10.5.1.12.
+da3  | Dec 08 17:30:09.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:40.000 [notice] Added 4 pending signatures while building consensus.
+da3  | Dec 08 17:30:10.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:40.000 [notice] Consensus computed; uploading signature(s)
+da1  | Dec 08 17:29:40.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-ns.
+da2  | Dec 08 17:29:40.000 [notice] Signature(s) posted.
+da2  | Dec 08 17:29:40.000 [notice] Uploaded signature(s) to dirserver 10.5.1.12:80
+da2  | Dec 08 17:29:40.000 [notice] Uploaded signature(s) to dirserver 10.5.1.10:80
+da3  | Dec 08 17:30:11.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:12.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:13.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:14.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:15.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:16.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:40.000 [notice] Exported consensus transparency file /var/lib/tor/.tor/consensus-transparency-microdesc.
+da1  | Dec 08 17:29:40.000 [notice] Got a signature from 10.5.1.11. Adding it to the pending consensus.
+da1  | Dec 08 17:29:40.000 [notice] Added a signature for da2 from 10.5.1.11.
+da3  | Dec 08 17:30:17.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:18.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:19.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:20.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:48.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:21.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:49.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:50.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:22.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:50.000 [notice] Time to fetch any signatures that we're missing.
+da3  | Dec 08 17:30:23.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:51.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:48.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:49.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:24.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:50.000 [notice] Time to fetch any signatures that we're missing.
+da3  | Dec 08 17:30:25.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:50.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:52.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:26.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:27.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:51.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:28.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:53.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:54.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:52.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:55.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:29.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:56.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:57.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:53.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:58.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:54.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:29:59.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:00.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:00.000 [notice] Time to publish the consensus and discard old votes
+da1  | Dec 08 17:29:55.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:00.000 [notice] Published ns consensus
+da1  | Dec 08 17:29:56.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:57.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:00.000 [warn] No available nodes when trying to choose node. Failing.
+da1  | Dec 08 17:29:58.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:29:59.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:00.000 [notice] Published microdesc consensus
+da2  | Dec 08 17:30:01.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:00.000 [notice] Time to publish the consensus and discard old votes
+da2  | Dec 08 17:30:02.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:00.000 [notice] Published ns consensus
+da2  | Dec 08 17:30:03.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:04.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:05.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:06.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:07.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:00.000 [warn] No available nodes when trying to choose node. Failing.
+da1  | Dec 08 17:30:00.000 [notice] Published microdesc consensus
+da2  | Dec 08 17:30:08.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:09.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:00.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:01.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:02.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:10.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:11.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:12.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:13.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:14.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:15.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:16.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:17.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:18.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:03.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:19.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:48.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:20.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:04.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:21.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:05.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:06.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:07.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:08.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:09.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:49.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:10.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:11.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:50.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:12.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:13.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:22.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:51.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:14.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:23.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:15.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:24.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:52.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:25.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:16.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:26.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:17.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:27.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:53.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:18.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:28.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:19.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:20.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:29.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:54.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:55.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:56.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:57.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:58.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:30:59.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:21.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:00.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:22.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:01.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:02.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:23.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:03.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:24.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:04.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:25.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:26.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:27.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:05.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:28.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:06.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:29.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:07.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:08.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:09.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:10.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:11.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:12.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:13.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:14.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:15.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:16.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:17.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:18.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:19.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:20.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:21.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:22.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:48.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:49.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:50.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:51.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:52.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:53.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:54.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:55.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:23.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:56.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:24.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:57.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:48.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:58.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:25.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:26.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:27.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:49.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:28.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:50.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:29.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:51.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:53.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:54.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:55.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:56.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:30:59.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:57.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:00.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:01.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:02.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:03.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:04.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:05.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:58.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:30:59.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:00.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:01.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:06.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:02.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:07.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:08.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:09.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:10.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:03.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:04.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:11.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:05.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:12.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:06.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:13.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:07.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:08.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:09.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:14.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:48.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:15.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:16.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:49.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:17.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:50.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:18.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:51.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:52.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:19.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:53.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:20.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:21.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:54.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:22.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:55.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:23.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:56.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:24.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:57.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:10.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:58.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:11.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:31:59.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:00.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:25.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:01.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:26.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:12.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:13.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:14.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:02.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:15.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:16.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:03.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:27.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:04.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:05.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:17.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:06.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:18.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:19.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:28.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:20.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:21.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:29.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:22.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:23.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:24.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:07.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:25.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:08.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:09.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:26.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:10.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:11.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:12.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:27.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:28.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:29.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:13.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:14.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:15.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:16.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:17.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:18.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:19.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:20.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:21.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:22.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:23.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:24.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:25.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:26.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:27.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:28.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:48.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:29.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:30.000 [warn] Could not find a node that matches the configured _HSLayer2Nodes set [298 similar message(s) suppressed in last 300 seconds]
+da1  | Dec 08 17:31:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:49.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:48.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:49.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:50.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:51.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:52.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:53.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:50.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:54.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:51.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:55.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:56.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:52.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:53.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:54.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:57.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:58.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:55.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:56.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:57.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:58.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:31:59.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:00.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:31:59.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:00.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:01.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:01.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:02.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:02.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:03.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:03.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:04.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:04.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:05.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:05.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:06.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:06.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:07.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:07.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:08.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:09.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:10.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:08.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:11.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:12.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:09.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:13.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:10.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:14.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:11.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:15.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:12.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:16.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:13.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da3  | Dec 08 17:32:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:17.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:18.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:14.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:19.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:15.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:20.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:16.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:17.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:21.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:22.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:18.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:23.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:19.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:24.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:25.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:26.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:20.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:27.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:21.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:22.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:28.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:23.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:24.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:25.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:29.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:26.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:27.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:28.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:30.000 [warn] Could not find a node that matches the configured _HSLayer2Nodes set [298 similar message(s) suppressed in last 300 seconds]
+da1  | Dec 08 17:32:29.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:30.000 [warn] Could not find a node that matches the configured _HSLayer2Nodes set [298 similar message(s) suppressed in last 300 seconds]
+da1  | Dec 08 17:32:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:30.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:31.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:32.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:33.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:34.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:35.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:36.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:37.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:38.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:39.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:40.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:41.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:42.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:43.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:44.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:45.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:46.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da2  | Dec 08 17:32:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:47.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
+da1  | Dec 08 17:32:48.000 [notice] Failed to find node for hop #2 of our path. Discarding this circuit.
