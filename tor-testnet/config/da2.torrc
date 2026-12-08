@@ -1,0 +1,15 @@
+TestingTorNetwork 1
+AssumeReachable 1
+AddressDisableIPv6 1
+ControlPort 9051
+CookieAuthentication 1
+AuthoritativeDirectory 1
+V3AuthoritativeDirectory 1
+DirPort 80 IPv4Only
+ORPort 9001 IPv4Only
+SocksPort 0
+TestingDirAuthVoteGuard *
+TestingDirAuthVoteHSDir *
+Nickname da2
+Address 10.5.1.11
+ContactInfo da2 <da2 AT localhost>
