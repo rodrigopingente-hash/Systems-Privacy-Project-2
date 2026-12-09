@@ -1,0 +1,240 @@
+ConfigOptions {
+    general: GeneralOptions {
+        stop_time: Some(
+            Time {
+                value: 20,
+                prefix: Sec,
+            },
+        ),
+        seed: Some(
+            42,
+        ),
+        parallelism: Some(
+            2,
+        ),
+        bootstrap_end_time: Some(
+            Time {
+                value: 0,
+                prefix: Sec,
+            },
+        ),
+        log_level: Some(
+            Info,
+        ),
+        heartbeat_interval: Some(
+            Value(
+                Time {
+                    value: 1,
+                    prefix: Sec,
+                },
+            ),
+        ),
+        data_directory: Some(
+            "shadow.data",
+        ),
+        template_directory: None,
+        progress: Some(
+            false,
+        ),
+        model_unblocked_syscall_latency: Some(
+            true,
+        ),
+    },
+    network: NetworkOptions {
+        graph: Some(
+            OneGbitSwitch,
+        ),
+        use_shortest_path: Some(
+            true,
+        ),
+    },
+    experimental: ExperimentalOptions {
+        use_sched_fifo: Some(
+            false,
+        ),
+        use_syscall_counters: Some(
+            true,
+        ),
+        use_object_counters: Some(
+            true,
+        ),
+        use_preload_libc: Some(
+            true,
+        ),
+        use_preload_openssl_rng: Some(
+            true,
+        ),
+        use_preload_openssl_crypto: Some(
+            false,
+        ),
+        use_memory_manager: Some(
+            false,
+        ),
+        use_cpu_pinning: Some(
+            true,
+        ),
+        use_worker_spinning: Some(
+            true,
+        ),
+        runahead: Some(
+            Value(
+                Time {
+                    value: 1,
+                    prefix: Milli,
+                },
+            ),
+        ),
+        use_dynamic_runahead: Some(
+            false,
+        ),
+        socket_send_buffer: Some(
+            Bytes {
+                value: 131072,
+                prefix: Base,
+            },
+        ),
+        socket_send_autotune: Some(
+            true,
+        ),
+        socket_recv_buffer: Some(
+            Bytes {
+                value: 174760,
+                prefix: Base,
+            },
+        ),
+        socket_recv_autotune: Some(
+            true,
+        ),
+        interface_qdisc: Some(
+            Fifo,
+        ),
+        strace_logging_mode: Some(
+            Off,
+        ),
+        max_unapplied_cpu_latency: Some(
+            Time {
+                value: 1,
+                prefix: Micro,
+            },
+        ),
+        unblocked_syscall_latency: Some(
+            Time {
+                value: 1,
+                prefix: Micro,
+            },
+        ),
+        unblocked_vdso_latency: Some(
+            Time {
+                value: 10,
+                prefix: Nano,
+            },
+        ),
+        scheduler: Some(
+            ThreadPerCore,
+        ),
+        report_errors_to_stderr: Some(
+            true,
+        ),
+        use_new_tcp: Some(
+            false,
+        ),
+        native_preemption_enabled: Some(
+            false,
+        ),
+        native_preemption_native_interval: Some(
+            Time {
+                value: 100,
+                prefix: Milli,
+            },
+        ),
+        native_preemption_sim_interval: Some(
+            Time {
+                value: 10,
+                prefix: Milli,
+            },
+        ),
+    },
+    hosts: {
+        HostName(
+            "client",
+        ): HostOptions {
+            network_node_id: 0,
+            processes: [
+                ProcessOptions {
+                    path: "/usr/bin/curl",
+                    args: Str(
+                        "--noproxy '*' --fail --silent --show-error --max-time 10 --output received.bin --write-out HTTP_STATUS=%{http_code} http://server:8080/payload.bin",
+                    ),
+                    environment: {},
+                    start_time: Time {
+                        value: 5,
+                        prefix: Sec,
+                    },
+                    shutdown_time: None,
+                    shutdown_signal: Signal(
+                        SIGTERM,
+                    ),
+                    expected_final_state: Exited {
+                        exited: 0,
+                    },
+                },
+            ],
+            ip_addr: None,
+            bandwidth_down: None,
+            bandwidth_up: None,
+            host_options: HostDefaultOptions {
+                log_level: None,
+                pcap_enabled: Some(
+                    true,
+                ),
+                pcap_capture_size: Some(
+                    Bytes {
+                        value: 65535,
+                        prefix: Base,
+                    },
+                ),
+            },
+        },
+        HostName(
+            "server",
+        ): HostOptions {
+            network_node_id: 0,
+            processes: [
+                ProcessOptions {
+                    path: "/usr/bin/python3",
+                    args: Str(
+                        "-m http.server 8080 --bind 0.0.0.0 --directory /home/rodrigo/systems-privacy/experiments/01-simple-network/content",
+                    ),
+                    environment: {},
+                    start_time: Time {
+                        value: 1,
+                        prefix: Sec,
+                    },
+                    shutdown_time: None,
+                    shutdown_signal: Signal(
+                        SIGTERM,
+                    ),
+                    expected_final_state: Running(
+                        Running,
+                    ),
+                },
+            ],
+            ip_addr: None,
+            bandwidth_down: None,
+            bandwidth_up: None,
+            host_options: HostDefaultOptions {
+                log_level: None,
+                pcap_enabled: Some(
+                    true,
+                ),
+                pcap_capture_size: Some(
+                    Bytes {
+                        value: 65535,
+                        prefix: Base,
+                    },
+                ),
+            },
+        },
+    },
+}
+** Shadow completed successfully

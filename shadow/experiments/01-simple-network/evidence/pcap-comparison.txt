@@ -1,0 +1,20 @@
+
+=== client / eth0 ===
+f29b316cecb25a215ed425554732a51e74c6a7471d5ee79639458437d57dabbc  runs/run-01/hosts/client/eth0.pcap
+f29b316cecb25a215ed425554732a51e74c6a7471d5ee79639458437d57dabbc  runs/run-02/hosts/client/eth0.pcap
+RESULTADO: IDENTICOS
+
+=== client / lo ===
+7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d  runs/run-01/hosts/client/lo.pcap
+7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d  runs/run-02/hosts/client/lo.pcap
+RESULTADO: IDENTICOS
+
+=== server / eth0 ===
+20b8dcdf363efcbf8133968894895c4a85a6312061ce81a31e858780cf53ac69  runs/run-01/hosts/server/eth0.pcap
+20b8dcdf363efcbf8133968894895c4a85a6312061ce81a31e858780cf53ac69  runs/run-02/hosts/server/eth0.pcap
+RESULTADO: IDENTICOS
+
+=== server / lo ===
+7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d  runs/run-01/hosts/server/lo.pcap
+7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d  runs/run-02/hosts/server/lo.pcap
+RESULTADO: IDENTICOS

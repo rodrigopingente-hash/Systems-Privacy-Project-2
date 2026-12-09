@@ -1,0 +1,50 @@
+{
+    "run-01_payload_identical": true,
+    "run-01_payload_bytes": 65536,
+    "run-01_exit_code_ok": true,
+    "run-01_warnings": 10,
+    "run-01_http_200": true,
+    "run-02_payload_identical": true,
+    "run-02_payload_bytes": 65536,
+    "run-02_exit_code_ok": true,
+    "run-02_warnings": 10,
+    "run-02_http_200": true,
+    "client_eth0_identical": true,
+    "client_eth0_bytes": [
+        69152,
+        69152
+    ],
+    "client_eth0_sha256": [
+        "f29b316cecb25a215ed425554732a51e74c6a7471d5ee79639458437d57dabbc",
+        "f29b316cecb25a215ed425554732a51e74c6a7471d5ee79639458437d57dabbc"
+    ],
+    "client_lo_identical": true,
+    "client_lo_bytes": [
+        24,
+        24
+    ],
+    "client_lo_sha256": [
+        "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+        "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d"
+    ],
+    "server_eth0_identical": true,
+    "server_eth0_bytes": [
+        69152,
+        69152
+    ],
+    "server_eth0_sha256": [
+        "20b8dcdf363efcbf8133968894895c4a85a6312061ce81a31e858780cf53ac69",
+        "20b8dcdf363efcbf8133968894895c4a85a6312061ce81a31e858780cf53ac69"
+    ],
+    "server_lo_identical": true,
+    "server_lo_bytes": [
+        24,
+        24
+    ],
+    "server_lo_sha256": [
+        "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+        "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d"
+    ],
+    "statistics_identical": true,
+    "all_checks_passed": true
+}
