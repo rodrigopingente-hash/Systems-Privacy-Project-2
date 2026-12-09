@@ -1,0 +1,33 @@
+** Starting Shadow 3.3.0
+00:00:00.000001 [1783:shadow] n/a [INFO] [n/a] [shadow.rs:198] [shadow_rs::shadow] Shadow 3.3.0 — v3.3.0-0-g5a05740ba 2025-10-16--11:24:01
+00:00:00.000029 [1783:shadow] n/a [INFO] [n/a] [shadow.rs:198] [shadow_rs::shadow] GLib 2.80.0
+00:00:00.000030 [1783:shadow] n/a [INFO] [n/a] [shadow.rs:198] [shadow_rs::shadow] Built on 2026-12-09--13:18:52
+00:00:00.000030 [1783:shadow] n/a [INFO] [n/a] [shadow.rs:198] [shadow_rs::shadow] Built from git branch HEAD
+00:00:00.000030 [1783:shadow] n/a [INFO] [n/a] [shadow.rs:198] [shadow_rs::shadow] Shadow was built with PROFILE=release, OPT_LEVEL=3, DEBUG=false, RUSTFLAGS="-C force-frame-pointers=y", CFLAGS="-O3 -ggdb -fno-omit-frame-pointer -Wreturn-type -Wswitch -DNDEBUG"
+00:00:00.000031 [1783:shadow] n/a [INFO] [n/a] [shadow.rs:198] [shadow_rs::shadow] For more information, visit https://shadow.github.io or https://github.com/shadow
+00:00:00.000031 [1783:shadow] n/a [INFO] [n/a] [shadow.rs:200] [shadow_rs::shadow] Logging current startup arguments and environment
+00:00:00.000032 [1783:shadow] n/a [INFO] [n/a] [shadow.rs:447] [shadow_rs::shadow] arg: shadow
+00:00:00.000033 [1783:shadow] n/a [INFO] [n/a] [shadow.rs:447] [shadow_rs::shadow] arg: --data-directory
+00:00:00.000033 [1783:shadow] n/a [INFO] [n/a] [shadow.rs:447] [shadow_rs::shadow] arg: runs/run-01
+00:00:00.000033 [1783:shadow] n/a [INFO] [n/a] [shadow.rs:447] [shadow_rs::shadow] arg: shadow.yaml
+00:00:00.001193 [1783:shadow] n/a [INFO] [n/a] [sim_config.rs:362] [shadow_rs::core::sim_config] Resolved binary path "tgen" to "/home/rodrigo/.local/bin/tgen"
+00:00:00.002624 [1783:shadow] n/a [INFO] [n/a] [shadow.rs:224] [shadow_rs::shadow] Log message buffering is enabled for efficiency
+00:00:00.002643 [1783:shadow] n/a [WARN] [n/a] [tsc.c:192] [TscC_nativeCyclesPerSecond] Couldn't get CPU TSC frequency
+00:00:00.002643 [1783:shadow] n/a [WARN] [n/a] [manager.rs:80] [shadow_rs::core::manager] Couldn't find native TSC frequency. Emulated rdtsc may use a rate different than managed code expects
+00:00:00.002758 [1783:shadow] n/a [INFO] [n/a] [manager.rs:128] [shadow_rs::core::manager] Preloading the openssl crypto library is disabled
+00:00:00.002907 [1783:shadow] n/a [ERROR] [n/a] [shadow.rs:477] [shadow_rs::shadow::export] Failed to run the simulation
+Error: Failed to run the simulation
+00:00:00.002942 [1783:shadow] n/a [ERROR] [n/a] [shadow.rs:477] [shadow_rs::shadow::export] 
+Error: 
+00:00:00.002972 [1783:shadow] n/a [ERROR] [n/a] [shadow.rs:477] [shadow_rs::shadow::export] Caused by:
+Error: Caused by:
+00:00:00.003001 [1783:shadow] n/a [ERROR] [n/a] [shadow.rs:477] [shadow_rs::shadow::export]     0: Failed to initialize the manager
+Error:     0: Failed to initialize the manager
+00:00:00.003031 [1783:shadow] n/a [ERROR] [n/a] [shadow.rs:477] [shadow_rs::shadow::export]     1: Failed to create data directory '/home/rodrigo/systems-privacy/experiments/02-tgen-network/runs/run-01'
+Error:     1: Failed to create data directory '/home/rodrigo/systems-privacy/experiments/02-tgen-network/runs/run-01'
+00:00:00.003060 [1783:shadow] n/a [ERROR] [n/a] [shadow.rs:477] [shadow_rs::shadow::export]     2: File exists (os error 17)
+Error:     2: File exists (os error 17)
+** Shadow did not complete successfully: Failed to run the simulation
+**   File exists (os error 17)
+** See the log for details
+SIMULATION_EXIT_CODE=1

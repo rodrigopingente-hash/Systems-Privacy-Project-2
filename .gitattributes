@@ -25,3 +25,10 @@ shadow/experiments/01-simple-network/SHA256SUMS.txt -text
 
 # Preservacao binaria das evidencias da recuperacao
 results/validation/shadow-recovery/** -text
+
+# Preservacao integral das evidencias TGen
+shadow/experiments/02-tgen-network/** -text
+
+# Evidencias da instalacao TGen
+results/validation/tgen-installation/** -text
+docs/environment/tgen-installation.txt -text

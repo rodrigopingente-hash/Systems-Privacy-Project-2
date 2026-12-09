@@ -1,0 +1,217 @@
+{
+  "results": {
+    "run-01": {
+      "client1": {
+        "successful_streams": 10,
+        "stream_errors": 0,
+        "expected_streams": 10
+      },
+      "client2": {
+        "successful_streams": 10,
+        "stream_errors": 0,
+        "expected_streams": 10
+      },
+      "client3": {
+        "successful_streams": 10,
+        "stream_errors": 0,
+        "expected_streams": 10
+      },
+      "client4": {
+        "successful_streams": 10,
+        "stream_errors": 0,
+        "expected_streams": 10
+      },
+      "client5": {
+        "successful_streams": 10,
+        "stream_errors": 0,
+        "expected_streams": 10
+      },
+      "server": {
+        "successful_streams": 50,
+        "stream_errors": 0,
+        "expected_streams": 50
+      }
+    },
+    "run-02": {
+      "client1": {
+        "successful_streams": 10,
+        "stream_errors": 0,
+        "expected_streams": 10
+      },
+      "client2": {
+        "successful_streams": 10,
+        "stream_errors": 0,
+        "expected_streams": 10
+      },
+      "client3": {
+        "successful_streams": 10,
+        "stream_errors": 0,
+        "expected_streams": 10
+      },
+      "client4": {
+        "successful_streams": 10,
+        "stream_errors": 0,
+        "expected_streams": 10
+      },
+      "client5": {
+        "successful_streams": 10,
+        "stream_errors": 0,
+        "expected_streams": 10
+      },
+      "server": {
+        "successful_streams": 50,
+        "stream_errors": 0,
+        "expected_streams": 50
+      }
+    }
+  },
+  "pcap_comparison": {
+    "client1/eth0": {
+      "run_01_sha256": "a1aa97db1e22b0af4f1b5ccd341a250bebc0dca6317036647508b9882e363e86",
+      "run_02_sha256": "a1aa97db1e22b0af4f1b5ccd341a250bebc0dca6317036647508b9882e363e86",
+      "size_bytes": 22655095,
+      "identical": true
+    },
+    "client1/lo": {
+      "run_01_sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "run_02_sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "size_bytes": 24,
+      "identical": true
+    },
+    "client2/eth0": {
+      "run_01_sha256": "228ff4b95bb2676b10129ebd91268211cc4c4bc7221aff59f028c4a2b0e1d0b0",
+      "run_02_sha256": "228ff4b95bb2676b10129ebd91268211cc4c4bc7221aff59f028c4a2b0e1d0b0",
+      "size_bytes": 22814770,
+      "identical": true
+    },
+    "client2/lo": {
+      "run_01_sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "run_02_sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "size_bytes": 24,
+      "identical": true
+    },
+    "client3/eth0": {
+      "run_01_sha256": "5e9dd3e173d9c81dbd8868e810517fbee9b9ee85f1d63a7501bf707732c853e3",
+      "run_02_sha256": "5e9dd3e173d9c81dbd8868e810517fbee9b9ee85f1d63a7501bf707732c853e3",
+      "size_bytes": 22710822,
+      "identical": true
+    },
+    "client3/lo": {
+      "run_01_sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "run_02_sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "size_bytes": 24,
+      "identical": true
+    },
+    "client4/eth0": {
+      "run_01_sha256": "8ad5838e7961254b42f9040913d1a7d4b8d31a972e1198abb9cba2acecd1ab9c",
+      "run_02_sha256": "8ad5838e7961254b42f9040913d1a7d4b8d31a972e1198abb9cba2acecd1ab9c",
+      "size_bytes": 22646716,
+      "identical": true
+    },
+    "client4/lo": {
+      "run_01_sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "run_02_sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "size_bytes": 24,
+      "identical": true
+    },
+    "client5/eth0": {
+      "run_01_sha256": "b72a708ca51b1f5b6a8d0aeaca2dd374365f64feb3766c3417685fa77b47dcf6",
+      "run_02_sha256": "b72a708ca51b1f5b6a8d0aeaca2dd374365f64feb3766c3417685fa77b47dcf6",
+      "size_bytes": 22624208,
+      "identical": true
+    },
+    "client5/lo": {
+      "run_01_sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "run_02_sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "size_bytes": 24,
+      "identical": true
+    },
+    "server/eth0": {
+      "run_01_sha256": "d8e349de481aa9ef7e4d044746c59ecfc99220e1a0cdb64fed0cc2e3faa262c5",
+      "run_02_sha256": "d8e349de481aa9ef7e4d044746c59ecfc99220e1a0cdb64fed0cc2e3faa262c5",
+      "size_bytes": 113451678,
+      "identical": true
+    },
+    "server/lo": {
+      "run_01_sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "run_02_sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "size_bytes": 24,
+      "identical": true
+    }
+  },
+  "statistics_sha256": "76bd35a5afe21fe347c2996d1eceee7600c8a3d45324285f0bd91477cdb3dd03",
+  "checks": {
+    "run-01/client1/streams": true,
+    "run-01/client1/errors": true,
+    "run-01/client1/stderr": true,
+    "run-01/client2/streams": true,
+    "run-01/client2/errors": true,
+    "run-01/client2/stderr": true,
+    "run-01/client3/streams": true,
+    "run-01/client3/errors": true,
+    "run-01/client3/stderr": true,
+    "run-01/client4/streams": true,
+    "run-01/client4/errors": true,
+    "run-01/client4/stderr": true,
+    "run-01/client5/streams": true,
+    "run-01/client5/errors": true,
+    "run-01/client5/stderr": true,
+    "run-01/server/streams": true,
+    "run-01/server/errors": true,
+    "run-01/server/stderr": true,
+    "run-02/client1/streams": true,
+    "run-02/client1/errors": true,
+    "run-02/client1/stderr": true,
+    "run-02/client2/streams": true,
+    "run-02/client2/errors": true,
+    "run-02/client2/stderr": true,
+    "run-02/client3/streams": true,
+    "run-02/client3/errors": true,
+    "run-02/client3/stderr": true,
+    "run-02/client4/streams": true,
+    "run-02/client4/errors": true,
+    "run-02/client4/stderr": true,
+    "run-02/client5/streams": true,
+    "run-02/client5/errors": true,
+    "run-02/client5/stderr": true,
+    "run-02/server/streams": true,
+    "run-02/server/errors": true,
+    "run-02/server/stderr": true,
+    "pcap/client1/eth0/identical": true,
+    "pcap/client1/eth0/size": true,
+    "pcap/client1/lo/identical": true,
+    "pcap/client1/lo/size": true,
+    "pcap/client2/eth0/identical": true,
+    "pcap/client2/eth0/size": true,
+    "pcap/client2/lo/identical": true,
+    "pcap/client2/lo/size": true,
+    "pcap/client3/eth0/identical": true,
+    "pcap/client3/eth0/size": true,
+    "pcap/client3/lo/identical": true,
+    "pcap/client3/lo/size": true,
+    "pcap/client4/eth0/identical": true,
+    "pcap/client4/eth0/size": true,
+    "pcap/client4/lo/identical": true,
+    "pcap/client4/lo/size": true,
+    "pcap/client5/eth0/identical": true,
+    "pcap/client5/eth0/size": true,
+    "pcap/client5/lo/identical": true,
+    "pcap/client5/lo/size": true,
+    "pcap/server/eth0/identical": true,
+    "pcap/server/eth0/size": true,
+    "pcap/server/lo/identical": true,
+    "pcap/server/lo/size": true,
+    "simulation_statistics_identical": true,
+    "run-02/shadow_success": true,
+    "run-02/shadow_errors": true
+  },
+  "passed_checks": 63,
+  "total_checks": 63,
+  "validation_success": true,
+  "limitations": [
+    "Run 01 original main log was overwritten.",
+    "PCAP equality is verified using SHA-256.",
+    "PCAP packet structure is not independently decoded.",
+    "Repeatability applies only to the tested configuration."
+  ]
+}

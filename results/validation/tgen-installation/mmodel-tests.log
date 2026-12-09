@@ -1,0 +1,10 @@
+Running tests and storing test output in build/.
+normal-123 matches expected results and passes determinism test
+lognormal-123 matches expected results and passes determinism test
+exponential-123 matches expected results and passes determinism test
+pareto-123 matches expected results and passes determinism test
+normal-321 matches expected results and passes determinism test
+lognormal-321 matches expected results and passes determinism test
+exponential-321 matches expected results and passes determinism test
+pareto-321 matches expected results and passes determinism test
+All determinism tests passed!

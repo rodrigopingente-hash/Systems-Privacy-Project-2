@@ -1,0 +1,48 @@
+general:
+  stop_time: 10m
+  seed: 42
+  parallelism: 2
+  model_unblocked_syscall_latency: true
+
+network:
+  graph:
+    type: gml
+    inline: |
+      graph [
+        node [
+          id 0
+          host_bandwidth_down "140 Mbit"
+          host_bandwidth_up "18 Mbit"
+        ]
+        edge [
+          source 0
+          target 0
+          latency "50 ms"
+          packet_loss 0.01
+        ]
+      ]
+
+host_option_defaults:
+  pcap_enabled: true
+  pcap_capture_size: 65535 B
+
+hosts:
+  server:
+    network_node_id: 0
+    processes:
+      - path: tgen
+        args: ../../../../tgen.server.graphml.xml
+        start_time: 1s
+        expected_final_state: running
+
+  client1: &client_host
+    network_node_id: 0
+    processes:
+      - path: tgen
+        args: ../../../../tgen.client.graphml.xml
+        start_time: 2s
+
+  client2: *client_host
+  client3: *client_host
+  client4: *client_host
+  client5: *client_host

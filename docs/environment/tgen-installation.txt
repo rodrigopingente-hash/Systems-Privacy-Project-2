@@ -1,0 +1,87 @@
+=== TGen installation ===
+2026-12-09T16:22:23+00:00
+
+=== Source revision ===
+origin	https://github.com/shadow/tgen.git (fetch)
+origin	https://github.com/shadow/tgen.git (push)
+v1.1.2
+816d68cd3d0ff7d0ec71e8bbbae24ecd6a636117
+
+=== Build environment ===
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+cmake version 3.28.3
+
+CMake suite maintained and supported by Kitware (kitware.com/cmake).
+Python 3.12.3
+
+=== Dependencies ===
+2.80.0
+0.10.10
+2.1.12-stable
+3.0.13
+1.3
+
+=== Build configuration ===
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_INSTALL_PREFIX:PATH=/home/rodrigo/.local
+CMAKE_GENERATOR:INTERNAL=Unix Makefiles
+
+=== Installed executable ===
+/home/rodrigo/.local/bin/tgen: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=5a94c8f6a44ab392071373eb7b5edbae547d82e2, for GNU/Linux 3.2.0, with debug_info, not stripped
+30afe655cc745f977d17196d33a0762ba7a6b9d86b5a35cc9cb99f7d843bc0f8  /home/rodrigo/.local/bin/tgen
+
+Displaying notes found in: .note.gnu.property
+  Owner                Data size 	Description
+  GNU                  0x00000020	NT_GNU_PROPERTY_TYPE_0
+      Properties: x86 feature: IBT, SHSTK
+	x86 ISA needed: x86-64-baseline
+
+Displaying notes found in: .note.gnu.build-id
+  Owner                Data size 	Description
+  GNU                  0x00000014	NT_GNU_BUILD_ID (unique build ID bitstring)
+    Build ID: 5a94c8f6a44ab392071373eb7b5edbae547d82e2
+
+Displaying notes found in: .note.ABI-tag
+  Owner                Data size 	Description
+  GNU                  0x00000010	NT_GNU_ABI_TAG (ABI version tag)
+    OS: Linux, ABI: 3.2.0
+
+=== Dynamic dependencies ===
+	linux-vdso.so.1 (0x0000755f9b543000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x0000755f9b41f000)
+	libigraph.so.3 => /lib/x86_64-linux-gnu/libigraph.so.3 (0x0000755f9b000000)
+	libglib-2.0.so.0 => /lib/x86_64-linux-gnu/libglib-2.0.so.0 (0x0000755f9b2d6000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x0000755f9ac00000)
+	/lib64/ld-linux-x86-64.so.2 (0x0000755f9b545000)
+	libarpack.so.2 => /lib/x86_64-linux-gnu/libarpack.so.2 (0x0000755f9b28c000)
+	libblas.so.3 => /lib/x86_64-linux-gnu/libblas.so.3 (0x0000755f9af59000)
+	libglpk.so.40 => /lib/x86_64-linux-gnu/libglpk.so.40 (0x0000755f9ae8e000)
+	libgmp.so.10 => /lib/x86_64-linux-gnu/libgmp.so.10 (0x0000755f9ab7c000)
+	liblapack.so.3 => /lib/x86_64-linux-gnu/liblapack.so.3 (0x0000755f9a400000)
+	libxml2.so.2 => /lib/x86_64-linux-gnu/libxml2.so.2 (0x0000755f9a21e000)
+	libplfit.so.0 => /lib/x86_64-linux-gnu/libplfit.so.0 (0x0000755f9ae7e000)
+	libgomp.so.1 => /lib/x86_64-linux-gnu/libgomp.so.1 (0x0000755f9ae28000)
+	libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x0000755f99e00000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x0000755f9ab4e000)
+	libpcre2-8.so.0 => /lib/x86_64-linux-gnu/libpcre2-8.so.0 (0x0000755f9a184000)
+	libgfortran.so.5 => /lib/x86_64-linux-gnu/libgfortran.so.5 (0x0000755f99a00000)
+	libcolamd.so.3 => /lib/x86_64-linux-gnu/libcolamd.so.3 (0x0000755f9ae1f000)
+	libamd.so.3 => /lib/x86_64-linux-gnu/libamd.so.3 (0x0000755f9ae12000)
+	libz.so.1 => /lib/x86_64-linux-gnu/libz.so.1 (0x0000755f9ab32000)
+	libltdl.so.7 => /lib/x86_64-linux-gnu/libltdl.so.7 (0x0000755f9ab27000)
+	libicuuc.so.74 => /lib/x86_64-linux-gnu/libicuuc.so.74 (0x0000755f99600000)
+	liblzma.so.5 => /lib/x86_64-linux-gnu/liblzma.so.5 (0x0000755f9aaf5000)
+	libsuitesparseconfig.so.7 => /lib/x86_64-linux-gnu/libsuitesparseconfig.so.7 (0x0000755f9b27f000)
+	libicudata.so.74 => /lib/x86_64-linux-gnu/libicudata.so.74 (0x0000755f97800000)
+
+=== BLAS and LAPACK ===
+/usr/lib/x86_64-linux-gnu/blas/libblas.so.3.12.0
+/usr/lib/x86_64-linux-gnu/lapack/liblapack.so.3.12.0
+
+=== Shadow compatibility ===
+Shadow 3.3.0 — v3.3.0-0-g5a05740ba 2025-10-16--11:24:01
+525b564f3a6f3825b887fe2e562d28b15319d7dc656f5c910d487f89159b29c2  /home/rodrigo/.local/bin/shadow
