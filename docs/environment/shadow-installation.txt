@@ -1,0 +1,63 @@
+=== Data da validacao ===
+2026-12-09T11:54:54+00:00
+
+=== Versao do Shadow ===
+Shadow 3.3.0 — v3.3.0-0-g5a05740ba 2025-10-16--11:24:01
+
+=== Codigo-fonte ===
+origin	https://github.com/shadow/shadow.git (fetch)
+origin	https://github.com/shadow/shadow.git (push)
+v3.3.0
+5a05740bad995b6dbb90b8a16effecf59eceee09
+
+=== Compilador Rust ===
+rustc 1.100.1 (20ddd0171 2026-11-25)
+binary: rustc
+commit-hash: 20ddd01716a87c0fcf06ae4752d85a4abc15bcdf
+commit-date: 2026-11-25
+host: x86_64-unknown-linux-gnu
+release: 1.100.1
+LLVM version: 23.1.5
+cargo 1.100.1 (3acc79c0c 2026-11-05)
+stable-x86_64-unknown-linux-gnu (default)
+
+=== Configuracao da compilacao ===
+CMAKE_BUILD_TYPE:STRING=Release
+CMAKE_INSTALL_PREFIX:PATH=/home/rodrigo/.local
+
+=== Cargo.lock ===
+118c52e396417a94864b6e1c972d914a4449484c00b4264294cb8fe314b2158c  src/Cargo.lock
+
+=== Executavel instalado ===
+/home/rodrigo/.local/bin/shadow
+/home/rodrigo/.local/bin/shadow: ELF 64-bit LSB pie executable, x86-64, version 1 (SYSV), dynamically linked, interpreter /lib64/ld-linux-x86-64.so.2, BuildID[sha1]=aec9479b132a19f782ad099c3bcc558d9c179525, for GNU/Linux 3.2.0, with debug_info, not stripped
+-rwxr-xr-x 1 rodrigo rodrigo 19M Dec  9 11:47 /home/rodrigo/.local/bin/shadow
+
+=== Hashes ===
+107b98f3c60bc7770801f6caa4c28215c7992faef6b2c2d25638e8a883bd3469  build/src/main/shadow
+10e4e760ae5f36c1d3e1465ebc337a9257ec2e342775492b5f754421446df7ac  /home/rodrigo/.local/bin/shadow
+
+=== Build IDs ===
+    Build ID: aec9479b132a19f782ad099c3bcc558d9c179525
+    Build ID: aec9479b132a19f782ad099c3bcc558d9c179525
+
+=== Caminhos das bibliotecas ===
+ 0x000000000000001d (RUNPATH)            Library runpath: [/home/rodrigo/systems-privacy/tools/shadow/build/src/lib/preload-injector:/home/rodrigo/systems-privacy/tools/shadow/build/src/lib/preload-libc:/home/rodrigo/systems-privacy/tools/shadow/build/src/lib/preload-openssl:/home/rodrigo/systems-privacy/tools/shadow/build/src/lib/shim:/home/rodrigo/systems-privacy/tools/shadow/build/src/lib/shmem:]
+ 0x000000000000001d (RUNPATH)            Library runpath: [$ORIGIN/../lib]
+
+=== Dependencias dinamicas ===
+	linux-vdso.so.1 (0x0000769efa908000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x0000769efa811000)
+	libstdc++.so.6 => /lib/x86_64-linux-gnu/libstdc++.so.6 (0x0000769ef9a00000)
+	libglib-2.0.so.0 => /lib/x86_64-linux-gnu/libglib-2.0.so.0 (0x0000769ef9cb7000)
+	libgcc_s.so.1 => /lib/x86_64-linux-gnu/libgcc_s.so.1 (0x0000769efa7e3000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x0000769ef9600000)
+	/lib64/ld-linux-x86-64.so.2 (0x0000769efa90a000)
+	libpcre2-8.so.0 => /lib/x86_64-linux-gnu/libpcre2-8.so.0 (0x0000769ef9966000)
+
+=== Bibliotecas instaladas ===
+3ec5665881864f6808c4066481cc29a2664bb3a0d1bb9464a40b18df698f23d8  /home/rodrigo/.local/lib/libshadow_injector.so
+aae0994c8037e7d67d623fd99a417343ad696031698364c994d9c7f5262c7fa7  /home/rodrigo/.local/lib/libshadow_libc.so
+563909fd6439c3485c7e9c0ca07ff97604b180e4ceace2caf47938b3ff090e28  /home/rodrigo/.local/lib/libshadow_openssl_crypto.so
+8b1b2e0a1f194dc84b89b5c315c191feb1e19bf5b45eef2181403cd3149e8d3c  /home/rodrigo/.local/lib/libshadow_openssl_rng.so
+36498f87bb91c442036ab98708f0d49b4427beee844e3242b8617e33dfb62fb6  /home/rodrigo/.local/lib/libshadow_shim.so

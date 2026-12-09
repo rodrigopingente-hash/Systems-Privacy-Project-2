@@ -1,0 +1,1623 @@
+2026-12-09 11:47:31,562 [INFO] calling ['make', 'install']
+[  1%] Performing build step for 'rust-workspace-project'
+Building workspace...
+Building workspace...
+   Compiling tempfile v3.23.0
+warning: use of deprecated method `core::sync::atomic::Atomic::<u32>::fetch_update`: renamed to `try_update` for consistency
+  --> lib/vasi-sync/src/scchannel.rs:96:14
+   |
+96 |             .fetch_update(set_order, fetch_order, |x| {
+   |              ^^^^^^^^^^^^
+   |
+   = note: `#[warn(deprecated)]` on by default
+help: replace the use of the deprecated method
+   |
+96 -             .fetch_update(set_order, fetch_order, |x| {
+96 +             .try_update(set_order, fetch_order, |x| {
+   |
+
+warning: `vasi-sync` (lib) generated 1 warning (run `cargo fix --lib -p vasi-sync` to apply 1 suggestion)
+warning: `vasi-sync` (lib) generated 1 warning (1 duplicate)
+   Compiling shadow-build-info v0.0.0 (/home/rodrigo/systems-privacy/tools/shadow/src/lib/shadow-build-info)
+   Compiling clap v4.5.48
+   Compiling cbindgen v0.29.0
+   Compiling shadow-build-common v0.0.0 (/home/rodrigo/systems-privacy/tools/shadow/src/lib/shadow-build-common)
+   Compiling linux-api v0.0.0 (/home/rodrigo/systems-privacy/tools/shadow/src/lib/linux-api)
+   Compiling formatting-nostd v0.0.0 (/home/rodrigo/systems-privacy/tools/shadow/src/lib/formatting-nostd)
+   Compiling shadow-shim-helper-rs v0.0.0 (/home/rodrigo/systems-privacy/tools/shadow/src/lib/shadow-shim-helper-rs)
+   Compiling log-c2rust v0.0.0 (/home/rodrigo/systems-privacy/tools/shadow/src/lib/log-c2rust)
+   Compiling asm_util v0.0.0 (/home/rodrigo/systems-privacy/tools/shadow/src/lib/asm-util)
+   Compiling logger v0.0.0 (/home/rodrigo/systems-privacy/tools/shadow/src/lib/logger)
+   Compiling shadow_shmem v0.0.0 (/home/rodrigo/systems-privacy/tools/shadow/src/lib/shmem)
+warning: unnecessary `unsafe` block
+  --> lib/asm-util/src/cpuid.rs:63:27
+   |
+63 |         Some(sub_leaf) => unsafe { __cpuid_count(leaf, sub_leaf) },
+   |                           ^^^^^^ unnecessary `unsafe` block
+   |
+   = note: `#[warn(unused_unsafe)]` (part of `#[warn(unused)]`) on by default
+
+warning: unnecessary `unsafe` block
+  --> lib/asm-util/src/cpuid.rs:64:17
+   |
+64 |         None => unsafe { __cpuid(leaf) },
+   |                 ^^^^^^ unnecessary `unsafe` block
+
+warning: `asm_util` (lib) generated 2 warnings
+   Compiling shadow-rs v3.3.0 (/home/rodrigo/systems-privacy/tools/shadow/src/main)
+warning: unused dependency `linux-api`
+  --> lib/logger/Cargo.toml:16:1
+   |
+16 | linux-api = { path = "../linux-api", features = ["c_bindings"] }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `linux-api`
+warning: `logger` (manifest) generated 1 warning
+warning: unused dependency `tempfile`
+  --> main/Cargo.toml:58:1
+   |
+58 | tempfile = "3.23"
+   | ^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `tempfile`
+warning: unused dependency `shadow-shim-helper-rs`
+  --> main/Cargo.toml:82:1
+   |
+82 | shadow-shim-helper-rs = { path = "../lib/shadow-shim-helper-rs" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+help: consider removing the dependency on `shadow-shim-helper-rs`
+warning: `shadow-rs` (manifest) generated 2 warnings
+    Finished `release` profile [optimized] target(s) in 23.31s
+warning: the following packages contain code that will be rejected by a future version of Rust: proc-macro-error2 v2.0.1
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
+Building shadow-tests...
+warning: use of deprecated method `core::sync::atomic::Atomic::<u32>::fetch_update`: renamed to `try_update` for consistency
+  --> lib/vasi-sync/src/scchannel.rs:96:14
+   |
+96 |             .fetch_update(set_order, fetch_order, |x| {
+   |              ^^^^^^^^^^^^
+   |
+   = note: `#[warn(deprecated)]` on by default
+help: replace the use of the deprecated method
+   |
+96 -             .fetch_update(set_order, fetch_order, |x| {
+96 +             .try_update(set_order, fetch_order, |x| {
+   |
+
+warning: `vasi-sync` (lib) generated 1 warning (run `cargo fix --lib -p vasi-sync` to apply 1 suggestion)
+warning: unnecessary `unsafe` block
+  --> lib/asm-util/src/cpuid.rs:63:27
+   |
+63 |         Some(sub_leaf) => unsafe { __cpuid_count(leaf, sub_leaf) },
+   |                           ^^^^^^ unnecessary `unsafe` block
+   |
+   = note: `#[warn(unused_unsafe)]` (part of `#[warn(unused)]`) on by default
+
+warning: unnecessary `unsafe` block
+  --> lib/asm-util/src/cpuid.rs:64:17
+   |
+64 |         None => unsafe { __cpuid(leaf) },
+   |                 ^^^^^^ unnecessary `unsafe` block
+
+warning: `asm_util` (lib) generated 2 warnings
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/shutdown/test_shutdown.rs:496:22
+    |
+496 |               let rv = test_utils::check_system_call!(
+    |  ______________________^
+497 | |                 || {
+498 | |                     let mut buf: [u8; MESSAGE_SIZE] = [0; MESSAGE_SIZE];
+499 | |                     read_once(fd_client, &mut buf) as libc::c_int
+500 | |                 },
+501 | |                 &[],
+502 | |             )?;
+    | |_____________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: `#[warn(semicolon_in_expressions_from_non_local_macros)]` (part of `#[warn(future_incompatible)]`) on by default
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/shutdown/test_shutdown.rs:522:22
+    |
+522 |               let rv = test_utils::check_system_call!(
+    |  ______________________^
+523 | |                 || {
+524 | |                     let mut buf: [u8; 1] = [0];
+525 | |                     read_once(fd_client, &mut buf) as libc::c_int
+526 | |                 },
+527 | |                 &expected_errnos,
+528 | |             )?;
+    | |_____________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/shutdown/test_shutdown.rs:554:26
+    |
+554 |                   let rv = test_utils::check_system_call!(
+    |  __________________________^
+555 | |                     || {
+556 | |                         let mut buf: [u8; MESSAGE_SIZE] = [0; MESSAGE_SIZE];
+557 | |                         read_once(fd_client, &mut buf) as libc::c_int
+558 | |                     },
+559 | |                     &[],
+560 | |                 )?;
+    | |_________________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/shutdown/test_shutdown.rs:609:22
+    |
+609 |               let rv = test_utils::check_system_call!(
+    |  ______________________^
+610 | |                 || {
+611 | |                     let mut buf: [u8; 1] = [0];
+612 | |                     read_once(fd_client, &mut buf) as libc::c_int
+613 | |                 },
+614 | |                 &expected_errnos,
+615 | |             )?;
+    | |_____________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/shutdown/test_shutdown.rs:635:22
+    |
+635 |               let rv = test_utils::check_system_call!(
+    |  ______________________^
+636 | |                 || {
+637 | |                     let mut buf: [u8; 1] = [0];
+638 | |                     read_once(fd_client, &mut buf) as libc::c_int
+639 | |                 },
+640 | |                 &expected_errnos,
+641 | |             )?;
+    | |_____________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/shutdown/test_shutdown.rs:693:22
+    |
+693 |               let rv = test_utils::check_system_call!(
+    |  ______________________^
+694 | |                 || {
+695 | |                     let mut buf: [u8; MESSAGE_SIZE] = [0; MESSAGE_SIZE];
+696 | |                     read_once(fd_client, &mut buf) as libc::c_int
+697 | |                 },
+698 | |                 &[],
+699 | |             )?;
+    | |_____________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/shutdown/test_shutdown.rs:713:26
+    |
+713 |                   let rv = test_utils::check_system_call!(
+    |  __________________________^
+714 | |                     || {
+715 | |                         let mut buf: [u8; 1] = [0];
+716 | |                         read_once(fd_client, &mut buf) as libc::c_int
+717 | |                     },
+718 | |                     &[],
+719 | |                 )?;
+    | |_________________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/shutdown/test_shutdown.rs:729:17
+    |
+729 | /                 test_utils::check_system_call!(
+730 | |                     || {
+731 | |                         let mut buf: [u8; 1] = [0];
+732 | |                         read_once(fd_client, &mut buf) as libc::c_int
+733 | |                     },
+734 | |                     &[libc::EAGAIN],
+735 | |                 )?;
+    | |_________________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/shutdown/test_shutdown.rs:770:9
+    |
+770 | /         test_utils::check_system_call!(
+771 | |             || {
+772 | |                 let buf: [u8; 4] = [1, 2, 3, 4];
+773 | |                 write_once(fd_client, &buf) as libc::c_int
+774 | |             },
+775 | |             &expected_errnos,
+776 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/shutdown/test_shutdown.rs:779:9
+    |
+779 | /         test_utils::check_system_call!(
+780 | |             || {
+781 | |                 let buf: [u8; 0] = [];
+782 | |                 write_once(fd_client, &buf) as libc::c_int
+783 | |             },
+784 | |             &expected_errnos,
+785 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/shutdown/test_shutdown.rs:814:9
+    |
+814 | /         test_utils::check_system_call!(
+815 | |             || {
+816 | |                 let buf: [u8; 4] = [1, 2, 3, 4];
+817 | |                 write_once(fd_client, &buf) as libc::c_int
+818 | |             },
+819 | |             &[],
+820 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/shutdown/test_shutdown.rs:831:9
+    |
+831 | /         test_utils::check_system_call!(
+832 | |             || {
+833 | |                 let buf: [u8; 4] = [1, 2, 3, 4];
+834 | |                 write_once(fd_client, &buf) as libc::c_int
+835 | |             },
+836 | |             &expected_errnos,
+837 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/shutdown/test_shutdown.rs:840:9
+    |
+840 | /         test_utils::check_system_call!(
+841 | |             || {
+842 | |                 let buf: [u8; 0] = [];
+843 | |                 write_once(fd_client, &buf) as libc::c_int
+844 | |             },
+845 | |             &expected_errnos,
+846 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/shutdown/test_shutdown.rs:901:5
+    |
+901 | /     test_utils::check_system_call!(
+902 | |         move || unsafe { libc::shutdown(args.fd, args.how) },
+903 | |         expected_errnos,
+904 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+    --> test/socket/send_recv/test_send_recv.rs:2653:35
+     |
+2653 |           SendRecvMethod::ToFrom => test_utils::check_system_call!(
+     |  ___________________________________^
+2654 | |             || unsafe {
+2655 | |                 libc::sendto(
+2656 | |                     args.fd,
+...    |
+2664 | |             expected_errnos,
+2665 | |         )?,
+     | |_________^
+     |
+     = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+     = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+     = note: `#[warn(semicolon_in_expressions_from_non_local_macros)]` (part of `#[warn(future_incompatible)]`) on by default
+     = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+    --> test/socket/send_recv/test_send_recv.rs:2682:13
+     |
+2682 | /             test_utils::check_system_call!(
+2683 | |                 || unsafe { libc::sendmsg(args.fd, &msg, args.flags) },
+2684 | |                 expected_errnos,
+2685 | |             )?
+     | |_____________^
+     |
+     = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+     = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+     = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+    --> test/socket/send_recv/test_send_recv.rs:2734:22
+     |
+2734 |               let rv = test_utils::check_system_call!(
+     |  ______________________^
+2735 | |                 || unsafe {
+2736 | |                     libc::recvfrom(
+2737 | |                         args.fd,
+...    |
+2745 | |                 expected_errnos,
+2746 | |             )?;
+     | |_____________^
+     |
+     = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+     = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+     = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+    --> test/socket/send_recv/test_send_recv.rs:2763:22
+     |
+2763 |               let rv = test_utils::check_system_call!(
+     |  ______________________^
+2764 | |                 || unsafe { libc::recvmsg(args.fd, &mut msg, args.flags) },
+2765 | |                 expected_errnos,
+2766 | |             )?;
+     | |_____________^
+     |
+     = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+     = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+     = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/select/test_select.rs:215:14
+    |
+215 |       let fd = test_utils::check_system_call!(
+    |  ______________^
+216 | |         || { unsafe { libc::socket(libc::AF_INET, libc::SOCK_DGRAM, 0) } },
+217 | |         &[]
+218 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: `#[warn(semicolon_in_expressions_from_non_local_macros)]` (part of `#[warn(future_incompatible)]`) on by default
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/select/test_select.rs:313:17
+    |
+313 | /                 test_utils::check_system_call!(
+314 | |                     || {
+315 | |                         unsafe {
+316 | |                             libc::select(
+...   |
+325 | |                     &exp_error_vec
+326 | |                 )?
+    | |_________________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/select/test_select.rs:336:17
+    |
+336 | /                 test_utils::check_system_call!(
+337 | |                     || {
+338 | |                         unsafe {
+339 | |                             libc::pselect(
+...   |
+349 | |                     &exp_error_vec
+350 | |                 )?
+    | |_________________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/poll/test_poll.rs:165:14
+    |
+165 |       let fd = test_utils::check_system_call!(
+    |  ______________^
+166 | |         || { unsafe { libc::socket(libc::AF_INET, libc::SOCK_DGRAM, 0) } },
+167 | |         &[]
+168 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: `#[warn(semicolon_in_expressions_from_non_local_macros)]` (part of `#[warn(future_incompatible)]`) on by default
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/poll/test_poll.rs:230:29
+    |
+230 |               PollFn::Poll => test_utils::check_system_call!(
+    |  _____________________________^
+231 | |                 || {
+232 | |                     unsafe { libc::poll(pfd_ptr, nfds, timeout.as_millis().try_into().unwrap()) }
+233 | |                 },
+234 | |                 &exp_error_vec
+235 | |             )?,
+    | |_____________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/poll/test_poll.rs:244:17
+    |
+244 | /                 test_utils::check_system_call!(
+245 | |                     || { unsafe { libc::ppoll(pfd_ptr, nfds, &timeout_ts, std::ptr::null()) } },
+246 | |                     &exp_error_vec
+247 | |                 )?
+    | |_________________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:158:5
+    |
+158 | /     test_utils::check_system_call!(
+159 | |         || { unsafe { libc::pipe(std::ptr::null_mut()) } },
+160 | |         &[libc::EFAULT]
+161 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: `#[warn(semicolon_in_expressions_from_non_local_macros)]` (part of `#[warn(future_incompatible)]`) on by default
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:167:5
+    |
+167 |     test_utils::check_system_call!(|| { unsafe { libc::pipe(fds.as_mut_ptr()) } }, &[])?;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:177:5
+    |
+177 |     test_utils::check_system_call!(|| { unsafe { libc::pipe(fds.as_mut_ptr()) } }, &[])?;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:187:18
+    |
+187 |           let rv = test_utils::check_system_call!(
+    |  __________________^
+188 | |             || {
+189 | |                 unsafe {
+190 | |                     libc::write(
+...   |
+197 | |             &[]
+198 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:204:18
+    |
+204 |           let rv = test_utils::check_system_call!(
+    |  __________________^
+205 | |             || {
+206 | |                 unsafe {
+207 | |                     libc::read(
+...   |
+214 | |             &[]
+215 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:227:5
+    |
+227 |     test_utils::check_system_call!(|| { unsafe { libc::pipe(fds.as_mut_ptr()) } }, &[])?;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:237:18
+    |
+237 |           let rv = test_utils::check_system_call!(
+    |  __________________^
+238 | |             || {
+239 | |                 unsafe {
+240 | |                     libc::writev(
+...   |
+247 | |             &[]
+248 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:260:18
+    |
+260 |           let rv = test_utils::check_system_call!(
+    |  __________________^
+261 | |             || {
+262 | |                 unsafe {
+263 | |                     libc::readv(
+...   |
+270 | |             &[]
+271 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:285:5
+    |
+285 |     test_utils::check_system_call!(|| { unsafe { libc::pipe(fds.as_mut_ptr()) } }, &[])?;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:307:22
+    |
+307 |               let rv = test_utils::check_system_call!(
+    |  ______________________^
+308 | |                 || {
+309 | |                     unsafe {
+310 | |                         libc::write(
+...   |
+317 | |                 &[]
+318 | |             )?;
+    | |_____________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:324:22
+    |
+324 |               let rv = test_utils::check_system_call!(
+    |  ______________________^
+325 | |                 || {
+326 | |                     unsafe { libc::read(read_fd, read_slice.as_ptr() as *mut libc::c_void, toread) }
+327 | |                 },
+328 | |                 &[]
+329 | |             )?;
+    | |_____________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:345:5
+    |
+345 |     test_utils::check_system_call!(|| { unsafe { libc::pipe(fds.as_mut_ptr()) } }, &[])?;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:353:18
+    |
+353 |           let rv = test_utils::check_system_call!(
+    |  __________________^
+354 | |             || { unsafe { libc::write(write_fd, std::ptr::null(), 0,) } },
+355 | |             &[]
+356 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:359:18
+    |
+359 |           let rv = test_utils::check_system_call!(
+    |  __________________^
+360 | |             || { unsafe { libc::read(read_fd, std::ptr::null_mut(), 0,) } },
+361 | |             &[]
+362 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:368:18
+    |
+368 |           let rv = test_utils::check_system_call!(
+    |  __________________^
+369 | |             || { unsafe { libc::read(read_fd, std::ptr::null_mut(), 0,) } },
+370 | |             &[]
+371 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:380:5
+    |
+380 |     test_utils::check_system_call!(|| { unsafe { libc::pipe(fds.as_mut_ptr()) } }, &[])?;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:390:9
+    |
+390 | /         test_utils::check_system_call!(
+391 | |             || {
+392 | |                 unsafe {
+393 | |                     libc::write(
+...   |
+400 | |             &[libc::EBADF]
+401 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:409:5
+    |
+409 |     test_utils::check_system_call!(|| { unsafe { libc::pipe(fds.as_mut_ptr()) } }, &[])?;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:419:18
+    |
+419 |           let rv = test_utils::check_system_call!(
+    |  __________________^
+420 | |             || {
+421 | |                 unsafe {
+422 | |                     libc::write(
+...   |
+429 | |             &[]
+430 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:436:9
+    |
+436 | /         test_utils::check_system_call!(
+437 | |             || {
+438 | |                 unsafe {
+439 | |                     libc::read(
+...   |
+446 | |             &[libc::EBADF]
+447 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:455:5
+    |
+455 |     test_utils::check_system_call!(|| { unsafe { libc::pipe(fds.as_mut_ptr()) } }, &[])?;
+    |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:463:20
+    |
+463 |           let size = test_utils::check_system_call!(
+    |  ____________________^
+464 | |             || unsafe { libc::fcntl(read_fd, libc::F_GETPIPE_SZ) },
+465 | |             &[]
+466 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:475:5
+    |
+475 | /     test_utils::check_system_call!(
+476 | |         || { unsafe { libc::pipe2(fds.as_mut_ptr(), libc::O_NONBLOCK) } },
+477 | |         &[]
+478 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:524:5
+    |
+524 | /     test_utils::check_system_call!(
+525 | |         || { unsafe { libc::pipe2(fds.as_mut_ptr(), libc::O_NONBLOCK) } },
+526 | |         &[]
+527 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:574:5
+    |
+574 | /     test_utils::check_system_call!(
+575 | |         || { unsafe { libc::pipe2(fds.as_mut_ptr(), libc::O_NONBLOCK) } },
+576 | |         &[]
+577 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:636:5
+    |
+636 | /     test_utils::check_system_call!(
+637 | |         || { unsafe { libc::pipe2(fds.as_mut_ptr(), libc::O_NONBLOCK) } },
+638 | |         &[]
+639 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:671:5
+    |
+671 | /     test_utils::check_system_call!(
+672 | |         || { unsafe { libc::pipe2(fds.as_mut_ptr(), libc::O_NONBLOCK | libc::O_DIRECT) } },
+673 | |         &[]
+674 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:710:5
+    |
+710 | /     test_utils::check_system_call!(
+711 | |         || { unsafe { libc::pipe2(fds.as_mut_ptr(), libc::O_NONBLOCK | libc::O_DIRECT) } },
+712 | |         &[]
+713 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:782:5
+    |
+782 | /     test_utils::check_system_call!(
+783 | |         || { unsafe { libc::pipe2(fds.as_mut_ptr(), libc::O_NONBLOCK) } },
+784 | |         &[]
+785 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:821:5
+    |
+821 | /     test_utils::check_system_call!(
+822 | |         || { unsafe { libc::pipe2(fds.as_mut_ptr(), libc::O_NONBLOCK) } },
+823 | |         &[]
+824 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:863:5
+    |
+863 | /     test_utils::check_system_call!(
+864 | |         || { unsafe { libc::pipe2(fds.as_mut_ptr(), libc::O_NONBLOCK) } },
+865 | |         &[]
+866 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:878:9
+    |
+878 | /         test_utils::check_system_call!(
+879 | |             || unsafe { libc::fcntl(write_fd, libc::F_SETFL, libc::O_NONBLOCK | libc::O_DIRECT) },
+880 | |             &[]
+881 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:917:5
+    |
+917 | /     test_utils::check_system_call!(
+918 | |         || { unsafe { libc::pipe2(fds.as_mut_ptr(), libc::O_NONBLOCK | libc::O_DIRECT) } },
+919 | |         &[]
+920 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:932:9
+    |
+932 | /         test_utils::check_system_call!(
+933 | |             || unsafe { libc::fcntl(write_fd, libc::F_SETFL, libc::O_NONBLOCK) },
+934 | |             &[]
+935 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:965:5
+    |
+965 | /     test_utils::check_system_call!(
+966 | |         || { unsafe { libc::pipe2(fds.as_mut_ptr(), libc::O_NONBLOCK) } },
+967 | |         &[]
+968 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/pipe/test_pipe.rs:980:9
+    |
+980 | /         test_utils::check_system_call!(
+981 | |             || unsafe { libc::fcntl(write_fd, libc::F_SETFL, libc::O_NONBLOCK | libc::O_DIRECT) },
+982 | |             &[]
+983 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+    --> test/pipe/test_pipe.rs:1010:5
+     |
+1010 | /     test_utils::check_system_call!(
+1011 | |         || { unsafe { libc::pipe2(fds.as_mut_ptr(), libc::O_NONBLOCK | libc::O_DIRECT) } },
+1012 | |         &[]
+1013 | |     )?;
+     | |_____^
+     |
+     = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+     = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+     = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+    --> test/pipe/test_pipe.rs:1026:9
+     |
+1026 | /         test_utils::check_system_call!(
+1027 | |             || unsafe { libc::fcntl(write_fd, libc::F_SETFL, libc::O_NONBLOCK) },
+1028 | |             &[]
+1029 | |         )?;
+     | |_________^
+     |
+     = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+     = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+     = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+    --> test/pipe/test_pipe.rs:1056:5
+     |
+1056 | /     test_utils::check_system_call!(
+1057 | |         || { unsafe { libc::pipe2(fds.as_mut_ptr(), libc::O_NONBLOCK | libc::O_DIRECT) } },
+1058 | |         &[]
+1059 | |     )?;
+     | |_____^
+     |
+     = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+     = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+     = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+    --> test/pipe/test_pipe.rs:1091:5
+     |
+1091 | /     test_utils::check_system_call!(
+1092 | |         || { unsafe { libc::pipe2(fds.as_mut_ptr(), libc::O_NONBLOCK | libc::O_DIRECT) } },
+1093 | |         &[]
+1094 | |     )?;
+     | |_____^
+     |
+     = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+     = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+     = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+    --> test/pipe/test_pipe.rs:1126:5
+     |
+1126 |     test_utils::check_system_call!(|| { unsafe { libc::pipe2(fds.as_mut_ptr(), 0) } }, &[])?;
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+     = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+     = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+    --> test/pipe/test_pipe.rs:1172:5
+     |
+1172 |     test_utils::check_system_call!(|| { unsafe { libc::pipe2(fds.as_mut_ptr(), 0) } }, &[])?;
+     |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+     |
+     = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+     = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+     = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: `shadow-tests` (bin "test_shutdown") generated 14 warnings
+warning: `shadow-tests` (bin "test_send_recv") generated 4 warnings
+warning: `shadow-tests` (bin "test_select") generated 3 warnings
+warning: `shadow-tests` (bin "test_poll") generated 3 warnings
+warning: `shadow-tests` (bin "test_pipe") generated 42 warnings
+warning: trailing semicolon in macro used in expression position
+  --> test/netlink/test_send_limit.rs:78:5
+   |
+78 | /     test_utils::check_system_call!(
+79 | |         move || unsafe {
+80 | |             libc::setsockopt(
+81 | |                 fd,
+...  |
+88 | |         &[],
+89 | |     )
+   | |_____^
+   |
+   = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+   = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+   = note: `#[warn(semicolon_in_expressions_from_non_local_macros)]` (part of `#[warn(future_incompatible)]`) on by default
+   = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/accept/test_accept.rs:792:5
+    |
+792 | /     test_utils::check_system_call!(
+793 | |         || unsafe { libc::recv(fd_client.as_raw_fd(), buf.as_mut_ptr().cast(), buf.len(), 0) },
+794 | |         &[libc::ECONNRESET]
+795 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: `#[warn(semicolon_in_expressions_from_non_local_macros)]` (part of `#[warn(future_incompatible)]`) on by default
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/accept/test_accept.rs:796:5
+    |
+796 | /     test_utils::check_system_call!(
+797 | |         || unsafe { libc::send(fd_client.as_raw_fd(), buf.as_ptr().cast(), buf.len(), 0) },
+798 | |         &[libc::EPIPE]
+799 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/ioctl/test_ioctl.rs:115:9
+    |
+115 | /         test_utils::check_system_call!(
+116 | |             || unsafe { libc::ioctl(fd, request, &mut std::mem::zeroed::<libc::termios>()) },
+117 | |             &[libc::ENOTTY],
+118 | |         )
+    | |_________^
+    |
+    = note: macro invocations at the end of a block are treated as expressions
+    = note: to ignore the value produced by the macro, add a semicolon after the invocation of `check_system_call`
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: `#[warn(semicolon_in_expressions_from_non_local_macros)]` (part of `#[warn(future_incompatible)]`) on by default
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/ioctl/test_ioctl.rs:105:9
+    |
+105 | /         test_utils::check_system_call!(
+106 | |             || unsafe { libc::ioctl(-1, request, &mut std::mem::zeroed::<libc::termios>()) },
+107 | |             &[libc::EBADF],
+108 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/ioctl/test_ioctl.rs:109:9
+    |
+109 | /         test_utils::check_system_call!(
+110 | |             || unsafe { libc::ioctl(8934, request, &mut std::mem::zeroed::<libc::termios>()) },
+111 | |             &[libc::EBADF],
+112 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/socket/getsockname/test_getsockname.rs:716:22
+    |
+716 |       let bytes_sent = test_utils::check_system_call!(
+    |  ______________________^
+717 | |         || unsafe {
+718 | |             libc::sendto(
+719 | |                 fd_client,
+...   |
+727 | |         expected_errors,
+728 | |     )?;
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: `#[warn(semicolon_in_expressions_from_non_local_macros)]` (part of `#[warn(future_incompatible)]`) on by default
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+  --> test/eventfd/test_eventfd.rs:74:5
+   |
+74 |     test_utils::check_system_call!(|| unsafe { libc::eventfd(init_val, flags.bits()) }, &[])
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: macro invocations at the end of a block are treated as expressions
+   = note: to ignore the value produced by the macro, add a semicolon after the invocation of `check_system_call`
+   = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+   = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+   = note: `#[warn(semicolon_in_expressions_from_non_local_macros)]` (part of `#[warn(future_incompatible)]`) on by default
+   = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: `shadow-tests` (bin "test_netlink_send_limit") generated 1 warning
+warning: `shadow-tests` (bin "test_accept") generated 2 warnings
+warning: `shadow-tests` (bin "test_ioctl") generated 3 warnings
+warning: `shadow-tests` (bin "test_getsockname") generated 1 warning
+warning: `shadow-tests` (bin "test_eventfd") generated 1 warning
+warning: trailing semicolon in macro used in expression position
+   --> test/epoll/test_epoll_edge.rs:272:9
+    |
+272 |         test_utils::check_system_call!(|| unsafe { libc::eventfd(0, libc::EFD_NONBLOCK) }, &[])
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: `#[warn(semicolon_in_expressions_from_non_local_macros)]` (part of `#[warn(future_incompatible)]`) on by default
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/epoll/test_epoll_edge.rs:438:5
+    |
+438 | /     test_utils::check_system_call!(
+439 | |         || { unsafe { libc::pipe2(fds.as_mut_ptr(), libc::O_NONBLOCK) } },
+440 | |         &[]
+441 | |     )
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/epoll/test_epoll_edge.rs:448:5
+    |
+448 | /     test_utils::check_system_call!(
+449 | |         || { unsafe { libc::pipe2(fds.as_mut_ptr(), libc::O_NONBLOCK | libc::O_DIRECT) } },
+450 | |         &[]
+451 | |     )
+    | |_____^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+    --> test/socket/sockopt/test_sockopt.rs:1032:5
+     |
+1032 | /     test_utils::check_system_call!(
+1033 | |         move || unsafe {
+1034 | |             libc::getsockopt(
+1035 | |                 args.fd,
+...    |
+1042 | |         expected_errnos,
+1043 | |     )?;
+     | |_____^
+     |
+     = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+     = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+     = note: `#[warn(semicolon_in_expressions_from_non_local_macros)]` (part of `#[warn(future_incompatible)]`) on by default
+     = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+    --> test/socket/sockopt/test_sockopt.rs:1063:5
+     |
+1063 | /     test_utils::check_system_call!(
+1064 | |         move || unsafe {
+1065 | |             libc::setsockopt(
+1066 | |                 args.fd,
+...    |
+1073 | |         expected_errnos,
+1074 | |     )?;
+     | |_____^
+     |
+     = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+     = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+     = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+  --> test/dup/test_dup.rs:71:22
+   |
+71 |         let fd_dup = check_system_call!(|| unsafe { libc::dup(fd) }, &[])?;
+   |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+   = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+   = note: `#[warn(semicolon_in_expressions_from_non_local_macros)]` (part of `#[warn(future_incompatible)]`) on by default
+   = note: this warning originates in the macro `check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+  --> test/dup/test_dup.rs:74:9
+   |
+74 |         check_system_call!(|| unsafe { libc::dup(-1) }, &[libc::EBADF])?;
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+   = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+   = note: this warning originates in the macro `check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+  --> test/dup/test_dup.rs:75:9
+   |
+75 |         check_system_call!(|| unsafe { libc::dup(5000) }, &[libc::EBADF])?;
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+   = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+   = note: this warning originates in the macro `check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/dup/test_dup.rs:100:22
+    |
+100 |         let fd_dup = check_system_call!(|| unsafe { libc::dup2(fd, target) }, &[])?;
+    |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/dup/test_dup.rs:104:9
+    |
+104 |         check_system_call!(|| unsafe { libc::dup2(-1, target) }, &[libc::EBADF])?;
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/dup/test_dup.rs:105:9
+    |
+105 |         check_system_call!(|| unsafe { libc::dup2(5000, target) }, &[libc::EBADF])?;
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/dup/test_dup.rs:106:9
+    |
+106 |         check_system_call!(|| unsafe { libc::dup2(fd, -1) }, &[libc::EBADF])?;
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/dup/test_dup.rs:134:22
+    |
+134 |         let fd_dup = check_system_call!(|| unsafe { libc::dup3(fd, target, flag) }, &[])?;
+    |                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/dup/test_dup.rs:138:9
+    |
+138 |         check_system_call!(|| unsafe { libc::dup3(-1, target, flag) }, &[libc::EBADF])?;
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/dup/test_dup.rs:139:9
+    |
+139 |         check_system_call!(|| unsafe { libc::dup3(5000, target, flag) }, &[libc::EBADF])?;
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/dup/test_dup.rs:140:9
+    |
+140 |         check_system_call!(|| unsafe { libc::dup3(fd, -1, flag) }, &[libc::EBADF])?;
+    |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/dup/test_dup.rs:169:17
+    |
+169 |                 check_system_call!(|| unsafe { libc::fcntl(fd, *command, min_fd) }, &[]).unwrap();
+    |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/dup/test_dup.rs:173:17
+    |
+173 |                 check_system_call!(|| unsafe { libc::fcntl(fd, *command, min_fd) }, &[]).unwrap();
+    |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/dup/test_dup.rs:177:17
+    |
+177 |                 check_system_call!(|| unsafe { libc::fcntl(fd, *command, 0) }, &[]).unwrap();
+    |                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/dup/test_dup.rs:184:13
+    |
+184 | /             check_system_call!(
+185 | |                 || unsafe { libc::fcntl(-1, libc::F_DUPFD, min_fd) },
+186 | |                 &[libc::EBADF]
+187 | |             )?;
+    | |_____________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/dup/test_dup.rs:188:13
+    |
+188 | /             check_system_call!(
+189 | |                 || unsafe { libc::fcntl(5000, libc::F_DUPFD, min_fd) },
+190 | |                 &[libc::EBADF]
+191 | |             )?;
+    | |_____________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/dup/test_dup.rs:192:13
+    |
+192 | /             check_system_call!(
+193 | |                 || unsafe { libc::fcntl(fd, libc::F_DUPFD, -1) },
+194 | |                 &[libc::EINVAL]
+195 | |             )?;
+    | |_____________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/dup/test_dup.rs:224:9
+    |
+224 | /         test_utils::check_system_call!(
+225 | |             || unsafe { libc::write(fd, buf.as_ptr() as *const libc::c_void, buf.len()) },
+226 | |             &[],
+227 | |         )
+    | |_________^
+    |
+    = note: macro invocations at the end of a block are treated as expressions
+    = note: to ignore the value produced by the macro, add a semicolon after the invocation of `check_system_call`
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/dup/test_dup.rs:231:9
+    |
+231 | /         test_utils::check_system_call!(
+232 | |             || unsafe { libc::read(fd, buf.as_mut_ptr() as *mut libc::c_void, buf.len()) },
+233 | |             &[],
+234 | |         )
+    | |_________^
+    |
+    = note: macro invocations at the end of a block are treated as expressions
+    = note: to ignore the value produced by the macro, add a semicolon after the invocation of `check_system_call`
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: trailing semicolon in macro used in expression position
+   --> test/dup/test_dup.rs:238:28
+    |
+238 |           let write_fd_dup = test_utils::check_system_call!(
+    |  ____________________________^
+239 | |             move || match dup_fn {
+240 | |                 DupFn::Dup => unsafe { libc::dup(write_fd) },
+241 | |                 DupFn::Dup2 => unsafe { libc::dup2(write_fd, 1000) },
+...   |
+248 | |             &[]
+249 | |         )?;
+    | |_________^
+    |
+    = warning: this was previously accepted by the compiler but is being phased out; it will become a hard error in a future release!
+    = note: for more information, see issue #79813 <https://github.com/rust-lang/rust/issues/79813>
+    = note: this warning originates in the macro `test_utils::check_system_call` (in Nightly builds, run with -Z macro-backtrace for more info)
+
+warning: `shadow-tests` (bin "test_epoll_edge") generated 3 warnings
+warning: `shadow-tests` (bin "test_sockopt") generated 2 warnings
+warning: `shadow-tests` (bin "test_dup") generated 20 warnings
+    Finished `dev` profile [optimized + debuginfo] target(s) in 0.42s
+warning: the following packages contain code that will be rejected by a future version of Rust: num-bigint-dig v0.8.4, proc-macro-error2 v2.0.1
+note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 2`
+[  3%] No install step for 'rust-workspace-project'
+[  5%] Completed 'rust-workspace-project'
+[ 10%] Built target rust-workspace-project
+[ 11%] Performing build step for 'rust-shadow-shim-project'
+warning: use of deprecated method `core::sync::atomic::Atomic::<u32>::fetch_update`: renamed to `try_update` for consistency
+  --> lib/vasi-sync/src/scchannel.rs:96:14
+   |
+96 |             .fetch_update(set_order, fetch_order, |x| {
+   |              ^^^^^^^^^^^^
+   |
+   = note: `#[warn(deprecated)]` on by default
+help: replace the use of the deprecated method
+   |
+96 -             .fetch_update(set_order, fetch_order, |x| {
+96 +             .try_update(set_order, fetch_order, |x| {
+   |
+
+warning: `vasi-sync` (lib) generated 1 warning (run `cargo fix --lib -p vasi-sync` to apply 1 suggestion)
+warning: `vasi-sync` (lib) generated 1 warning (1 duplicate)
+warning: unnecessary `unsafe` block
+  --> lib/asm-util/src/cpuid.rs:63:27
+   |
+63 |         Some(sub_leaf) => unsafe { __cpuid_count(leaf, sub_leaf) },
+   |                           ^^^^^^ unnecessary `unsafe` block
+   |
+   = note: `#[warn(unused_unsafe)]` (part of `#[warn(unused)]`) on by default
+
+warning: unnecessary `unsafe` block
+  --> lib/asm-util/src/cpuid.rs:64:17
+   |
+64 |         None => unsafe { __cpuid(leaf) },
+   |                 ^^^^^^ unnecessary `unsafe` block
+
+warning: `asm_util` (lib) generated 2 warnings
+   Compiling shadow-shim v0.0.0 (/home/rodrigo/systems-privacy/tools/shadow/src/lib/shim)
+warning: unused dependency `shadow-shim-helper-rs`
+  --> lib/shim/Cargo.toml:44:1
+   |
+44 | shadow-shim-helper-rs = { path = "../shadow-shim-helper-rs" }
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+   |
+   = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `shadow-shim-helper-rs`
+warning: `shadow-shim` (manifest) generated 1 warning
+    Finished `release` profile [optimized] target(s) in 2.19s
+[ 13%] No install step for 'rust-shadow-shim-project'
+[ 13%] Completed 'rust-shadow-shim-project'
+[ 18%] Built target rust-shadow-shim-project
+[ 18%] Linking C shared library libshadow_injector.so
+[ 20%] Built target shadow_injector
+[ 20%] Linking C shared library libshadow_libc.so
+[ 25%] Built target shadow_libc
+[ 25%] Linking C shared library libshadow_openssl_rng.so
+[ 27%] Built target shadow_openssl_rng
+[ 30%] Built target shadow_openssl_crypto
+[ 32%] Linking C executable tsc_test
+[ 33%] Built target tsc_test
+[ 35%] Linking C executable shadow
+[ 37%] Built target shadow
+[ 40%] Built target shadow-test-launcher
+[ 44%] Built target shadow-test-launcher-fail
+[ 45%] Linking C executable test-bind
+[ 49%] Built target test-bind
+[ 52%] Built target test_clone_leader_exits_early
+[ 52%] Built target compressed-graph-compression
+[ 54%] Built target test-config-read-from-stdin
+[ 55%] Built target test-cpp
+[ 61%] Built target test-epoll
+[ 62%] Built target test-epoll-writeable
+[ 66%] Built target test_exit_sigsegv
+[ 67%] Built target test_exit_abort
+[ 71%] Built target test-file
+[ 71%] Linking C executable test-futex
+[ 74%] Built target test-futex
+[ 76%] Built target test-phold
+[ 77%] Built target test_flush_after_exit
+[ 83%] Built target test-getaddrinfo
+[ 86%] Built target test-signal
+[ 89%] Built target test-sockbuf
+[ 91%] Built target test-tcp
+[ 91%] Built target tgen-duration-server-setup
+[ 91%] Built target tgen-duration-1stream-setup
+[ 91%] Built target tgen-duration-1mbit_300ms-1stream-setup
+[ 91%] Built target tgen-duration-10mbit_200ms-1stream-setup
+[ 91%] Built target tgen-duration-100mbit_100ms-1stream-setup
+[ 91%] Built target tgen-duration-1gbit_10ms-1stream-setup
+[ 91%] Built target tgen-duration-10streams-setup
+[ 91%] Built target tgen-duration-1mbit_300ms-10streams-setup
+[ 91%] Built target tgen-duration-10mbit_200ms-10streams-setup
+[ 91%] Built target tgen-duration-100mbit_100ms-10streams-setup
+[ 91%] Built target tgen-duration-1gbit_10ms-10streams-setup
+[ 91%] Built target tgen-duration-100streams-setup
+[ 91%] Built target tgen-duration-1mbit_300ms-100streams-setup
+[ 91%] Built target tgen-duration-10mbit_200ms-100streams-setup
+[ 91%] Built target tgen-duration-100mbit_100ms-100streams-setup
+[ 91%] Built target tgen-duration-1gbit_10ms-100streams-setup
+[ 91%] Built target tgen-duration-1000streams-setup
+[ 91%] Built target tgen-duration-1mbit_300ms-1000streams-setup
+[ 91%] Built target tgen-duration-10mbit_200ms-1000streams-setup
+[ 91%] Built target tgen-duration-100mbit_100ms-1000streams-setup
+[ 91%] Built target tgen-duration-1gbit_10ms-1000streams-setup
+[ 91%] Built target tgen-size-server-setup
+[ 91%] Built target tgen-size-1stream_1b_1000x-setup
+[ 91%] Built target tgen-size-1mbit_300ms-1stream_1b_1000x-setup
+[ 91%] Built target tgen-size-10mbit_200ms-1stream_1b_1000x-setup
+[ 91%] Built target tgen-size-100mbit_100ms-1stream_1b_1000x-setup
+[ 91%] Built target tgen-size-1gbit_10ms-1stream_1b_1000x-setup
+[ 91%] Built target tgen-size-1stream_1kib_100x-setup
+[ 91%] Built target tgen-size-1mbit_300ms-1stream_1kib_100x-setup
+[ 91%] Built target tgen-size-10mbit_200ms-1stream_1kib_100x-setup
+[ 91%] Built target tgen-size-100mbit_100ms-1stream_1kib_100x-setup
+[ 91%] Built target tgen-size-1gbit_10ms-1stream_1kib_100x-setup
+[ 91%] Built target tgen-size-1stream_1mib_10x-setup
+[ 91%] Built target tgen-size-1mbit_300ms-1stream_1mib_10x-setup
+[ 91%] Built target tgen-size-10mbit_200ms-1stream_1mib_10x-setup
+[ 91%] Built target tgen-size-100mbit_100ms-1stream_1mib_10x-setup
+[ 91%] Built target tgen-size-1gbit_10ms-1stream_1mib_10x-setup
+[ 91%] Built target tgen-size-10streams_1mib_10x-setup
+[ 91%] Built target tgen-size-1mbit_300ms-10streams_1mib_10x-setup
+[ 91%] Built target tgen-size-10mbit_200ms-10streams_1mib_10x-setup
+[ 91%] Built target tgen-size-100mbit_100ms-10streams_1mib_10x-setup
+[ 91%] Built target tgen-size-1gbit_10ms-10streams_1mib_10x-setup
+[ 91%] Built target tgen-size-100streams_1kib_100x-setup
+[ 91%] Built target tgen-size-1mbit_300ms-100streams_1kib_100x-setup
+[ 91%] Built target tgen-size-10mbit_200ms-100streams_1kib_100x-setup
+[ 91%] Built target tgen-size-100mbit_100ms-100streams_1kib_100x-setup
+[ 91%] Built target tgen-size-1gbit_10ms-100streams_1kib_100x-setup
+[ 91%] Built target tgen-size-1000streams_1b_1000x-setup
+[ 91%] Built target tgen-size-1mbit_300ms-1000streams_1b_1000x-setup
+[ 91%] Built target tgen-size-10mbit_200ms-1000streams_1b_1000x-setup
+[ 91%] Built target tgen-size-100mbit_100ms-1000streams_1b_1000x-setup
+[ 91%] Built target tgen-size-1gbit_10ms-1000streams_1b_1000x-setup
+[ 94%] Built target test-timerfd
+[ 94%] Built target tor-minimal-shadow-conf
+[ 94%] Built target tor-minimal-shadow-data-template
+[ 96%] Built target test-udp
+[100%] Built target test-udp-uniprocess
+Install the project...
+-- Install configuration: "Release"
+-- Installing: /home/rodrigo/.local/lib/libshadow_shim.so
+-- Installing: /home/rodrigo/.local/lib/libshadow_injector.so
+-- Set non-toolchain portion of runtime path of "/home/rodrigo/.local/lib/libshadow_injector.so" to "$ORIGIN/../lib"
+-- Installing: /home/rodrigo/.local/lib/libshadow_libc.so
+-- Set non-toolchain portion of runtime path of "/home/rodrigo/.local/lib/libshadow_libc.so" to "$ORIGIN/../lib"
+-- Installing: /home/rodrigo/.local/lib/libshadow_openssl_rng.so
+-- Set non-toolchain portion of runtime path of "/home/rodrigo/.local/lib/libshadow_openssl_rng.so" to "$ORIGIN/../lib"
+-- Installing: /home/rodrigo/.local/lib/libshadow_openssl_crypto.so
+-- Set non-toolchain portion of runtime path of "/home/rodrigo/.local/lib/libshadow_openssl_crypto.so" to "$ORIGIN/../lib"
+-- Installing: /home/rodrigo/.local/bin/shadow
+-- Set non-toolchain portion of runtime path of "/home/rodrigo/.local/bin/shadow" to "$ORIGIN/../lib"
+2026-12-09 11:48:00,216 [INFO] now run 'shadow' from 'PREFIX/bin' (check your PATH!)
+INSTALL_EXIT_CODE=0

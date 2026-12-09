@@ -1,0 +1,47 @@
+Internal ctest changing into directory: /home/rodrigo/systems-privacy/tools/shadow/build
+UpdateCTestConfiguration  from :/home/rodrigo/systems-privacy/tools/shadow/build/DartConfiguration.tcl
+UpdateCTestConfiguration  from :/home/rodrigo/systems-privacy/tools/shadow/build/DartConfiguration.tcl
+Test project /home/rodrigo/systems-privacy/tools/shadow/build
+Constructing a list of tests
+Done constructing a list of tests
+Updating test list for fixtures
+Added 0 tests to meet fixture requirements
+Checking test dependency graph...
+Checking test dependency graph end
+test 153
+    Start 153: ioctl-linux
+
+153: Test command: /usr/bin/sh "-c" "../../../target/debug/test_ioctl --libc-passing"
+153: Working Directory: /home/rodrigo/systems-privacy/tools/shadow/build/src/test/socket/ioctl
+153: Environment variables: 
+153:  RUST_BACKTRACE=1
+153:  G_DEBUG=fatal-criticals
+153: Test timeout computed to be: 60
+153: Testing test_tty <domain=2,sock_type=1>... ✓
+153: Testing test_tty <domain=2,sock_type=2>... ✓
+153: Testing test_fionread <init_method=Inet, sock_type=1>... ✓
+153: Testing test_siocgstamp <init_method=Inet, sock_type=1>... ✓
+153: Testing test_fionread <init_method=Inet, sock_type=2>... ✓
+153: Testing test_siocgstamp <init_method=Inet, sock_type=2>... ✗ (!(50.126487ms < 1ms) -- Time difference was too large)
+153: Error: "!(50.126487ms < 1ms) -- Time difference was too large"
+1/1 Test #153: ioctl-linux ......................***Failed    0.14 sec
+Testing test_tty <domain=2,sock_type=1>... ✓
+Testing test_tty <domain=2,sock_type=2>... ✓
+Testing test_fionread <init_method=Inet, sock_type=1>... ✓
+Testing test_siocgstamp <init_method=Inet, sock_type=1>... ✓
+Testing test_fionread <init_method=Inet, sock_type=2>... ✓
+Testing test_siocgstamp <init_method=Inet, sock_type=2>... ✗ (!(50.126487ms < 1ms) -- Time difference was too large)
+Error: "!(50.126487ms < 1ms) -- Time difference was too large"
+
+
+0% tests passed, 1 tests failed out of 1
+
+Label Time Summary:
+linux    =   0.14 sec*proc (1 test)
+
+Total Test time (real) =   0.19 sec
+
+The following tests FAILED:
+	153 - ioctl-linux (Failed)
+Errors while running CTest
+TEST_EXIT_CODE=8
