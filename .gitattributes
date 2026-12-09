@@ -15,3 +15,4 @@ results/validation/tor-client/consensus-final-validation.txt -text
 *.ps1 text eol=lf
 results/validation/tor-reproducibility/*-consensus.txt -text
 docs/environment/ubuntu-wsl.txt -text
+docs/environment/shadow-dependencies.txt -text
