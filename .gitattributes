@@ -22,3 +22,6 @@ shadow/experiments/01-simple-network/runs/** -text
 shadow/experiments/01-simple-network/evidence/** -text
 shadow/experiments/01-simple-network/content/** -text
 shadow/experiments/01-simple-network/SHA256SUMS.txt -text
+
+# Preservacao binaria das evidencias da recuperacao
+results/validation/shadow-recovery/** -text

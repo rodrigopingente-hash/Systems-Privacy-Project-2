@@ -1,0 +1,31 @@
+general:
+  # Parametros globais da experiencia
+  stop_time: 20s
+  seed: 42
+  parallelism: 2
+  model_unblocked_syscall_latency: true
+
+network:
+  graph:
+    type: 1_gbit_switch
+
+host_option_defaults:
+  # Captura integral dos pacotes
+  pcap_enabled: true
+  pcap_capture_size: 65535 B
+
+hosts:
+  server:
+    network_node_id: 0
+    processes:
+      - path: /usr/bin/python3
+        args: "-m http.server 8080 --bind 0.0.0.0 --directory /home/rodrigo/systems-privacy/experiments/01-simple-network/content"
+        start_time: 1s
+        expected_final_state: running
+
+  client:
+    network_node_id: 0
+    processes:
+      - path: /usr/bin/curl
+        args: "--noproxy '*' --fail --silent --show-error --max-time 10 --output received.bin --write-out HTTP_STATUS=%{http_code} http://server:8080/payload.bin"
+        start_time: 5s

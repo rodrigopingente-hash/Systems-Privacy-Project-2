@@ -1,0 +1,2 @@
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  build/src/main/shadow
+f55094b1f950606dbc51d3cc6c0d3708454bb90e195ef553f7709d4700241a88  /home/rodrigo/.local/bin/shadow

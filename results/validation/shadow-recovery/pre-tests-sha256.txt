@@ -1,0 +1,7 @@
+35afdf0a9ba7c3227870456fd526dbc9b30f5173bfac6a6d91a50888f5326a06  build/src/main/shadow
+525b564f3a6f3825b887fe2e562d28b15319d7dc656f5c910d487f89159b29c2  /home/rodrigo/.local/bin/shadow
+3ec5665881864f6808c4066481cc29a2664bb3a0d1bb9464a40b18df698f23d8  /home/rodrigo/.local/lib/libshadow_injector.so
+aae0994c8037e7d67d623fd99a417343ad696031698364c994d9c7f5262c7fa7  /home/rodrigo/.local/lib/libshadow_libc.so
+563909fd6439c3485c7e9c0ca07ff97604b180e4ceace2caf47938b3ff090e28  /home/rodrigo/.local/lib/libshadow_openssl_crypto.so
+8b1b2e0a1f194dc84b89b5c315c191feb1e19bf5b45eef2181403cd3149e8d3c  /home/rodrigo/.local/lib/libshadow_openssl_rng.so
+36498f87bb91c442036ab98708f0d49b4427beee844e3242b8617e33dfb62fb6  /home/rodrigo/.local/lib/libshadow_shim.so

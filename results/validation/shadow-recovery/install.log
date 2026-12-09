@@ -1,0 +1,8 @@
+-- Install configuration: "Release"
+-- Up-to-date: /home/rodrigo/.local/lib/libshadow_shim.so
+-- Up-to-date: /home/rodrigo/.local/lib/libshadow_injector.so
+-- Up-to-date: /home/rodrigo/.local/lib/libshadow_libc.so
+-- Up-to-date: /home/rodrigo/.local/lib/libshadow_openssl_rng.so
+-- Up-to-date: /home/rodrigo/.local/lib/libshadow_openssl_crypto.so
+-- Installing: /home/rodrigo/.local/bin/shadow
+-- Set non-toolchain portion of runtime path of "/home/rodrigo/.local/bin/shadow" to "$ORIGIN/../lib"

@@ -1,0 +1,20 @@
+{
+    "checks": {
+        "config_identical": true,
+        "simulation_exit_ok": true,
+        "http_200": true,
+        "curl_stderr_empty": true,
+        "payload_size_ok": true,
+        "payload_identical": true,
+        "statistics_identical": true,
+        "warnings_identical": true,
+        "client_eth0_identical": true,
+        "client_lo_identical": true,
+        "server_eth0_identical": true,
+        "server_lo_identical": true,
+        "historical_integrity": true
+    },
+    "checks_passed": 13,
+    "checks_total": 13,
+    "all_checks_passed": true
+}
