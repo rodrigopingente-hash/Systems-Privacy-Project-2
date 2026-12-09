@@ -14,3 +14,4 @@ results/validation/tor-client/consensus-final-validation.txt -text
 *.template text eol=lf
 *.ps1 text eol=lf
 results/validation/tor-reproducibility/*-consensus.txt -text
+docs/environment/ubuntu-wsl.txt -text
