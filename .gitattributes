@@ -46,3 +46,6 @@ docs/environment/tornettools-environment.txt -text
 
 # Preservacao dos componentes originais do Lab 8
 n1-attack/reference/*.py -text whitespace=cr-at-eol
+
+# Preservacao do log original ACM
+results/validation/report/acm-compilation.log -text -whitespace
