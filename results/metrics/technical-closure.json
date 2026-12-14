@@ -1,0 +1,162 @@
+{
+  "technical_phase_closed": true,
+  "all_assignment_requirements_satisfied": false,
+  "temporal_characterization": {
+    "captures": 11,
+    "total_ipat": 147567,
+    "zero_ipat": 131991,
+    "weighted_zero_percent": 89.4447945678912,
+    "resolution_combinations": 44,
+    "captures_with_invariant_indicators": 11,
+    "minimum_zero_percent": 73.59976662777129,
+    "maximum_zero_percent": 97.64968262137587,
+    "source_hashes_verified": 11,
+    "correlation_invariance_demonstrated": false,
+    "simulator_clock_resolution_established": false,
+    "flow_identification_demonstrated": false
+  },
+  "shadow_padding": {
+    "source_sha256": "f2c74143c02d44453c2ca2171f03129792d77e9d693ecb4ae7b44ad9976a4d73",
+    "source_packets": 10648,
+    "source_captured_bytes": 12109970,
+    "duration_seconds": 898.57,
+    "constant_observation_window_seconds": 898.570001,
+    "seed": 42,
+    "assumed_artificial_packet_bytes": 156,
+    "baseline": {
+      "events": 10648,
+      "ipat_count": 10647,
+      "mean_ipat_ms": 84.39654362731287,
+      "std_ipat_ms": 554.8477556180775,
+      "maximum_ipat_ms": 8210.000000000007,
+      "zero_ipat_percent": 88.18446510754202
+    },
+    "results": [
+      {
+        "strategy": "random",
+        "original_events": 10648,
+        "artificial_events": 2740,
+        "packet_overhead_percent": 25.732531930879038,
+        "estimated_extra_bytes": 427440,
+        "estimated_byte_overhead_percent": 3.5296536655334405,
+        "temporal_statistics": {
+          "events": 13388,
+          "ipat_count": 13387,
+          "mean_ipat_ms": 67.12258160902368,
+          "std_ipat_ms": 180.05622194591072,
+          "maximum_ipat_ms": 2426.4770000000053,
+          "zero_ipat_percent": 70.13520579666842
+        }
+      },
+      {
+        "strategy": "constant",
+        "original_events": 10648,
+        "artificial_events": 2289,
+        "packet_overhead_percent": 21.496994740796392,
+        "estimated_extra_bytes": 357084,
+        "estimated_byte_overhead_percent": 2.94867782496571,
+        "temporal_statistics": {
+          "events": 12937,
+          "ipat_count": 12936,
+          "mean_ipat_ms": 69.46273964131107,
+          "std_ipat_ms": 134.60457170471796,
+          "maximum_ipat_ms": 499.6670000000023,
+          "zero_ipat_percent": 72.58039579468151
+        }
+      },
+      {
+        "strategy": "adaptive",
+        "original_events": 10648,
+        "artificial_events": 1524,
+        "packet_overhead_percent": 14.312546957175057,
+        "estimated_extra_bytes": 237744,
+        "estimated_byte_overhead_percent": 1.963208827106921,
+        "temporal_statistics": {
+          "events": 12172,
+          "ipat_count": 12171,
+          "mean_ipat_ms": 73.82877331361433,
+          "std_ipat_ms": 169.95496675180775,
+          "maximum_ipat_ms": 746.3639999999998,
+          "zero_ipat_percent": 77.14238764275737
+        }
+      }
+    ],
+    "offline_timestamp_model": true,
+    "source_capture_unchanged": true,
+    "modified_pcap_generated": false,
+    "byte_overhead_measured": false,
+    "correlation_efficacy_demonstrated": false,
+    "anonymity_improvement_demonstrated": false
+  },
+  "periodic_heartbeat": {
+    "interval_seconds": 2,
+    "timeout_seconds": 1,
+    "poll_interval_seconds": 0.1,
+    "emissions": [
+      {
+        "identifier": "heartbeat-0",
+        "scheduled_at": 0.0,
+        "sent_at": 0.0
+      },
+      {
+        "identifier": "heartbeat-1",
+        "scheduled_at": 2.0,
+        "sent_at": 2.0
+      },
+      {
+        "identifier": "heartbeat-2",
+        "scheduled_at": 4.0,
+        "sent_at": 4.0
+      }
+    ],
+    "deliveries": [
+      {
+        "identifier": "heartbeat-0",
+        "time": 0.5,
+        "status": "normal"
+      },
+      {
+        "identifier": "heartbeat-2",
+        "time": 5.5,
+        "status": "late"
+      }
+    ],
+    "alerts": [
+      {
+        "identifier": "heartbeat-1",
+        "event": "heartbeat_timeout",
+        "detected_at": 3.0,
+        "detection_delay": 1.0,
+        "response": "availability_alert"
+      },
+      {
+        "identifier": "heartbeat-2",
+        "event": "heartbeat_timeout",
+        "detected_at": 5.0,
+        "detection_delay": 1.0,
+        "response": "availability_alert"
+      }
+    ],
+    "statistics": {
+      "pending": 0,
+      "completed": 1,
+      "expired": 2,
+      "registered": 3,
+      "alerts": 2,
+      "late_deliveries": 1
+    },
+    "simulated_clock": true,
+    "autonomous_network_sender_validated": false,
+    "attack_mitigation_demonstrated": false
+  },
+  "remaining_scientific_limitations": [
+    "Incomplete full-duration Shadow experiment",
+    "No validated independent flow correspondence",
+    "No network-level correlation classification",
+    "No modified Shadow PCAP generated",
+    "No demonstrated padding correlation efficacy",
+    "No complete experimental N-1 attack",
+    "No autonomous periodic network heartbeat",
+    "No demonstrated N-1 mitigation"
+  ]
+}

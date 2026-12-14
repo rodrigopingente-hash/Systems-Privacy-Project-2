@@ -1,0 +1,2 @@
+90f5df70465b7d58db2432dde5d8aadebfa8e45997bc656a075d0200c6324d8f  results/metrics/technical-closure.json
+b9aecaada5fa22dcaaa140c9d0e3caa821e215134a930141c53c4c28cea72d46  docs/decisions/technical-closure.md
