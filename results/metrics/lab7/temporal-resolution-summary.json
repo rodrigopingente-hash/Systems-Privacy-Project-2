@@ -1,0 +1,14 @@
+{
+  "captures": 11,
+  "total_ipat": 147567,
+  "zero_ipat": 131991,
+  "weighted_zero_percent": 89.4447945678912,
+  "resolution_combinations": 44,
+  "captures_with_invariant_indicators": 11,
+  "minimum_zero_percent": 73.59976662777129,
+  "maximum_zero_percent": 97.64968262137587,
+  "source_hashes_verified": 11,
+  "correlation_invariance_demonstrated": false,
+  "simulator_clock_resolution_established": false,
+  "flow_identification_demonstrated": false
+}
