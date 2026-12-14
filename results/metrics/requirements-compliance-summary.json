@@ -1,0 +1,41 @@
+{
+  "reference_commit": "328c75e",
+  "total_requirements": 82,
+  "previous_counts": {
+    "C": 48,
+    "P": 13,
+    "N": 20,
+    "V": 1
+  },
+  "current_counts": {
+    "C": 48,
+    "P": 17,
+    "N": 16,
+    "V": 1
+  },
+  "fully_completed_percent": 58.53658536585366,
+  "completed_or_partial_percent": 79.26829268292683,
+  "changes": [
+    {
+      "requirement": "P1-06",
+      "previous": "N",
+      "current": "P"
+    },
+    {
+      "requirement": "P1-08",
+      "previous": "N",
+      "current": "P"
+    },
+    {
+      "requirement": "P1-09",
+      "previous": "N",
+      "current": "P"
+    },
+    {
+      "requirement": "P3-09",
+      "previous": "N",
+      "current": "P"
+    }
+  ],
+  "academic_grade_estimate": false
+}

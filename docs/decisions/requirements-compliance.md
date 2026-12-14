@@ -47,7 +47,7 @@ não uma estimativa da classificação académica.
 | L7-04 | Cross-Correlation | C | correlation/src/metrics.py |
 | L7-05 | Testes dos algoritmos | C | correlation/tests |
 | L7-06 | Avaliação controlada | C | results/metrics/lab7 |
-| L7-07 | Avaliação com capturas independentes | P | Validação experimental em falta |
+| L7-07 | Avaliação com capturas independentes | P | Capturas Shadow caracterizadas; correspondencia experimental independente por validar |
 
 ## Lab 8 — N-1
 
@@ -72,11 +72,11 @@ não uma estimativa da classificação académica.
 | P1-03 | Comparação das três métricas | C | Avaliação controlada |
 | P1-04 | Robustez ao ruído | C | results/metrics/improved-correlation |
 | P1-05 | Custo computacional | C | Resultados de runtime |
-| P1-06 | Pares correspondentes e não correspondentes | N | Avaliação em falta |
-| P1-07 | Taxa de identificação correta | N | Avaliação em falta |
-| P1-08 | True Positive Rate | N | Avaliação em falta |
-| P1-09 | False Positive Rate | N | Avaliação em falta |
-| P1-10 | Melhoria experimental demonstrada | P | Evidência limitada |
+| P1-06 | Pares correspondentes e não correspondentes | P | Classificacao sintetica de pares; ground truth Tor por validar |
+| P1-07 | Taxa de identificação correta | N | Classificacao binaria sintetica disponivel; identificacao entre candidatos nao demonstrada |
+| P1-08 | True Positive Rate | P | TPR calculado em classificacao sintetica; avaliacao Tor pendente |
+| P1-09 | False Positive Rate | P | FPR calculado em classificacao sintetica; avaliacao Tor pendente |
+| P1-10 | Melhoria experimental demonstrada | P | Robustez e classificacao sintetica avaliadas; superioridade geral nao demonstrada |
 | P1-11 | Fundamentação bibliográfica | P | Bibliografia por consolidar |
 
 ## Project 2 — Part 2: Padding
@@ -90,12 +90,12 @@ não uma estimativa da classificação académica.
 | P2-05 | Preservação dos originais | C | Testes e manifestos |
 | P2-06 | Ordenação temporal | C | Testes automatizados |
 | P2-07 | Overhead | C | results/metrics/padding |
-| P2-08 | Diferentes intensidades | C | Avaliação experimental |
+| P2-08 | Diferentes intensidades | C | 2700 avaliacoes adicionais de estabilidade com diferentes intensidades |
 | P2-09 | Distribuições IPAT | C | pcap-distributions.json |
 | P2-10 | Aplicação a capturas Tor | N | Avaliação em falta |
 | P2-11 | Comparação com exit inalterado | N | Avaliação em falta |
 | P2-12 | Impacto nas três métricas | N | Avaliação em falta |
-| P2-13 | Eficácia versus overhead | N | Resultados exigidos em falta |
+| P2-13 | Eficácia versus overhead | N | Overhead e alteracoes temporais quantificados; eficacia contra correlacao nao demonstrada |
 
 ## Project 2 — Part 3: Defending Against N-1
 
@@ -104,17 +104,17 @@ não uma estimativa da classificação académica.
 | P3-01 | Dummy Messages | C | n1-defenses/src/defensive_mix.py |
 | P3-02 | Integração Dummy Messages | C | integrated-dummy.json |
 | P3-03 | Modelo Heartbeat | C | n1-defenses/src/heartbeat_model.py |
-| P3-04 | Integração Heartbeat | P | Cenário normal validado |
+| P3-04 | Integração Heartbeat | P | HeartbeatObserver integrado com threshold 5; entrega normal validada |
 | P3-05 | Mensagens de loop periódicas | N | Integração incompleta |
 | P3-06 | Preservação do proxy | C | Componentes originais reutilizados |
 | P3-07 | Preservação do servidor de ataque | N | Não demonstrado |
 | P3-08 | Indistinguibilidade das mensagens | N | Mensagens artificiais identificáveis |
-| P3-09 | Resposta perante deteção | N | Mecanismo por completar |
+| P3-09 | Resposta perante deteção | P | Alertas de indisponibilidade e registo de entregas tardias implementados |
 | P3-10 | Overhead | C | Resultados quantitativos disponíveis |
-| P3-11 | Latência adicional | P | Avaliação integrada limitada |
-| P3-12 | Tempo de deteção | P | Modelo e TCP isolado |
-| P3-13 | Falsos alarmes | P | Avaliação controlada |
-| P3-14 | Eficácia comparativa | N | Não demonstrada |
+| P3-11 | Latência adicional | P | Latencia integrada de 130.08 ms; overhead temporal comparativo por medir |
+| P3-12 | Tempo de deteção | P | 30 experiencias TCP; detecao media proxima de 1005 ms com timeout de 1 s |
+| P3-13 | Falsos alarmes | P | Modelo sintetico e experiencias TCP; avaliacao integrada limitada |
+| P3-14 | Eficácia comparativa | N | Comparacao funcional consolidada; eficacia de seguranca nao demonstrada |
 | P3-15 | Logs de ataque falhado ou detetado | N | Evidência em falta |
 
 ## Lab 9 — Artigo científico
@@ -147,8 +147,20 @@ da auditoria e não uma transcrição literal do enunciado.
 
 ## Estado de referência
 
-Auditoria realizada sobre o commit 25211e9.
+Auditoria atualizada sobre o commit 328c75e.
 
 A matriz deve ser atualizada após cada correção,
 preservando a distinção entre implementação,
 validação funcional e eficácia experimental.
+
+## Resumo quantitativo atualizado
+
+| Estado | Quantidade |
+|---|---:|
+| Cumprido | 48 |
+| Parcial | 17 |
+| Nao demonstrado | 16 |
+| Por verificar | 1 |
+| Total | 82 |
+
+A contagem nao representa uma classificacao academica.
