@@ -1,0 +1,44 @@
+[
+  {
+    "capture": "torclient/eth0.pcap",
+    "linktype": 101,
+    "packet_count": 10648,
+    "identical_consecutive_timestamps": 9389,
+    "scapy_comparison": "match"
+  },
+  {
+    "capture": "torclient/lo.pcap",
+    "linktype": 101,
+    "packet_count": 17488,
+    "identical_consecutive_timestamps": 17076,
+    "scapy_comparison": "match"
+  },
+  {
+    "capture": "exit1/eth0.pcap",
+    "linktype": 101,
+    "packet_count": 22367,
+    "identical_consecutive_timestamps": 20483,
+    "scapy_comparison": "match"
+  },
+  {
+    "capture": "exit2/eth0.pcap",
+    "linktype": 101,
+    "packet_count": 3429,
+    "identical_consecutive_timestamps": 2523,
+    "scapy_comparison": "match"
+  },
+  {
+    "capture": "fileserver/eth0.pcap",
+    "linktype": 101,
+    "packet_count": 15394,
+    "identical_consecutive_timestamps": 14958,
+    "scapy_comparison": "match"
+  },
+  {
+    "capture": "client/eth0.pcap",
+    "linktype": 101,
+    "packet_count": 7679,
+    "identical_consecutive_timestamps": 7469,
+    "scapy_comparison": "match"
+  }
+]

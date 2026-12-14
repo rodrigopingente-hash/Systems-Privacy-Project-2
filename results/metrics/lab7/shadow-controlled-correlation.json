@@ -1,0 +1,97 @@
+{
+  "seed": 42,
+  "source": "03-tor-tgen-network/run-01",
+  "capture": "torclient/eth0.pcap",
+  "reference_ipat_count": 2000,
+  "reference_zero_ipat_count": 1377,
+  "scenarios": [
+    {
+      "scenario": "identical",
+      "reference_length": 2000,
+      "comparison_length": 2000,
+      "pearson": {
+        "score": 1.0,
+        "status": "ok"
+      },
+      "cross_correlation": {
+        "score": 1.0,
+        "lag": 0,
+        "overlap": 2000,
+        "shorter_sequence": "x",
+        "evaluated_windows": 1,
+        "valid_windows": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "scenario": "known_shift",
+      "reference_length": 2000,
+      "comparison_length": 2040,
+      "pearson": {
+        "score": null,
+        "status": "undefined",
+        "reason": "Sequences must have equal length"
+      },
+      "cross_correlation": {
+        "score": 1.0,
+        "lag": 20,
+        "overlap": 2000,
+        "shorter_sequence": "x",
+        "evaluated_windows": 41,
+        "valid_windows": 41,
+        "status": "ok"
+      }
+    },
+    {
+      "scenario": "temporal_variation",
+      "reference_length": 2000,
+      "comparison_length": 2000,
+      "pearson": {
+        "score": 0.9999997619206253,
+        "status": "ok"
+      },
+      "cross_correlation": {
+        "score": 0.9999997619206253,
+        "lag": 0,
+        "overlap": 2000,
+        "shorter_sequence": "x",
+        "evaluated_windows": 1,
+        "valid_windows": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "scenario": "permuted",
+      "reference_length": 2000,
+      "comparison_length": 2000,
+      "pearson": {
+        "score": 0.025547673573058288,
+        "status": "ok"
+      },
+      "cross_correlation": {
+        "score": 0.025547673573058288,
+        "lag": 0,
+        "overlap": 2000,
+        "shorter_sequence": "x",
+        "evaluated_windows": 1,
+        "valid_windows": 1,
+        "status": "ok"
+      }
+    },
+    {
+      "scenario": "constant",
+      "reference_length": 2000,
+      "comparison_length": 2000,
+      "pearson": {
+        "score": null,
+        "status": "undefined",
+        "reason": "Correlation undefined for constant sequence"
+      },
+      "cross_correlation": {
+        "score": null,
+        "status": "undefined",
+        "reason": "No valid correlation windows"
+      }
+    }
+  ]
+}

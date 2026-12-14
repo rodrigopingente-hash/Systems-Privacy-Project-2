@@ -1,0 +1,6 @@
+scenario,pearson,pearson_status,cross_correlation,cross_status,lag,evaluated_windows
+identical,1.0,ok,1.0,ok,0,1
+known_shift,,undefined,1.0,ok,20,41
+temporal_variation,0.9999997619206253,ok,0.9999997619206253,ok,0,1
+permuted,0.025547673573058288,ok,0.025547673573058288,ok,0,1
+constant,,undefined,,undefined,,

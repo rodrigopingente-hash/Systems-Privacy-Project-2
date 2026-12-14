@@ -1,0 +1,9 @@
+{
+  "captures": 6,
+  "packet_records": 77005,
+  "ipat_count": 76999,
+  "zero_ipat_count": 71898,
+  "zero_ipat_percentage": 93.37523863946285,
+  "crosschecked_captures": 6,
+  "processing_seconds": 5.414147591999608
+}
