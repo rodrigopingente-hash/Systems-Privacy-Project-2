@@ -1,0 +1,11 @@
+{
+  "synthetic_pairs": 4500,
+  "metric_evaluations": 13500,
+  "experimental_groups": 135,
+  "configurations": 45,
+  "maximum_baseline_difference": 0.0,
+  "figures_generated": 3,
+  "synthetic_only": true,
+  "network_evaluation_completed": false,
+  "general_superiority_demonstrated": false
+}
