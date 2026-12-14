@@ -1,0 +1,2 @@
+8bfd8b52222909c2e646a33bc7f02d75e30d8dac21ed4a0f7a248adc354ee66e  experiments/n1-defenses/final-assessment.md
+ad4c665a2ff3fdd167859b409b5fde8d833f53404c68875610a4d97e227588f8  docs/decisions/experimental-gaps.md
