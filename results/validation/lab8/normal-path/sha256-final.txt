@@ -1,0 +1,4 @@
+97da5d308f4647651cbea1ed3077bb4030729d98c0e7b4495a9ea5934276ebe4  results/validation/lab8/normal-path/client.log
+a75fd71145d0d00057a97831b65d200eb5f6be7732964ecbc1afcfe421c7d67b  results/validation/lab8/normal-path/mix.log
+d5b4be710788e7cc113bc8d211a3519b15836c52fc2890f25ce432fcb07c7ff8  results/validation/lab8/normal-path/proxy.log
+be1462801e2b5da745acdf0727517ae6e8295ac0d8318fe29d669df6350fe7e1  results/validation/lab8/normal-path/receiver.log

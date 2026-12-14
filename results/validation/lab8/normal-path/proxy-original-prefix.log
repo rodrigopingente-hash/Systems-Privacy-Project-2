@@ -1,0 +1,22 @@
+17:20:22  [PROXY]  INFO     Proxy listening on 127.0.0.1:9001
+17:20:22  [PROXY]  INFO     Batch listener registered with mix
+17:20:22  [PROXY]  INFO     Forwarding to mix at 127.0.0.1:9000
+17:20:22  [PROXY]  INFO     Attack server at http://127.0.0.1:8080
+17:20:22  [PROXY]  INFO     Waiting for connections…
+17:20:24  [PROXY]  INFO     INTERCEPT  from='synthetic-client-1'  to='synthetic-recipient'
+17:20:24  [PROXY]  WARNING  Attack server unreachable (/message): [Errno 111] Connection refused — using fallback {'action': 'forward'}
+17:20:24  [PROXY]  INFO     → FORWARD  from='synthetic-client-1'
+17:20:24  [PROXY]  INFO     INTERCEPT  from='synthetic-client-2'  to='synthetic-recipient'
+17:20:24  [PROXY]  WARNING  Attack server unreachable (/message): [Errno 111] Connection refused — using fallback {'action': 'forward'}
+17:20:24  [PROXY]  INFO     → FORWARD  from='synthetic-client-2'
+17:20:24  [PROXY]  INFO     INTERCEPT  from='synthetic-client-3'  to='synthetic-recipient'
+17:20:24  [PROXY]  WARNING  Attack server unreachable (/message): [Errno 111] Connection refused — using fallback {'action': 'forward'}
+17:20:24  [PROXY]  INFO     → FORWARD  from='synthetic-client-3'
+17:20:24  [PROXY]  INFO     INTERCEPT  from='synthetic-client-4'  to='synthetic-recipient'
+17:20:24  [PROXY]  WARNING  Attack server unreachable (/message): [Errno 111] Connection refused — using fallback {'action': 'forward'}
+17:20:24  [PROXY]  INFO     → FORWARD  from='synthetic-client-4'
+17:20:24  [PROXY]  INFO     INTERCEPT  from='synthetic-client-5'  to='synthetic-recipient'
+17:20:24  [PROXY]  WARNING  Attack server unreachable (/message): [Errno 111] Connection refused — using fallback {'action': 'forward'}
+17:20:24  [PROXY]  INFO     → FORWARD  from='synthetic-client-5'
+17:20:24  [PROXY]  INFO     Batch #1 received (5 messages) — notifying attack server
+17:20:24  [PROXY]  WARNING  Attack server unreachable (/batch): [Errno 111] Connection refused — using fallback None

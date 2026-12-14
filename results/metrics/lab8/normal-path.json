@@ -1,0 +1,28 @@
+{
+  "experiment": "normal_path_baseline",
+  "threshold": 5,
+  "messages_sent": 5,
+  "messages_accepted": 5,
+  "messages_delivered": 5,
+  "delivery_rate": 1.0,
+  "sent_order": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "received_order": [
+    5,
+    2,
+    4,
+    3,
+    1
+  ],
+  "reordering_observed": true,
+  "changed_positions": 4,
+  "proxy_mode": "fail-open",
+  "experimental_runs": 1,
+  "attack_evaluated": false,
+  "integrity_incident_documented": true
+}

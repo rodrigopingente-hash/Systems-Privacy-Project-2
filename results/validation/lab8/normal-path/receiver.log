@@ -1,0 +1,8 @@
+[synthetic-recipient] Waiting for next batch from mix at 127.0.0.1:9000…
+[synthetic-recipient] Batch arrived — 5 messages total, 5 addressed to you.
+
+  → YOU  from='synthetic-client-5'  to='synthetic-recipient'  body='normal-message-5'
+  → YOU  from='synthetic-client-2'  to='synthetic-recipient'  body='normal-message-2'
+  → YOU  from='synthetic-client-4'  to='synthetic-recipient'  body='normal-message-4'
+  → YOU  from='synthetic-client-3'  to='synthetic-recipient'  body='normal-message-3'
+  → YOU  from='synthetic-client-1'  to='synthetic-recipient'  body='normal-message-1'
