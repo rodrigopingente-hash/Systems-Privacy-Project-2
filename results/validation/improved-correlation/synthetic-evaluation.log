@@ -1,0 +1,23 @@
+SYNTHETIC_RESULTS_VALIDATED
+identical Pearson mean: 1.0 std: 1.4760859853255328e-16 median_ms: 0.195576 undefined: 0
+identical Cross-Correlation mean: 1.0 std: 1.4760859853255328e-16 median_ms: 0.191035 undefined: 0
+identical Spearman mean: 0.9999999999999999 std: 1.1158161231197418e-16 median_ms: 0.25792250000000005 undefined: 0
+linear Pearson mean: 1.0 std: 9.53353713502076e-17 median_ms: 0.189396 undefined: 0
+linear Cross-Correlation mean: 1.0 std: 9.53353713502076e-17 median_ms: 0.1860765 undefined: 0
+linear Spearman mean: 0.9999999999999999 std: 1.1158161231197418e-16 median_ms: 0.25643150000000003 undefined: 0
+nonlinear Pearson mean: 0.8585053934344399 std: 0.008208865766620931 median_ms: 0.194988 undefined: 0
+nonlinear Cross-Correlation mean: 0.8585053934344399 std: 0.008208865766620931 median_ms: 0.1930735 undefined: 0
+nonlinear Spearman mean: 0.9999999999999999 std: 1.1158161231197418e-16 median_ms: 0.261289 undefined: 0
+noise Pearson mean: 0.9449624396046421 std: 0.0055407066007405635 median_ms: 0.200818 undefined: 0
+noise Cross-Correlation mean: 0.9449624396046421 std: 0.0055407066007405635 median_ms: 0.1926995 undefined: 0
+noise Spearman mean: 0.947071698329137 std: 0.00515986055334143 median_ms: 0.258179 undefined: 0
+independent Pearson mean: 0.003253793463443976 std: 0.061528544982468125 median_ms: 0.197461 undefined: 0
+independent Cross-Correlation mean: 0.003253793463443976 std: 0.061528544982468125 median_ms: 0.192528 undefined: 0
+independent Spearman mean: 0.003117811570153352 std: 0.06070098588628671 median_ms: 0.263312 undefined: 0
+constant Pearson mean: None std: None median_ms: None undefined: 100
+constant Cross-Correlation mean: None std: None median_ms: None undefined: 100
+constant Spearman mean: None std: None median_ms: None undefined: 100
+TOTAL_EXPERIMENTS: 600
+TOTAL_EVALUATIONS: 1800
+DEFINED_RESULTS: 1500
+UNDEFINED_RESULTS: 300

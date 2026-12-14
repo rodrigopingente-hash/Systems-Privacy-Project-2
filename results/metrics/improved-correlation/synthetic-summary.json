@@ -1,0 +1,193 @@
+{
+  "seed": 42,
+  "sequence_length": 256,
+  "repetitions_per_scenario": 100,
+  "scenarios": 6,
+  "synthetic_experiments": 600,
+  "metric_evaluations": 1800,
+  "defined_results": 1500,
+  "undefined_results": 300,
+  "network_experiment": false,
+  "summaries": [
+    {
+      "scenario": "identical",
+      "method": "Pearson",
+      "evaluations": 100,
+      "defined": 100,
+      "undefined": 0,
+      "mean_score": 1.0,
+      "std_score": 1.4760859853255328e-16,
+      "median_runtime_ms": 0.195576
+    },
+    {
+      "scenario": "identical",
+      "method": "Cross-Correlation",
+      "evaluations": 100,
+      "defined": 100,
+      "undefined": 0,
+      "mean_score": 1.0,
+      "std_score": 1.4760859853255328e-16,
+      "median_runtime_ms": 0.191035
+    },
+    {
+      "scenario": "identical",
+      "method": "Spearman",
+      "evaluations": 100,
+      "defined": 100,
+      "undefined": 0,
+      "mean_score": 0.9999999999999999,
+      "std_score": 1.1158161231197418e-16,
+      "median_runtime_ms": 0.25792250000000005
+    },
+    {
+      "scenario": "linear",
+      "method": "Pearson",
+      "evaluations": 100,
+      "defined": 100,
+      "undefined": 0,
+      "mean_score": 1.0,
+      "std_score": 9.53353713502076e-17,
+      "median_runtime_ms": 0.189396
+    },
+    {
+      "scenario": "linear",
+      "method": "Cross-Correlation",
+      "evaluations": 100,
+      "defined": 100,
+      "undefined": 0,
+      "mean_score": 1.0,
+      "std_score": 9.53353713502076e-17,
+      "median_runtime_ms": 0.1860765
+    },
+    {
+      "scenario": "linear",
+      "method": "Spearman",
+      "evaluations": 100,
+      "defined": 100,
+      "undefined": 0,
+      "mean_score": 0.9999999999999999,
+      "std_score": 1.1158161231197418e-16,
+      "median_runtime_ms": 0.25643150000000003
+    },
+    {
+      "scenario": "nonlinear",
+      "method": "Pearson",
+      "evaluations": 100,
+      "defined": 100,
+      "undefined": 0,
+      "mean_score": 0.8585053934344399,
+      "std_score": 0.008208865766620931,
+      "median_runtime_ms": 0.194988
+    },
+    {
+      "scenario": "nonlinear",
+      "method": "Cross-Correlation",
+      "evaluations": 100,
+      "defined": 100,
+      "undefined": 0,
+      "mean_score": 0.8585053934344399,
+      "std_score": 0.008208865766620931,
+      "median_runtime_ms": 0.1930735
+    },
+    {
+      "scenario": "nonlinear",
+      "method": "Spearman",
+      "evaluations": 100,
+      "defined": 100,
+      "undefined": 0,
+      "mean_score": 0.9999999999999999,
+      "std_score": 1.1158161231197418e-16,
+      "median_runtime_ms": 0.261289
+    },
+    {
+      "scenario": "noise",
+      "method": "Pearson",
+      "evaluations": 100,
+      "defined": 100,
+      "undefined": 0,
+      "mean_score": 0.9449624396046421,
+      "std_score": 0.0055407066007405635,
+      "median_runtime_ms": 0.200818
+    },
+    {
+      "scenario": "noise",
+      "method": "Cross-Correlation",
+      "evaluations": 100,
+      "defined": 100,
+      "undefined": 0,
+      "mean_score": 0.9449624396046421,
+      "std_score": 0.0055407066007405635,
+      "median_runtime_ms": 0.1926995
+    },
+    {
+      "scenario": "noise",
+      "method": "Spearman",
+      "evaluations": 100,
+      "defined": 100,
+      "undefined": 0,
+      "mean_score": 0.947071698329137,
+      "std_score": 0.00515986055334143,
+      "median_runtime_ms": 0.258179
+    },
+    {
+      "scenario": "independent",
+      "method": "Pearson",
+      "evaluations": 100,
+      "defined": 100,
+      "undefined": 0,
+      "mean_score": 0.003253793463443976,
+      "std_score": 0.061528544982468125,
+      "median_runtime_ms": 0.197461
+    },
+    {
+      "scenario": "independent",
+      "method": "Cross-Correlation",
+      "evaluations": 100,
+      "defined": 100,
+      "undefined": 0,
+      "mean_score": 0.003253793463443976,
+      "std_score": 0.061528544982468125,
+      "median_runtime_ms": 0.192528
+    },
+    {
+      "scenario": "independent",
+      "method": "Spearman",
+      "evaluations": 100,
+      "defined": 100,
+      "undefined": 0,
+      "mean_score": 0.003117811570153352,
+      "std_score": 0.06070098588628671,
+      "median_runtime_ms": 0.263312
+    },
+    {
+      "scenario": "constant",
+      "method": "Pearson",
+      "evaluations": 100,
+      "defined": 0,
+      "undefined": 100,
+      "mean_score": null,
+      "std_score": null,
+      "median_runtime_ms": null
+    },
+    {
+      "scenario": "constant",
+      "method": "Cross-Correlation",
+      "evaluations": 100,
+      "defined": 0,
+      "undefined": 100,
+      "mean_score": null,
+      "std_score": null,
+      "median_runtime_ms": null
+    },
+    {
+      "scenario": "constant",
+      "method": "Spearman",
+      "evaluations": 100,
+      "defined": 0,
+      "undefined": 100,
+      "mean_score": null,
+      "std_score": null,
+      "median_runtime_ms": null
+    }
+  ]
+}
