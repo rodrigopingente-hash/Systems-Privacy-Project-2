@@ -1,0 +1,17 @@
+{
+  "localhost_only": true,
+  "synthetic_messages": true,
+  "control_server_active": true,
+  "proxy_fail_closed": true,
+  "messages_accepted": 5,
+  "distinct_expected_bodies_observed": 5,
+  "threshold": 5,
+  "configured_dummy_count": 2,
+  "functional_integration_validated": true,
+  "batch_size_observed": 7,
+  "dummy_messages_observed": 2,
+  "message_overhead_percent": 40.0,
+  "all_processes_stopped": true,
+  "attack_evaluated": false,
+  "attack_mitigation_demonstrated": false
+}
