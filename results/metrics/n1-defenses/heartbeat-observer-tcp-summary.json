@@ -1,0 +1,41 @@
+{
+  "total_experiments": 30,
+  "experiments_passed": 30,
+  "duplicate_alerts": 0,
+  "localhost_only": true,
+  "synthetic_messages": true,
+  "full_mix_path_evaluated": false,
+  "attack_mitigation_demonstrated": false,
+  "summary": [
+    {
+      "scenario": "normal",
+      "repetitions": 10,
+      "passed": 10,
+      "alerts": 0,
+      "mean_delivery_ms": 200.57984269951703,
+      "mean_detection_ms": null,
+      "mean_detection_excess_ms": null,
+      "maximum_detection_excess_ms": null
+    },
+    {
+      "scenario": "missing",
+      "repetitions": 10,
+      "passed": 10,
+      "alerts": 10,
+      "mean_delivery_ms": null,
+      "mean_detection_ms": 1005.045014800271,
+      "mean_detection_excess_ms": 5.045014800271019,
+      "maximum_detection_excess_ms": 6.323584999336163
+    },
+    {
+      "scenario": "late",
+      "repetitions": 10,
+      "passed": 10,
+      "alerts": 10,
+      "mean_delivery_ms": 1500.7369292001385,
+      "mean_detection_ms": 1005.1093620997563,
+      "mean_detection_excess_ms": 5.109362099756254,
+      "maximum_detection_excess_ms": 6.801679999625776
+    }
+  ]
+}

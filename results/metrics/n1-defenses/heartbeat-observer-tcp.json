@@ -1,0 +1,614 @@
+{
+  "localhost_only": true,
+  "synthetic_messages": true,
+  "tcp_transport": true,
+  "timeout_seconds": 1.0,
+  "poll_interval_seconds": 0.05,
+  "repetitions_per_scenario": 10,
+  "total_experiments": 30,
+  "experiments_passed": 30,
+  "full_mix_path_evaluated": false,
+  "attack_evaluated": false,
+  "attack_mitigation_demonstrated": false,
+  "summary": [
+    {
+      "scenario": "normal",
+      "repetitions": 10,
+      "passed": 10,
+      "alerts": 0,
+      "mean_delivery_latency_seconds": 0.20057984269951704,
+      "mean_detection_delay_seconds": null,
+      "maximum_detection_delay_seconds": null
+    },
+    {
+      "scenario": "missing",
+      "repetitions": 10,
+      "passed": 10,
+      "alerts": 10,
+      "mean_delivery_latency_seconds": null,
+      "mean_detection_delay_seconds": 1.005045014800271,
+      "maximum_detection_delay_seconds": 1.0063235849993362
+    },
+    {
+      "scenario": "late",
+      "repetitions": 10,
+      "passed": 10,
+      "alerts": 10,
+      "mean_delivery_latency_seconds": 1.5007369292001385,
+      "mean_detection_delay_seconds": 1.0051093620997562,
+      "maximum_detection_delay_seconds": 1.0068016799996258
+    }
+  ],
+  "results": [
+    {
+      "scenario": "normal",
+      "repetition": 0,
+      "configured_delay_seconds": 0.2,
+      "delivery_status": "normal",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 0.2004977249998774,
+      "alert_count": 0,
+      "detection_delay_seconds": null,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 1,
+        "expired": 0,
+        "registered": 1,
+        "alerts": 0,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "normal",
+      "repetition": 1,
+      "configured_delay_seconds": 0.2,
+      "delivery_status": "normal",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 0.200770889998239,
+      "alert_count": 0,
+      "detection_delay_seconds": null,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 1,
+        "expired": 0,
+        "registered": 1,
+        "alerts": 0,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "normal",
+      "repetition": 2,
+      "configured_delay_seconds": 0.2,
+      "delivery_status": "normal",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 0.2008156899973983,
+      "alert_count": 0,
+      "detection_delay_seconds": null,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 1,
+        "expired": 0,
+        "registered": 1,
+        "alerts": 0,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "normal",
+      "repetition": 3,
+      "configured_delay_seconds": 0.2,
+      "delivery_status": "normal",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 0.20040626599802636,
+      "alert_count": 0,
+      "detection_delay_seconds": null,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 1,
+        "expired": 0,
+        "registered": 1,
+        "alerts": 0,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "normal",
+      "repetition": 4,
+      "configured_delay_seconds": 0.2,
+      "delivery_status": "normal",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 0.2005145450020791,
+      "alert_count": 0,
+      "detection_delay_seconds": null,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 1,
+        "expired": 0,
+        "registered": 1,
+        "alerts": 0,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "normal",
+      "repetition": 5,
+      "configured_delay_seconds": 0.2,
+      "delivery_status": "normal",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 0.20062298700213432,
+      "alert_count": 0,
+      "detection_delay_seconds": null,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 1,
+        "expired": 0,
+        "registered": 1,
+        "alerts": 0,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "normal",
+      "repetition": 6,
+      "configured_delay_seconds": 0.2,
+      "delivery_status": "normal",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 0.20071575399924768,
+      "alert_count": 0,
+      "detection_delay_seconds": null,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 1,
+        "expired": 0,
+        "registered": 1,
+        "alerts": 0,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "normal",
+      "repetition": 7,
+      "configured_delay_seconds": 0.2,
+      "delivery_status": "normal",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 0.2004975519994332,
+      "alert_count": 0,
+      "detection_delay_seconds": null,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 1,
+        "expired": 0,
+        "registered": 1,
+        "alerts": 0,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "normal",
+      "repetition": 8,
+      "configured_delay_seconds": 0.2,
+      "delivery_status": "normal",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 0.20052684799884446,
+      "alert_count": 0,
+      "detection_delay_seconds": null,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 1,
+        "expired": 0,
+        "registered": 1,
+        "alerts": 0,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "normal",
+      "repetition": 9,
+      "configured_delay_seconds": 0.2,
+      "delivery_status": "normal",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 0.2004301699998905,
+      "alert_count": 0,
+      "detection_delay_seconds": null,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 1,
+        "expired": 0,
+        "registered": 1,
+        "alerts": 0,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "missing",
+      "repetition": 0,
+      "configured_delay_seconds": null,
+      "delivery_status": null,
+      "delivery_observed": false,
+      "delivery_latency_seconds": null,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0037422349996632,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "missing",
+      "repetition": 1,
+      "configured_delay_seconds": null,
+      "delivery_status": null,
+      "delivery_observed": false,
+      "delivery_latency_seconds": null,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0051200369998696,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "missing",
+      "repetition": 2,
+      "configured_delay_seconds": null,
+      "delivery_status": null,
+      "delivery_observed": false,
+      "delivery_latency_seconds": null,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0054633469990222,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "missing",
+      "repetition": 3,
+      "configured_delay_seconds": null,
+      "delivery_status": null,
+      "delivery_observed": false,
+      "delivery_latency_seconds": null,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0048888530000113,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "missing",
+      "repetition": 4,
+      "configured_delay_seconds": null,
+      "delivery_status": null,
+      "delivery_observed": false,
+      "delivery_latency_seconds": null,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0063235849993362,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "missing",
+      "repetition": 5,
+      "configured_delay_seconds": null,
+      "delivery_status": null,
+      "delivery_observed": false,
+      "delivery_latency_seconds": null,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0043218550017627,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "missing",
+      "repetition": 6,
+      "configured_delay_seconds": null,
+      "delivery_status": null,
+      "delivery_observed": false,
+      "delivery_latency_seconds": null,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0043535379991226,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "missing",
+      "repetition": 7,
+      "configured_delay_seconds": null,
+      "delivery_status": null,
+      "delivery_observed": false,
+      "delivery_latency_seconds": null,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0061401780003507,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "missing",
+      "repetition": 8,
+      "configured_delay_seconds": null,
+      "delivery_status": null,
+      "delivery_observed": false,
+      "delivery_latency_seconds": null,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0038431620014308,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "missing",
+      "repetition": 9,
+      "configured_delay_seconds": null,
+      "delivery_status": null,
+      "delivery_observed": false,
+      "delivery_latency_seconds": null,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0062533580021409,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 0
+      },
+      "passed": true
+    },
+    {
+      "scenario": "late",
+      "repetition": 0,
+      "configured_delay_seconds": 1.5,
+      "delivery_status": "late",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 1.5007541260019934,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0035390620032558,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 1
+      },
+      "passed": true
+    },
+    {
+      "scenario": "late",
+      "repetition": 1,
+      "configured_delay_seconds": 1.5,
+      "delivery_status": "late",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 1.5004625219989975,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0042288139993616,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 1
+      },
+      "passed": true
+    },
+    {
+      "scenario": "late",
+      "repetition": 2,
+      "configured_delay_seconds": 1.5,
+      "delivery_status": "late",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 1.5004683269980887,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0055051639974408,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 1
+      },
+      "passed": true
+    },
+    {
+      "scenario": "late",
+      "repetition": 3,
+      "configured_delay_seconds": 1.5,
+      "delivery_status": "late",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 1.5004355480014056,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0049995869994746,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 1
+      },
+      "passed": true
+    },
+    {
+      "scenario": "late",
+      "repetition": 4,
+      "configured_delay_seconds": 1.5,
+      "delivery_status": "late",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 1.5017809829987527,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0068016799996258,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 1
+      },
+      "passed": true
+    },
+    {
+      "scenario": "late",
+      "repetition": 5,
+      "configured_delay_seconds": 1.5,
+      "delivery_status": "late",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 1.5005820670012326,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0056570439992356,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 1
+      },
+      "passed": true
+    },
+    {
+      "scenario": "late",
+      "repetition": 6,
+      "configured_delay_seconds": 1.5,
+      "delivery_status": "late",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 1.500510531997861,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0038401050005632,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 1
+      },
+      "passed": true
+    },
+    {
+      "scenario": "late",
+      "repetition": 7,
+      "configured_delay_seconds": 1.5,
+      "delivery_status": "late",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 1.5008942260028562,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0052972430021327,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 1
+      },
+      "passed": true
+    },
+    {
+      "scenario": "late",
+      "repetition": 8,
+      "configured_delay_seconds": 1.5,
+      "delivery_status": "late",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 1.5007968970021466,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.005898884999624,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 1
+      },
+      "passed": true
+    },
+    {
+      "scenario": "late",
+      "repetition": 9,
+      "configured_delay_seconds": 1.5,
+      "delivery_status": "late",
+      "delivery_observed": true,
+      "delivery_latency_seconds": 1.500684063998051,
+      "alert_count": 1,
+      "detection_delay_seconds": 1.0053260369968484,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1,
+        "alerts": 1,
+        "late_deliveries": 1
+      },
+      "passed": true
+    }
+  ]
+}
