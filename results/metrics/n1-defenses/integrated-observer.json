@@ -1,0 +1,36 @@
+{
+  "localhost_only": true,
+  "synthetic_messages": true,
+  "proxy_integration_evaluated": true,
+  "mix_integration_evaluated": true,
+  "threshold": 5,
+  "periodic_monitoring": true,
+  "heartbeat_observer_integrated": true,
+  "scenarios_passed": 1,
+  "attack_evaluated": false,
+  "attack_mitigation_demonstrated": false,
+  "all_processes_stopped": true,
+  "results": [
+    {
+      "scenario": "normal",
+      "batch_observed": true,
+      "acknowledged": true,
+      "expired": false,
+      "delivery_status": "normal",
+      "delivery_latency_seconds": 0.1300788120024663,
+      "messages_submitted": 5,
+      "timeout_seconds": 5.0,
+      "poll_interval_seconds": 0.05,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 1,
+        "expired": 0,
+        "registered": 1,
+        "alerts": 0,
+        "late_deliveries": 0
+      },
+      "alerts": [],
+      "late_deliveries": {}
+    }
+  ]
+}

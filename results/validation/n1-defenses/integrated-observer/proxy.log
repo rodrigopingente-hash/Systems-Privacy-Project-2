@@ -1,0 +1,16 @@
+22:10:02  [PROXY]  INFO     Proxy listening on 127.0.0.1:9001
+22:10:02  [PROXY]  INFO     Batch listener registered with mix
+22:10:02  [PROXY]  INFO     Forwarding to mix at 127.0.0.1:9000
+22:10:02  [PROXY]  INFO     Attack server at http://127.0.0.1:8080
+22:10:02  [PROXY]  INFO     Waiting for connections…
+22:10:03  [PROXY]  INFO     INTERCEPT  from='synthetic-heartbeat-client'  to='synthetic-heartbeat-normal'
+22:10:03  [PROXY]  INFO     → FORWARD  from='synthetic-heartbeat-client'
+22:10:03  [PROXY]  INFO     INTERCEPT  from='synthetic-test-sender-0'  to='synthetic-heartbeat-normal'
+22:10:03  [PROXY]  INFO     → FORWARD  from='synthetic-test-sender-0'
+22:10:03  [PROXY]  INFO     INTERCEPT  from='synthetic-test-sender-1'  to='synthetic-heartbeat-normal'
+22:10:03  [PROXY]  INFO     → FORWARD  from='synthetic-test-sender-1'
+22:10:03  [PROXY]  INFO     INTERCEPT  from='synthetic-test-sender-2'  to='synthetic-heartbeat-normal'
+22:10:03  [PROXY]  INFO     → FORWARD  from='synthetic-test-sender-2'
+22:10:03  [PROXY]  INFO     INTERCEPT  from='synthetic-test-sender-3'  to='synthetic-heartbeat-normal'
+22:10:03  [PROXY]  INFO     → FORWARD  from='synthetic-test-sender-3'
+22:10:03  [PROXY]  INFO     Batch #1 received (5 messages) — notifying attack server

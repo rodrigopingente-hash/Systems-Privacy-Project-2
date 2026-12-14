@@ -1,0 +1,8 @@
+[synthetic-heartbeat-normal] Waiting for next batch from mix at 127.0.0.1:9000…
+[synthetic-heartbeat-normal] Batch arrived — 5 messages total, 5 addressed to you.
+
+  → YOU  from='synthetic-test-sender-0'  to='synthetic-heartbeat-normal'  body='FUNCTIONAL-TEST-0'
+  → YOU  from='synthetic-test-sender-1'  to='synthetic-heartbeat-normal'  body='FUNCTIONAL-TEST-1'
+  → YOU  from='synthetic-test-sender-3'  to='synthetic-heartbeat-normal'  body='FUNCTIONAL-TEST-3'
+  → YOU  from='synthetic-heartbeat-client'  to='synthetic-heartbeat-normal'  body='HEARTBEAT-normal'
+  → YOU  from='synthetic-test-sender-2'  to='synthetic-heartbeat-normal'  body='FUNCTIONAL-TEST-2'

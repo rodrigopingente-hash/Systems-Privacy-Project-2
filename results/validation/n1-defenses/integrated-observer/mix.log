@@ -1,0 +1,20 @@
+22:10:02  [MIX]  INFO     Mix server listening on 127.0.0.1:9000  (threshold=5)
+22:10:02  [MIX]  INFO     Waiting for messages…
+22:10:02  [MIX]  INFO     Connection from 127.0.0.1:51304
+22:10:02  [MIX]  INFO     Connection from 127.0.0.1:51318
+22:10:02  [MIX]  INFO     Waiter registered for recipient=_proxy_ (1 total waiters)
+22:10:03  [MIX]  INFO     Connection from 127.0.0.1:51326
+22:10:03  [MIX]  INFO     Waiter registered for recipient=synthetic-heartbeat-normal (2 total waiters)
+22:10:03  [MIX]  INFO     Connection from 127.0.0.1:51332
+22:10:03  [MIX]  INFO     Pool: 1/5  (new msg id=07129898 from=synthetic-heartbeat-client to=synthetic-heartbeat-normal)
+22:10:03  [MIX]  INFO     Connection from 127.0.0.1:51342
+22:10:03  [MIX]  INFO     Pool: 2/5  (new msg id=a6dd0cb8 from=synthetic-test-sender-0 to=synthetic-heartbeat-normal)
+22:10:03  [MIX]  INFO     Connection from 127.0.0.1:51354
+22:10:03  [MIX]  INFO     Pool: 3/5  (new msg id=b5dbb328 from=synthetic-test-sender-1 to=synthetic-heartbeat-normal)
+22:10:03  [MIX]  INFO     Connection from 127.0.0.1:51362
+22:10:03  [MIX]  INFO     Pool: 4/5  (new msg id=b81a6f5b from=synthetic-test-sender-2 to=synthetic-heartbeat-normal)
+22:10:03  [MIX]  INFO     Connection from 127.0.0.1:51374
+22:10:03  [MIX]  INFO     Pool: 5/5  (new msg id=2719e317 from=synthetic-test-sender-3 to=synthetic-heartbeat-normal)
+22:10:03  [MIX]  INFO     *** BATCH #1 FIRED — 5 messages (shuffled order) ***
+22:10:03  [MIX]  INFO     Delivered batch of 5 msgs to recipient=_proxy_
+22:10:03  [MIX]  INFO     Delivered batch of 5 msgs to recipient=synthetic-heartbeat-normal
