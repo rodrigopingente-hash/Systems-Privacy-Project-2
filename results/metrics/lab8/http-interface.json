@@ -1,0 +1,39 @@
+{
+  "tests_passed": 6,
+  "tests_total": 6,
+  "results": [
+    {
+      "test": "health",
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "test": "normal_message",
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "test": "batch_notification",
+      "http_status": 200,
+      "passed": true
+    },
+    {
+      "test": "invalid_json",
+      "http_status": 400,
+      "passed": true
+    },
+    {
+      "test": "invalid_object",
+      "http_status": 400,
+      "passed": true
+    },
+    {
+      "test": "unknown_endpoint",
+      "http_status": 404,
+      "passed": true
+    }
+  ],
+  "server_stopped": true,
+  "attack_evaluated": false,
+  "proxy_integration_evaluated": false
+}
