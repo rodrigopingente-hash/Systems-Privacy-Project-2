@@ -49,3 +49,11 @@ n1-attack/reference/*.py -text whitespace=cr-at-eol
 
 # Preservacao do log original ACM
 results/validation/report/acm-compilation.log -text -whitespace
+
+results/metrics/improved-correlation/robustness-evaluations.csv -text
+
+results/metrics/improved-correlation/robustness-summary.csv -text
+
+results/metrics/improved-correlation/robustness-evaluations.csv -text whitespace=cr-at-eol
+
+results/metrics/improved-correlation/robustness-summary.csv -text whitespace=cr-at-eol

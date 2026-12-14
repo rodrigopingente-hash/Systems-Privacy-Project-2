@@ -1,0 +1,33 @@
+Synthetic pairs: 4500
+Metric evaluations: 13500
+Experimental groups: 135
+
+Representative results:
+linear 0 pearson 1.0
+linear 0 cross_correlation 1.0
+linear 0 spearman 1.0
+nonlinear 0 cross_correlation 0.859203
+nonlinear 0 pearson 0.859203
+nonlinear 0 spearman 1.0
+independent 0 cross_correlation -0.000487
+independent 0 pearson -0.000487
+independent 0 spearman -0.00066
+linear 0.25 pearson 0.970386
+linear 0.25 cross_correlation 0.970386
+linear 0.25 spearman 0.97059
+nonlinear 0.25 spearman 0.860603
+nonlinear 0.25 cross_correlation 0.83254
+nonlinear 0.25 pearson 0.83254
+independent 0.25 pearson 0.008806
+independent 0.25 cross_correlation 0.008806
+independent 0.25 spearman 0.00879
+linear 0.5 spearman 0.901836
+linear 0.5 cross_correlation 0.896681
+linear 0.5 pearson 0.896681
+nonlinear 0.5 cross_correlation 0.766187
+nonlinear 0.5 pearson 0.766187
+nonlinear 0.5 spearman 0.746803
+independent 0.5 spearman 0.010791
+independent 0.5 cross_correlation 0.010111
+independent 0.5 pearson 0.010111
+ROBUSTNESS_EVALUATION_VALIDATED
