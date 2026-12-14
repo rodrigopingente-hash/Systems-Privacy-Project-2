@@ -1,0 +1,2 @@
+e588c22e6fdd7bf378ffe78675ea2cfca41118dcd7105d3cad6571c989bccf9f  n1-defenses/README.md
+020c98d13cc27718e130fc9c6babc4547534aaeb10a8ba673f0bf60c5b680ffa  docs/environment/n1-defenses-environment.txt
