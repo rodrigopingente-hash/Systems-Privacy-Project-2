@@ -1,0 +1,45 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/rodrigo/systems-privacy/venvs/correlation/bin/python
+cachedir: .pytest_cache
+rootdir: /mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/padding
+configfile: pytest.ini
+collecting ... collected 36 items
+
+padding/tests/test_pcap_utils.py::test_timestamp PASSED                  [  2%]
+padding/tests/test_pcap_utils.py::test_chronological PASSED              [  5%]
+padding/tests/test_pcap_utils.py::test_equal_timestamps PASSED           [  8%]
+padding/tests/test_pcap_utils.py::test_non_chronological PASSED          [ 11%]
+padding/tests/test_pcap_utils.py::test_empty_capture PASSED              [ 13%]
+padding/tests/test_pcap_utils.py::test_merge PASSED                      [ 16%]
+padding/tests/test_pcap_utils.py::test_original_preserved PASSED         [ 19%]
+padding/tests/test_pcap_utils.py::test_zero_overhead PASSED              [ 22%]
+padding/tests/test_pcap_utils.py::test_packet_overhead PASSED            [ 25%]
+padding/tests/test_pcap_utils.py::test_byte_overhead PASSED              [ 27%]
+padding/tests/test_pcap_utils.py::test_empty_original_overhead PASSED    [ 30%]
+padding/tests/test_pcap_utils.py::test_pcap_roundtrip PASSED             [ 33%]
+padding/tests/test_pcap_utils.py::test_refuse_overwrite PASSED           [ 36%]
+padding/tests/test_pcap_utils.py::test_missing_capture PASSED            [ 38%]
+padding/tests/test_timing_models.py::test_random_reproducibility PASSED  [ 41%]
+padding/tests/test_timing_models.py::test_random_order PASSED            [ 44%]
+padding/tests/test_timing_models.py::test_random_window PASSED           [ 47%]
+padding/tests/test_timing_models.py::test_random_zero_rate PASSED        [ 50%]
+padding/tests/test_timing_models.py::test_random_expected_count PASSED   [ 52%]
+padding/tests/test_timing_models.py::test_invalid_parameters[0-1] PASSED [ 55%]
+padding/tests/test_timing_models.py::test_invalid_parameters[-1-1] PASSED [ 58%]
+padding/tests/test_timing_models.py::test_invalid_parameters[10--1] PASSED [ 61%]
+padding/tests/test_timing_models.py::test_invalid_parameters[inf-1] PASSED [ 63%]
+padding/tests/test_timing_models.py::test_invalid_parameters[10-nan] PASSED [ 66%]
+padding/tests/test_timing_models.py::test_invalid_parameters[1000-1000] PASSED [ 69%]
+padding/tests/test_timing_models.py::test_constant_empty PASSED          [ 72%]
+padding/tests/test_timing_models.py::test_constant_occupied PASSED       [ 75%]
+padding/tests/test_timing_models.py::test_constant_all_occupied PASSED   [ 77%]
+padding/tests/test_timing_models.py::test_constant_multiple_events PASSED [ 80%]
+padding/tests/test_timing_models.py::test_constant_partial_slot PASSED   [ 83%]
+padding/tests/test_timing_models.py::test_constant_zero_rate PASSED      [ 86%]
+padding/tests/test_timing_models.py::test_constant_preserves_original PASSED [ 88%]
+padding/tests/test_timing_models.py::test_invalid_original[original0] PASSED [ 91%]
+padding/tests/test_timing_models.py::test_invalid_original[original1] PASSED [ 94%]
+padding/tests/test_timing_models.py::test_invalid_original[original2] PASSED [ 97%]
+padding/tests/test_timing_models.py::test_invalid_original[original3] PASSED [100%]
+
+============================== 36 passed in 0.87s ==============================
