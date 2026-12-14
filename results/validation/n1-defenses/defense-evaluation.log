@@ -1,0 +1,71 @@
+{
+  "seed": 42,
+  "dummy_experiments": 500,
+  "heartbeat_experiments": 900,
+  "synthetic_only": true,
+  "network_integration_evaluated": false,
+  "attack_evaluated": false,
+  "anonymity_improvement_demonstrated": false,
+  "dummy_summary": [
+    {
+      "dummy_count": 0,
+      "experiments": 100,
+      "preservation_percent": 100.0,
+      "mean_overhead_percent": 0.0
+    },
+    {
+      "dummy_count": 1,
+      "experiments": 100,
+      "preservation_percent": 100.0,
+      "mean_overhead_percent": 20.0
+    },
+    {
+      "dummy_count": 2,
+      "experiments": 100,
+      "preservation_percent": 100.0,
+      "mean_overhead_percent": 40.0
+    },
+    {
+      "dummy_count": 3,
+      "experiments": 100,
+      "preservation_percent": 100.0,
+      "mean_overhead_percent": 60.0
+    },
+    {
+      "dummy_count": 5,
+      "experiments": 100,
+      "preservation_percent": 100.0,
+      "mean_overhead_percent": 100.0
+    }
+  ],
+  "heartbeat_summary": [
+    {
+      "timeout_seconds": 1,
+      "experiments": 300,
+      "interruptions": 100,
+      "delivered": 200,
+      "detection_percent": 100.0,
+      "false_alarm_percent": 48.5,
+      "mean_detection_delay_seconds": 1.0
+    },
+    {
+      "timeout_seconds": 2,
+      "experiments": 300,
+      "interruptions": 100,
+      "delivered": 200,
+      "detection_percent": 100.0,
+      "false_alarm_percent": 37.0,
+      "mean_detection_delay_seconds": 2.0
+    },
+    {
+      "timeout_seconds": 5,
+      "experiments": 300,
+      "interruptions": 100,
+      "delivered": 200,
+      "detection_percent": 100.0,
+      "false_alarm_percent": 10.0,
+      "mean_detection_delay_seconds": 5.0
+    }
+  ]
+}
+DEFENSE_EXPERIMENTS_VALIDATED
