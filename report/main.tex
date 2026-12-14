@@ -1,0 +1,53 @@
+\documentclass[sigconf]{acmart}
+
+\usepackage[portuguese]{babel}
+
+\settopmatter{printacmref=false}
+\setcopyright{none}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+
+\title{Ameaças ao Anonimato em Sistemas de Comunicação:
+Análise Experimental e Mecanismos de Defesa}
+
+\author{Autor a confirmar}
+\affiliation{
+    \institution{Universidade Autónoma de Lisboa}
+    \country{Portugal}
+}
+
+\begin{document}
+
+\begin{abstract}
+\input{sections/00-abstract}
+\end{abstract}
+
+\keywords{Anonimato, Tor, correlação temporal,
+padding, mix networks, heartbeat}
+
+\maketitle
+
+\section{Introdução}
+\input{sections/01-introduction}
+
+\section{Modelo do Sistema}
+\input{sections/02-system-model}
+
+\section{Trabalho Relacionado}
+\input{sections/03-related-work}
+
+\section{Fundamentação Teórica}
+\input{sections/04-background}
+
+\section{Abordagem Proposta}
+\input{sections/05-main-idea}
+
+\section{Avaliação e Validação}
+\input{sections/06-evaluation}
+
+\section{Conclusão}
+\input{sections/07-conclusion}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{references}
+
+\end{document}
