@@ -1,0 +1,7 @@
+test_normal_delivery (test_integration.IntegrationTests.test_normal_delivery) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.414s
+
+OK
+TCP_DELIVERY_CONFIRMED: 5/5
