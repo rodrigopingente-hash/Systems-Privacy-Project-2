@@ -1,0 +1,27 @@
+====================================
+   tor 0.4.8.18: ./test-suite.log
+====================================
+
+# TOTAL: 33
+# PASS:  31
+# SKIP:  2
+# XFAIL: 0
+# FAIL:  0
+# XPASS: 0
+# ERROR: 0
+
+.. contents:: :depth: 2
+
+SKIP: src/test/fuzz_static_testcases.sh
+=======================================
+
+You need to set TOR_FUZZ_CORPORA to point to a checkout of 
+the 'fuzzing-corpora' repository.
+SKIP src/test/fuzz_static_testcases.sh (exit status: 77)
+
+SKIP: src/test/test_switch_id.sh
+================================
+
+This test only works when run as root. Skipping.
+SKIP src/test/test_switch_id.sh (exit status: 77)
+

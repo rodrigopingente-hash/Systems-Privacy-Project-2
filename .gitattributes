@@ -32,3 +32,9 @@ shadow/experiments/02-tgen-network/** -text
 # Evidencias da instalacao TGen
 results/validation/tgen-installation/** -text
 docs/environment/tgen-installation.txt -text
+
+shadow/experiments/03-tor-tgen-network/** -text
+
+results/validation/tor-installation/** -text
+
+docs/environment/tor-installation.txt -text

@@ -1,0 +1,600 @@
+ConfigOptions {
+    general: GeneralOptions {
+        stop_time: Some(
+            Time {
+                value: 30,
+                prefix: Min,
+            },
+        ),
+        seed: Some(
+            42,
+        ),
+        parallelism: Some(
+            2,
+        ),
+        bootstrap_end_time: Some(
+            Time {
+                value: 0,
+                prefix: Sec,
+            },
+        ),
+        log_level: Some(
+            Info,
+        ),
+        heartbeat_interval: Some(
+            Value(
+                Time {
+                    value: 1,
+                    prefix: Sec,
+                },
+            ),
+        ),
+        data_directory: Some(
+            "shadow.data",
+        ),
+        template_directory: Some(
+            Value(
+                "shadow.data.template",
+            ),
+        ),
+        progress: Some(
+            false,
+        ),
+        model_unblocked_syscall_latency: Some(
+            false,
+        ),
+    },
+    network: NetworkOptions {
+        graph: Some(
+            Gml(
+                Inline(
+                    "graph [\n  directed 0\n  node [\n    id 0\n    host_bandwidth_down \"1 Gbit\"\n    host_bandwidth_up \"1 Gbit\"\n  ]\n  edge [\n    source 0\n    target 0\n    latency \"50 ms\"\n    jitter \"0 ms\"\n    packet_loss 0.0\n  ]\n]\n",
+                ),
+            ),
+        ),
+        use_shortest_path: Some(
+            true,
+        ),
+    },
+    experimental: ExperimentalOptions {
+        use_sched_fifo: Some(
+            false,
+        ),
+        use_syscall_counters: Some(
+            true,
+        ),
+        use_object_counters: Some(
+            true,
+        ),
+        use_preload_libc: Some(
+            true,
+        ),
+        use_preload_openssl_rng: Some(
+            true,
+        ),
+        use_preload_openssl_crypto: Some(
+            false,
+        ),
+        use_memory_manager: Some(
+            false,
+        ),
+        use_cpu_pinning: Some(
+            true,
+        ),
+        use_worker_spinning: Some(
+            true,
+        ),
+        runahead: Some(
+            Value(
+                Time {
+                    value: 1,
+                    prefix: Milli,
+                },
+            ),
+        ),
+        use_dynamic_runahead: Some(
+            false,
+        ),
+        socket_send_buffer: Some(
+            Bytes {
+                value: 131072,
+                prefix: Base,
+            },
+        ),
+        socket_send_autotune: Some(
+            true,
+        ),
+        socket_recv_buffer: Some(
+            Bytes {
+                value: 174760,
+                prefix: Base,
+            },
+        ),
+        socket_recv_autotune: Some(
+            true,
+        ),
+        interface_qdisc: Some(
+            Fifo,
+        ),
+        strace_logging_mode: Some(
+            Off,
+        ),
+        max_unapplied_cpu_latency: Some(
+            Time {
+                value: 1,
+                prefix: Micro,
+            },
+        ),
+        unblocked_syscall_latency: Some(
+            Time {
+                value: 1,
+                prefix: Micro,
+            },
+        ),
+        unblocked_vdso_latency: Some(
+            Time {
+                value: 10,
+                prefix: Nano,
+            },
+        ),
+        scheduler: Some(
+            ThreadPerCore,
+        ),
+        report_errors_to_stderr: Some(
+            true,
+        ),
+        use_new_tcp: Some(
+            false,
+        ),
+        native_preemption_enabled: Some(
+            false,
+        ),
+        native_preemption_native_interval: Some(
+            Time {
+                value: 100,
+                prefix: Milli,
+            },
+        ),
+        native_preemption_sim_interval: Some(
+            Time {
+                value: 10,
+                prefix: Milli,
+            },
+        ),
+    },
+    hosts: {
+        HostName(
+            "4uthority",
+        ): HostOptions {
+            network_node_id: 0,
+            processes: [
+                ProcessOptions {
+                    path: "tor",
+                    args: Str(
+                        "--Address 4uthority --Nickname 4uthority --defaults-torrc torrc-defaults -f torrc",
+                    ),
+                    environment: {},
+                    start_time: Time {
+                        value: 1,
+                        prefix: Sec,
+                    },
+                    shutdown_time: None,
+                    shutdown_signal: Signal(
+                        SIGTERM,
+                    ),
+                    expected_final_state: Running(
+                        Running,
+                    ),
+                },
+            ],
+            ip_addr: Some(
+                100.0.0.1,
+            ),
+            bandwidth_down: None,
+            bandwidth_up: None,
+            host_options: HostDefaultOptions {
+                log_level: None,
+                pcap_enabled: Some(
+                    true,
+                ),
+                pcap_capture_size: Some(
+                    Bytes {
+                        value: 65535,
+                        prefix: Base,
+                    },
+                ),
+            },
+        },
+        HostName(
+            "client",
+        ): HostOptions {
+            network_node_id: 0,
+            processes: [
+                ProcessOptions {
+                    path: "tgen",
+                    args: Str(
+                        "../../../../conf/tgen.client.graphml.xml",
+                    ),
+                    environment: {
+                        EnvName(
+                            "OPENBLAS_NUM_THREADS",
+                        ): "1",
+                    },
+                    start_time: Time {
+                        value: 600,
+                        prefix: Sec,
+                    },
+                    shutdown_time: None,
+                    shutdown_signal: Signal(
+                        SIGTERM,
+                    ),
+                    expected_final_state: Exited {
+                        exited: 0,
+                    },
+                },
+            ],
+            ip_addr: None,
+            bandwidth_down: None,
+            bandwidth_up: None,
+            host_options: HostDefaultOptions {
+                log_level: None,
+                pcap_enabled: Some(
+                    true,
+                ),
+                pcap_capture_size: Some(
+                    Bytes {
+                        value: 65535,
+                        prefix: Base,
+                    },
+                ),
+            },
+        },
+        HostName(
+            "exit1",
+        ): HostOptions {
+            network_node_id: 0,
+            processes: [
+                ProcessOptions {
+                    path: "tor",
+                    args: Str(
+                        "--Address exit1 --Nickname exit1 --defaults-torrc torrc-defaults -f torrc",
+                    ),
+                    environment: {},
+                    start_time: Time {
+                        value: 60,
+                        prefix: Sec,
+                    },
+                    shutdown_time: None,
+                    shutdown_signal: Signal(
+                        SIGTERM,
+                    ),
+                    expected_final_state: Running(
+                        Running,
+                    ),
+                },
+            ],
+            ip_addr: None,
+            bandwidth_down: None,
+            bandwidth_up: None,
+            host_options: HostDefaultOptions {
+                log_level: None,
+                pcap_enabled: Some(
+                    true,
+                ),
+                pcap_capture_size: Some(
+                    Bytes {
+                        value: 65535,
+                        prefix: Base,
+                    },
+                ),
+            },
+        },
+        HostName(
+            "exit2",
+        ): HostOptions {
+            network_node_id: 0,
+            processes: [
+                ProcessOptions {
+                    path: "tor",
+                    args: Str(
+                        "--Address exit2 --Nickname exit2 --defaults-torrc torrc-defaults -f torrc",
+                    ),
+                    environment: {},
+                    start_time: Time {
+                        value: 60,
+                        prefix: Sec,
+                    },
+                    shutdown_time: None,
+                    shutdown_signal: Signal(
+                        SIGTERM,
+                    ),
+                    expected_final_state: Running(
+                        Running,
+                    ),
+                },
+            ],
+            ip_addr: None,
+            bandwidth_down: None,
+            bandwidth_up: None,
+            host_options: HostDefaultOptions {
+                log_level: None,
+                pcap_enabled: Some(
+                    true,
+                ),
+                pcap_capture_size: Some(
+                    Bytes {
+                        value: 65535,
+                        prefix: Base,
+                    },
+                ),
+            },
+        },
+        HostName(
+            "fileserver",
+        ): HostOptions {
+            network_node_id: 0,
+            processes: [
+                ProcessOptions {
+                    path: "tgen",
+                    args: Str(
+                        "../../../../conf/tgen.server.graphml.xml",
+                    ),
+                    environment: {
+                        EnvName(
+                            "OPENBLAS_NUM_THREADS",
+                        ): "1",
+                    },
+                    start_time: Time {
+                        value: 1,
+                        prefix: Sec,
+                    },
+                    shutdown_time: None,
+                    shutdown_signal: Signal(
+                        SIGTERM,
+                    ),
+                    expected_final_state: Running(
+                        Running,
+                    ),
+                },
+            ],
+            ip_addr: None,
+            bandwidth_down: None,
+            bandwidth_up: None,
+            host_options: HostDefaultOptions {
+                log_level: None,
+                pcap_enabled: Some(
+                    true,
+                ),
+                pcap_capture_size: Some(
+                    Bytes {
+                        value: 65535,
+                        prefix: Base,
+                    },
+                ),
+            },
+        },
+        HostName(
+            "relay1",
+        ): HostOptions {
+            network_node_id: 0,
+            processes: [
+                ProcessOptions {
+                    path: "tor",
+                    args: Str(
+                        "--Address relay1 --Nickname relay1 --defaults-torrc torrc-defaults -f torrc",
+                    ),
+                    environment: {},
+                    start_time: Time {
+                        value: 60,
+                        prefix: Sec,
+                    },
+                    shutdown_time: None,
+                    shutdown_signal: Signal(
+                        SIGTERM,
+                    ),
+                    expected_final_state: Running(
+                        Running,
+                    ),
+                },
+            ],
+            ip_addr: None,
+            bandwidth_down: None,
+            bandwidth_up: None,
+            host_options: HostDefaultOptions {
+                log_level: None,
+                pcap_enabled: Some(
+                    true,
+                ),
+                pcap_capture_size: Some(
+                    Bytes {
+                        value: 65535,
+                        prefix: Base,
+                    },
+                ),
+            },
+        },
+        HostName(
+            "relay2",
+        ): HostOptions {
+            network_node_id: 0,
+            processes: [
+                ProcessOptions {
+                    path: "tor",
+                    args: Str(
+                        "--Address relay2 --Nickname relay2 --defaults-torrc torrc-defaults -f torrc",
+                    ),
+                    environment: {},
+                    start_time: Time {
+                        value: 60,
+                        prefix: Sec,
+                    },
+                    shutdown_time: None,
+                    shutdown_signal: Signal(
+                        SIGTERM,
+                    ),
+                    expected_final_state: Running(
+                        Running,
+                    ),
+                },
+            ],
+            ip_addr: None,
+            bandwidth_down: None,
+            bandwidth_up: None,
+            host_options: HostDefaultOptions {
+                log_level: None,
+                pcap_enabled: Some(
+                    true,
+                ),
+                pcap_capture_size: Some(
+                    Bytes {
+                        value: 65535,
+                        prefix: Base,
+                    },
+                ),
+            },
+        },
+        HostName(
+            "relay3",
+        ): HostOptions {
+            network_node_id: 0,
+            processes: [
+                ProcessOptions {
+                    path: "tor",
+                    args: Str(
+                        "--Address relay3 --Nickname relay3 --defaults-torrc torrc-defaults -f torrc",
+                    ),
+                    environment: {},
+                    start_time: Time {
+                        value: 60,
+                        prefix: Sec,
+                    },
+                    shutdown_time: None,
+                    shutdown_signal: Signal(
+                        SIGTERM,
+                    ),
+                    expected_final_state: Running(
+                        Running,
+                    ),
+                },
+            ],
+            ip_addr: None,
+            bandwidth_down: None,
+            bandwidth_up: None,
+            host_options: HostDefaultOptions {
+                log_level: None,
+                pcap_enabled: Some(
+                    true,
+                ),
+                pcap_capture_size: Some(
+                    Bytes {
+                        value: 65535,
+                        prefix: Base,
+                    },
+                ),
+            },
+        },
+        HostName(
+            "relay4",
+        ): HostOptions {
+            network_node_id: 0,
+            processes: [
+                ProcessOptions {
+                    path: "tor",
+                    args: Str(
+                        "--Address relay4 --Nickname relay4 --defaults-torrc torrc-defaults -f torrc",
+                    ),
+                    environment: {},
+                    start_time: Time {
+                        value: 60,
+                        prefix: Sec,
+                    },
+                    shutdown_time: None,
+                    shutdown_signal: Signal(
+                        SIGTERM,
+                    ),
+                    expected_final_state: Running(
+                        Running,
+                    ),
+                },
+            ],
+            ip_addr: None,
+            bandwidth_down: None,
+            bandwidth_up: None,
+            host_options: HostDefaultOptions {
+                log_level: None,
+                pcap_enabled: Some(
+                    true,
+                ),
+                pcap_capture_size: Some(
+                    Bytes {
+                        value: 65535,
+                        prefix: Base,
+                    },
+                ),
+            },
+        },
+        HostName(
+            "torclient",
+        ): HostOptions {
+            network_node_id: 0,
+            processes: [
+                ProcessOptions {
+                    path: "tor",
+                    args: Str(
+                        "--Address torclient --Nickname torclient --defaults-torrc torrc-defaults -f torrc",
+                    ),
+                    environment: {},
+                    start_time: Time {
+                        value: 900,
+                        prefix: Sec,
+                    },
+                    shutdown_time: None,
+                    shutdown_signal: Signal(
+                        SIGTERM,
+                    ),
+                    expected_final_state: Running(
+                        Running,
+                    ),
+                },
+                ProcessOptions {
+                    path: "tgen",
+                    args: Str(
+                        "../../../../conf/tgen.torclient.graphml.xml",
+                    ),
+                    environment: {
+                        EnvName(
+                            "OPENBLAS_NUM_THREADS",
+                        ): "1",
+                    },
+                    start_time: Time {
+                        value: 1500,
+                        prefix: Sec,
+                    },
+                    shutdown_time: None,
+                    shutdown_signal: Signal(
+                        SIGTERM,
+                    ),
+                    expected_final_state: Exited {
+                        exited: 0,
+                    },
+                },
+            ],
+            ip_addr: None,
+            bandwidth_down: None,
+            bandwidth_up: None,
+            host_options: HostDefaultOptions {
+                log_level: None,
+                pcap_enabled: Some(
+                    true,
+                ),
+                pcap_capture_size: Some(
+                    Bytes {
+                        value: 65535,
+                        prefix: Base,
+                    },
+                ),
+            },
+        },
+    },
+}
+** Shadow completed successfully

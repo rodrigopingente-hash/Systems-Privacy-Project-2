@@ -1,0 +1,2 @@
+8b9b81a0876f655ad0420f5d475932db359e63812af22375301ae43e1e54d802  /home/rodrigo/.local/bin/tor
+1e6ade9f924043e738a6ce6b95e47835727c86f59cfede72451a77ce9779372d  /home/rodrigo/.local/bin/tor-gencert

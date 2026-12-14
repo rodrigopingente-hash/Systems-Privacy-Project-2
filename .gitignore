@@ -48,3 +48,9 @@ tor-testnet/generated/
 
 # Dados experimentais completos do TGen
 /data/raw/02-tgen-network/
+
+# Resultados completos da experiencia Tor + TGen
+/data/raw/03-tor-tgen-network/
+
+# Ficheiros de palavras-passe
+*.pw
