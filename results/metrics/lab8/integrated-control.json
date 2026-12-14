@@ -1,0 +1,13 @@
+{
+  "localhost_only": true,
+  "synthetic_messages": true,
+  "control_server_active": true,
+  "proxy_fail_closed": true,
+  "messages_accepted": 5,
+  "distinct_expected_bodies_observed": 5,
+  "threshold": 5,
+  "functional_integration_validated": true,
+  "all_processes_stopped": true,
+  "attack_evaluated": false,
+  "attack_mitigation_demonstrated": false
+}
