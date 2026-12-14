@@ -1,0 +1,12 @@
+21:32:10  [MIX]  INFO     Mix server listening on 127.0.0.1:9000  (threshold=1)
+21:32:10  [MIX]  INFO     Waiting for messages…
+21:32:10  [MIX]  INFO     Connection from 127.0.0.1:55416
+21:32:10  [MIX]  INFO     Connection from 127.0.0.1:55420
+21:32:10  [MIX]  INFO     Waiter registered for recipient=_proxy_ (1 total waiters)
+21:32:10  [MIX]  INFO     Connection from 127.0.0.1:55436
+21:32:10  [MIX]  INFO     Waiter registered for recipient=synthetic-heartbeat-normal (2 total waiters)
+21:32:11  [MIX]  INFO     Connection from 127.0.0.1:55448
+21:32:11  [MIX]  INFO     Pool: 1/1  (new msg id=391a81d3 from=synthetic-heartbeat-client to=synthetic-heartbeat-normal)
+21:32:11  [MIX]  INFO     *** BATCH #1 FIRED — 1 messages (shuffled order) ***
+21:32:11  [MIX]  INFO     Delivered batch of 1 msgs to recipient=_proxy_
+21:32:11  [MIX]  INFO     Delivered batch of 1 msgs to recipient=synthetic-heartbeat-normal

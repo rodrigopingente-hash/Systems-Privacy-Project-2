@@ -1,0 +1,31 @@
+{
+  "localhost_only": true,
+  "synthetic_messages": true,
+  "proxy_integration_evaluated": true,
+  "mix_integration_evaluated": true,
+  "threshold": 1,
+  "periodic_monitoring": true,
+  "scenarios_passed": 1,
+  "attack_evaluated": false,
+  "attack_mitigation_demonstrated": false,
+  "all_processes_stopped": true,
+  "results": [
+    {
+      "scenario": "normal",
+      "timeout_seconds": 2.0,
+      "poll_interval_seconds": 0.05,
+      "batch_observed": true,
+      "acknowledged": true,
+      "late_delivery_observed": false,
+      "expired": false,
+      "elapsed_seconds": 0.09069582500160323,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 1,
+        "expired": 0,
+        "registered": 1
+      },
+      "expiration": null
+    }
+  ]
+}

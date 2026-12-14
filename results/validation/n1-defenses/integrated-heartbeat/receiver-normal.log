@@ -1,0 +1,4 @@
+[synthetic-heartbeat-normal] Waiting for next batch from mix at 127.0.0.1:9000…
+[synthetic-heartbeat-normal] Batch arrived — 1 messages total, 1 addressed to you.
+
+  → YOU  from='synthetic-heartbeat-client'  to='synthetic-heartbeat-normal'  body='HEARTBEAT-normal'
