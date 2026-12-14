@@ -1,0 +1,41 @@
+{
+  "nonlinear_absolute_difference": 0.14149460656556,
+  "nonlinear_relative_difference_percent": 16.481504676343693,
+  "noise_absolute_difference": 0.0021092587244948557,
+  "runtime_comparison": [
+    {
+      "scenario": "identical",
+      "pearson_median_ms": 0.195576,
+      "spearman_median_ms": 0.25792250000000005,
+      "runtime_ratio": 1.3187840021270507
+    },
+    {
+      "scenario": "linear",
+      "pearson_median_ms": 0.189396,
+      "spearman_median_ms": 0.25643150000000003,
+      "runtime_ratio": 1.3539435890937508
+    },
+    {
+      "scenario": "nonlinear",
+      "pearson_median_ms": 0.194988,
+      "spearman_median_ms": 0.261289,
+      "runtime_ratio": 1.3400260528853059
+    },
+    {
+      "scenario": "noise",
+      "pearson_median_ms": 0.200818,
+      "spearman_median_ms": 0.258179,
+      "runtime_ratio": 1.285636745710046
+    },
+    {
+      "scenario": "independent",
+      "pearson_median_ms": 0.197461,
+      "spearman_median_ms": 0.263312,
+      "runtime_ratio": 1.3334886382627456
+    }
+  ],
+  "equal_length_cross_correlation_lag_zero": true,
+  "synthetic_evaluation_completed": true,
+  "network_evaluation_completed": false,
+  "general_superiority_demonstrated": false
+}
