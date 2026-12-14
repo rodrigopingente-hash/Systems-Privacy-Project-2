@@ -1,0 +1,200 @@
+WARNING: PcapReader: unknown LL type [101]/[0x65]. Using Raw packets
+{
+  "source": "isolated_shadow_lab",
+  "capture": "eth0.pcap",
+  "original_ipat_count": 10647,
+  "seed": 42,
+  "scenarios": 12,
+  "controlled_transformations": true,
+  "independent_network_pairs": false,
+  "network_identification_evaluated": false,
+  "results": [
+    {
+      "scenario": "identity",
+      "length_x": 256,
+      "length_y": 256,
+      "pearson": {
+        "score": 1.0
+      },
+      "cross_correlation": {
+        "score": 1.0,
+        "lag": 0
+      },
+      "spearman": {
+        "score": 1.0
+      }
+    },
+    {
+      "scenario": "controlled_noise",
+      "length_x": 256,
+      "length_y": 256,
+      "pearson": {
+        "score": 0.9970919547128327
+      },
+      "cross_correlation": {
+        "score": 0.9970919547128327,
+        "lag": 0
+      },
+      "spearman": {
+        "score": 0.6674228972196843
+      }
+    },
+    {
+      "scenario": "permutation",
+      "length_x": 256,
+      "length_y": 256,
+      "pearson": {
+        "score": 0.1291976891347913
+      },
+      "cross_correlation": {
+        "score": 0.1291976891347913,
+        "lag": 0
+      },
+      "spearman": {
+        "score": 0.13437251117635587
+      }
+    },
+    {
+      "scenario": "different_length",
+      "length_x": 256,
+      "length_y": 296,
+      "pearson": {
+        "score": null,
+        "reason": "Sequences must have equal length"
+      },
+      "cross_correlation": {
+        "score": 1.0,
+        "lag": 20
+      },
+      "spearman": {
+        "score": null,
+        "reason": "Sequences must have equal length"
+      }
+    },
+    {
+      "scenario": "identity",
+      "length_x": 512,
+      "length_y": 512,
+      "pearson": {
+        "score": 1.0
+      },
+      "cross_correlation": {
+        "score": 1.0,
+        "lag": 0
+      },
+      "spearman": {
+        "score": 1.0
+      }
+    },
+    {
+      "scenario": "controlled_noise",
+      "length_x": 512,
+      "length_y": 512,
+      "pearson": {
+        "score": 0.9967096936502758
+      },
+      "cross_correlation": {
+        "score": 0.9967096936502758,
+        "lag": 0
+      },
+      "spearman": {
+        "score": 0.7716434898111215
+      }
+    },
+    {
+      "scenario": "permutation",
+      "length_x": 512,
+      "length_y": 512,
+      "pearson": {
+        "score": -0.08918805589984424
+      },
+      "cross_correlation": {
+        "score": -0.08918805589984424,
+        "lag": 0
+      },
+      "spearman": {
+        "score": -0.06931028825698939
+      }
+    },
+    {
+      "scenario": "different_length",
+      "length_x": 512,
+      "length_y": 552,
+      "pearson": {
+        "score": null,
+        "reason": "Sequences must have equal length"
+      },
+      "cross_correlation": {
+        "score": 1.0,
+        "lag": 20
+      },
+      "spearman": {
+        "score": null,
+        "reason": "Sequences must have equal length"
+      }
+    },
+    {
+      "scenario": "identity",
+      "length_x": 1024,
+      "length_y": 1024,
+      "pearson": {
+        "score": 1.0
+      },
+      "cross_correlation": {
+        "score": 1.0,
+        "lag": 0
+      },
+      "spearman": {
+        "score": 0.9999999999999998
+      }
+    },
+    {
+      "scenario": "controlled_noise",
+      "length_x": 1024,
+      "length_y": 1024,
+      "pearson": {
+        "score": 0.9971924614314512
+      },
+      "cross_correlation": {
+        "score": 0.9971924614314512,
+        "lag": 0
+      },
+      "spearman": {
+        "score": 0.5841042261930061
+      }
+    },
+    {
+      "scenario": "permutation",
+      "length_x": 1024,
+      "length_y": 1024,
+      "pearson": {
+        "score": 0.015661531902926698
+      },
+      "cross_correlation": {
+        "score": 0.015661531902926698,
+        "lag": 0
+      },
+      "spearman": {
+        "score": 0.01857990932714249
+      }
+    },
+    {
+      "scenario": "different_length",
+      "length_x": 1024,
+      "length_y": 1064,
+      "pearson": {
+        "score": null,
+        "reason": "Sequences must have equal length"
+      },
+      "cross_correlation": {
+        "score": 1.0,
+        "lag": 20
+      },
+      "spearman": {
+        "score": null,
+        "reason": "Sequences must have equal length"
+      }
+    }
+  ]
+}
+CAPTURE_ROBUSTNESS_VALIDATED
