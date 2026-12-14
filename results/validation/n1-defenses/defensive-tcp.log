@@ -1,0 +1,30 @@
+{
+  "scenarios": [
+    {
+      "dummy_count": 0,
+      "original_sent": 5,
+      "original_received": 5,
+      "artificial_received": 0,
+      "batch_size": 5,
+      "overhead_percent": 0.0,
+      "tcp_delivery_validated": true,
+      "server_stopped": true
+    },
+    {
+      "dummy_count": 2,
+      "original_sent": 5,
+      "original_received": 5,
+      "artificial_received": 2,
+      "batch_size": 7,
+      "overhead_percent": 40.0,
+      "tcp_delivery_validated": true,
+      "server_stopped": true
+    }
+  ],
+  "scenarios_passed": 2,
+  "localhost_only": true,
+  "proxy_integration_evaluated": false,
+  "heartbeat_evaluated": false,
+  "attack_evaluated": false
+}
+DEFENSIVE_TCP_VALIDATED

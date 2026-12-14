@@ -1,0 +1,6 @@
+9ff540d43b05eb369659057c4336cc0f8d6e3698aec15e01da1724395902efb0  n1-defenses/scripts/validate_defensive_tcp.py
+4a4719c1e6b1151a915577bd186930500a73a0e2098127b9540fbb0da65750c9  experiments/n1-defenses/tcp-validation.md
+762fd50a6b55f1a8d8bba4f7b75e6466f51951f307825301b9bd4e0e5bb51062  results/metrics/n1-defenses/defensive-tcp.json
+49c39d980c1e7f9a6a0528e464a45b3ea375ab2d45dbc4a430655bb5e8373989  results/validation/n1-defenses/defensive-tcp.log
+3cd796c17261883608a6804d834f27f7f2113a2c6c23aad35ba049e174cf80fd  results/validation/n1-defenses/tcp/mix-0.log
+e0c551c77149ca580a8450b0dd84f1aa1f4d4aec7b7f8f15c9acdd236e9ab7b4  results/validation/n1-defenses/tcp/mix-2.log
