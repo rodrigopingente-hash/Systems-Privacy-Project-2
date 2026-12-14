@@ -1,0 +1,15 @@
+{
+  "packets": 14,
+  "ethernet_packets": 14,
+  "ipv4_packets": 14,
+  "tcp_packets": 14,
+  "ipat_count": 13,
+  "zero_ipats": 0,
+  "duration_seconds": 0.008039,
+  "mean_ipat_seconds": 0.0006183846153846155,
+  "minimum_ipat_seconds": 3e-06,
+  "maximum_ipat_seconds": 0.006596,
+  "capture_bytes": 2449,
+  "diagnostic_only": true,
+  "exit_capture_available": false
+}

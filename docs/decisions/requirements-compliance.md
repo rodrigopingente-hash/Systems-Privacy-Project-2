@@ -19,7 +19,7 @@ não uma estimativa da classificação académica.
 | L6-03 | Relays e consenso | C | results/validation/tor-relays |
 | L6-04 | Servidor Web | C | results/validation/webserver |
 | L6-05 | Comunicação através de Tor | C | results/validation/tor-client |
-| L6-06 | Capturas Docker cliente e exit | N | Capturas experimentais em falta |
+| L6-06 | Capturas Docker cliente e exit | P | Diagnóstico PCAP no cliente validado; captura no exit em falta |
 | L6-07 | Reconstrução da infraestrutura | C | results/validation/tor-reproducibility |
 
 ## Shadow e Tornettools
