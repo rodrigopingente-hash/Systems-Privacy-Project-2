@@ -1,0 +1,14 @@
+{
+  "dummy_experiments": 500,
+  "heartbeat_experiments": 900,
+  "total_evaluations": 1400,
+  "false_alarm_reduction_percentage_points": 38.5,
+  "false_alarm_relative_reduction_percent": 79.38144329896907,
+  "detection_delay_ratio": 5.0,
+  "figures_generated": 3,
+  "synthetic_only": true,
+  "network_integration_completed": false,
+  "attack_mitigation_demonstrated": false,
+  "anonymity_improvement_demonstrated": false
+}
+DEFENSE_FIGURES_GENERATED
