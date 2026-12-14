@@ -1,0 +1,43 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/rodrigo/systems-privacy/venvs/correlation/bin/python
+cachedir: .pytest_cache
+rootdir: /mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2
+collecting ... collected 14 items / 3 errors
+
+==================================== ERRORS ====================================
+_____________ ERROR collecting correlation/tests/test_analysis.py ______________
+ImportError while importing test module '/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/correlation/tests/test_analysis.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+correlation/tests/test_analysis.py:5: in <module>
+    from analyze import analyze_pair
+E   ModuleNotFoundError: No module named 'analyze'
+_______________ ERROR collecting correlation/tests/test_ipat.py ________________
+ImportError while importing test module '/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/correlation/tests/test_ipat.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+correlation/tests/test_ipat.py:6: in <module>
+    from ipat import (
+E   ModuleNotFoundError: No module named 'ipat'
+______________ ERROR collecting correlation/tests/test_metrics.py ______________
+ImportError while importing test module '/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/correlation/tests/test_metrics.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/usr/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+correlation/tests/test_metrics.py:4: in <module>
+    from metrics import pearson_correlation, cross_correlation
+E   ModuleNotFoundError: No module named 'metrics'
+=========================== short test summary info ============================
+ERROR correlation/tests/test_analysis.py
+ERROR correlation/tests/test_ipat.py
+ERROR correlation/tests/test_metrics.py
+!!!!!!!!!!!!!!!!!!! Interrupted: 3 errors during collection !!!!!!!!!!!!!!!!!!!!
+============================== 3 errors in 1.74s ===============================
