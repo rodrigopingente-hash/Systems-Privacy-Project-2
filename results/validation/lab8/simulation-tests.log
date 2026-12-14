@@ -1,0 +1,10 @@
+test_all_successes (test_simulation.SimulationTests.test_all_successes) ... ok
+test_half_successes (test_simulation.SimulationTests.test_half_successes) ... ok
+test_interval_bounds (test_simulation.SimulationTests.test_interval_bounds) ... ok
+test_larger_sample (test_simulation.SimulationTests.test_larger_sample) ... ok
+test_zero_successes (test_simulation.SimulationTests.test_zero_successes) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.015s
+
+OK

@@ -1,0 +1,13 @@
+{
+  "method": "bernoulli_monte_carlo",
+  "seed": 42,
+  "scenarios": 38,
+  "trials_per_scenario": 1000,
+  "total_trials": 38000,
+  "confidence_interval": "Wilson 95%",
+  "mean_absolute_error": 0.007414475667001329,
+  "maximum_absolute_error": 0.02300000000000002,
+  "intervals_containing_theoretical": 36,
+  "network_experiment": false,
+  "attack_evaluated": false
+}
