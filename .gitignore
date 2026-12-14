@@ -57,3 +57,6 @@ tor-testnet/generated/
 
 # Lab 7 raw experimental data
 /data/raw/lab7/
+
+# Capturas sinteticas geradas na avaliacao de padding
+/data/processed/padding/synthetic/
