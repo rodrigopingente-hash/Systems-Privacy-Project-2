@@ -1,0 +1,13 @@
+test_baseline (test_anonymity_model.AnonymityModelTests.test_baseline) ... ok
+test_intermediate_case (test_anonymity_model.AnonymityModelTests.test_intermediate_case) ... ok
+test_invalid_known_count (test_anonymity_model.AnonymityModelTests.test_invalid_known_count) ... ok
+test_invalid_threshold (test_anonymity_model.AnonymityModelTests.test_invalid_threshold) ... ok
+test_monotonic_entropy (test_anonymity_model.AnonymityModelTests.test_monotonic_entropy) ... ok
+test_monotonic_probability (test_anonymity_model.AnonymityModelTests.test_monotonic_probability) ... ok
+test_negative_known_count (test_anonymity_model.AnonymityModelTests.test_negative_known_count) ... ok
+test_single_candidate (test_anonymity_model.AnonymityModelTests.test_single_candidate) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.023s
+
+OK

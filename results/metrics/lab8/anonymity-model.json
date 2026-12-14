@@ -1,0 +1,27 @@
+{
+  "method": "analytical_uniform_candidates",
+  "scenarios": 38,
+  "thresholds": [
+    3,
+    5,
+    10,
+    20
+  ],
+  "baseline_n5": {
+    "threshold": 5,
+    "known_messages": 0,
+    "anonymity_set": 5,
+    "identification_probability": 0.2,
+    "entropy_bits": 2.321928094887362,
+    "anonymity_reduction": 0.0
+  },
+  "single_candidate_n5": {
+    "threshold": 5,
+    "known_messages": 4,
+    "anonymity_set": 1,
+    "identification_probability": 1.0,
+    "entropy_bits": 0.0,
+    "anonymity_reduction": 0.8
+  },
+  "empirical_measurements": false
+}
