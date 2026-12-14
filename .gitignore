@@ -54,3 +54,6 @@ tor-testnet/generated/
 
 # Ficheiros de palavras-passe
 *.pw
+
+# Lab 7 raw experimental data
+/data/raw/lab7/

@@ -1,0 +1,42 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-9.2.0, pluggy-1.7.0 -- /home/rodrigo/systems-privacy/venvs/correlation/bin/python
+cachedir: .pytest_cache
+rootdir: /mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2
+collecting ... collected 34 items
+
+correlation/tests/test_analysis.py::test_identical_pcaps PASSED          [  2%]
+correlation/tests/test_analysis.py::test_shifted_pcaps PASSED            [  5%]
+correlation/tests/test_analysis.py::test_constant_pcaps PASSED           [  8%]
+correlation/tests/test_ipat.py::test_known_intervals PASSED              [ 11%]
+correlation/tests/test_ipat.py::test_output_length PASSED                [ 14%]
+correlation/tests/test_ipat.py::test_equal_timestamps PASSED             [ 17%]
+correlation/tests/test_ipat.py::test_insufficient_timestamps[values0] PASSED [ 20%]
+correlation/tests/test_ipat.py::test_insufficient_timestamps[values1] PASSED [ 23%]
+correlation/tests/test_ipat.py::test_non_chronological PASSED            [ 26%]
+correlation/tests/test_ipat.py::test_non_finite[nan] PASSED              [ 29%]
+correlation/tests/test_ipat.py::test_non_finite[inf] PASSED              [ 32%]
+correlation/tests/test_ipat.py::test_invalid_dimensions PASSED           [ 35%]
+correlation/tests/test_ipat.py::test_missing_file PASSED                 [ 38%]
+correlation/tests/test_ipat.py::test_pcap_extraction PASSED              [ 41%]
+correlation/tests/test_metrics.py::test_pearson_positive PASSED          [ 44%]
+correlation/tests/test_metrics.py::test_pearson_negative PASSED          [ 47%]
+correlation/tests/test_metrics.py::test_pearson_zero PASSED              [ 50%]
+correlation/tests/test_metrics.py::test_pearson_unequal_lengths PASSED   [ 52%]
+correlation/tests/test_metrics.py::test_pearson_constant PASSED          [ 55%]
+correlation/tests/test_metrics.py::test_invalid_sequence[values0] PASSED [ 58%]
+correlation/tests/test_metrics.py::test_invalid_sequence[values1] PASSED [ 61%]
+correlation/tests/test_metrics.py::test_invalid_sequence[values2] PASSED [ 64%]
+correlation/tests/test_metrics.py::test_invalid_sequence[values3] PASSED [ 67%]
+correlation/tests/test_metrics.py::test_invalid_sequence[values4] PASSED [ 70%]
+correlation/tests/test_metrics.py::test_invalid_sequence[values5] PASSED [ 73%]
+correlation/tests/test_metrics.py::test_cross_correlation_known_shift PASSED [ 76%]
+correlation/tests/test_metrics.py::test_cross_correlation_swapped_inputs PASSED [ 79%]
+correlation/tests/test_metrics.py::test_cross_correlation_equal_lengths PASSED [ 82%]
+correlation/tests/test_metrics.py::test_cross_correlation_negative PASSED [ 85%]
+correlation/tests/test_metrics.py::test_cross_correlation_constant_window PASSED [ 88%]
+correlation/tests/test_metrics.py::test_cross_correlation_all_windows_constant PASSED [ 91%]
+correlation/tests/test_metrics.py::test_cross_correlation_constant_shorter PASSED [ 94%]
+correlation/tests/test_metrics.py::test_cross_correlation_limited_lag PASSED [ 97%]
+correlation/tests/test_metrics.py::test_cross_correlation_invalid_lag PASSED [100%]
+
+============================== 34 passed in 1.79s ==============================
