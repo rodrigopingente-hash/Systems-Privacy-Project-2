@@ -1,0 +1,58 @@
+{
+  "strategies_validated": 3,
+  "synthetic_only": true,
+  "offline_only": true,
+  "original_sha256": "b8c093a08d2f182fe096b58169ffa052aef6ea93b46ece7eb10c329b02ffab22",
+  "original_pcap_file_bytes": 27924,
+  "anonymity_protection_demonstrated": false,
+  "results": [
+    {
+      "strategy": "random",
+      "original_packets": 150,
+      "artificial_packets": 101,
+      "total_packets": 251,
+      "original_bytes": 25500,
+      "artificial_bytes": 17170,
+      "total_bytes": 42670,
+      "packet_overhead_percent": 67.33333333333333,
+      "byte_overhead_percent": 67.33333333333333,
+      "original_packets_preserved": true,
+      "chronological_order_validated": true,
+      "original_capture_unchanged": true,
+      "pcap_file_bytes": 46710,
+      "sha256": "e8c2d39086461023bdee876ddf9353d387b85d351fb01adb0a50dc2bf723e3c6"
+    },
+    {
+      "strategy": "constant",
+      "original_packets": 150,
+      "artificial_packets": 70,
+      "total_packets": 220,
+      "original_bytes": 25500,
+      "artificial_bytes": 11900,
+      "total_bytes": 37400,
+      "packet_overhead_percent": 46.666666666666664,
+      "byte_overhead_percent": 46.666666666666664,
+      "original_packets_preserved": true,
+      "chronological_order_validated": true,
+      "original_capture_unchanged": true,
+      "pcap_file_bytes": 40944,
+      "sha256": "861c6cd0e3efb6731e48c877ef2cc3c14bcf949ad7404a5bf648ae607400d878"
+    },
+    {
+      "strategy": "adaptive",
+      "original_packets": 150,
+      "artificial_packets": 45,
+      "total_packets": 195,
+      "original_bytes": 25500,
+      "artificial_bytes": 7650,
+      "total_bytes": 33150,
+      "packet_overhead_percent": 30.0,
+      "byte_overhead_percent": 30.0,
+      "original_packets_preserved": true,
+      "chronological_order_validated": true,
+      "original_capture_unchanged": true,
+      "pcap_file_bytes": 36294,
+      "sha256": "97deb6c372701874b22710c680af3714c58737b3759b353af57b31703b4abad3"
+    }
+  ]
+}
