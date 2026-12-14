@@ -1,0 +1,27 @@
+{
+  "evaluations": 2700,
+  "baselines": 300,
+  "groups": 27,
+  "summary_checks": 567,
+  "synthetic_only": true,
+  "network_protection_demonstrated": false,
+  "statistical_superiority_established": false,
+  "comparisons": [
+    {
+      "profile": "bursty",
+      "intensity": "medium",
+      "adaptive_overhead_percent": 30.0,
+      "constant_overhead_percent": 46.66666666666668,
+      "relative_overhead_reduction_percent": 35.71428571428573,
+      "maximum_gap_reduction_difference_pp": -2.082039632822841
+    },
+    {
+      "profile": "random",
+      "intensity": "medium",
+      "adaptive_overhead_percent": 8.593333333333334,
+      "constant_overhead_percent": 11.36,
+      "relative_overhead_reduction_percent": 24.354460093896705,
+      "maximum_gap_reduction_difference_pp": 6.277480605839088
+    }
+  ]
+}
