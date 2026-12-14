@@ -1,0 +1,67 @@
+{
+  "synthetic_only": true,
+  "offline_only": true,
+  "captures_evaluated": 4,
+  "original_captures_unchanged": true,
+  "distributional_comparison": true,
+  "attack_success_evaluated": false,
+  "anonymity_improvement_demonstrated": false,
+  "results": [
+    {
+      "strategy": "original",
+      "packets": 150,
+      "ipat_count": 149,
+      "mean_ipat_seconds": 0.18353179865771813,
+      "median_ipat_seconds": 0.0247339999999987,
+      "maximum_ipat_seconds": 2.652769000000001,
+      "std_ipat_seconds": 0.6253063689378844,
+      "coefficient_of_variation": 3.407073725159006,
+      "packet_overhead_percent": 0.0,
+      "wasserstein_distance_seconds": 0.0,
+      "ks_statistic": 0.0,
+      "sha256": "b8c093a08d2f182fe096b58169ffa052aef6ea93b46ece7eb10c329b02ffab22"
+    },
+    {
+      "strategy": "random",
+      "packets": 251,
+      "ipat_count": 250,
+      "mean_ipat_seconds": 0.119914604,
+      "median_ipat_seconds": 0.02605649999999926,
+      "maximum_ipat_seconds": 1.502172999999999,
+      "std_ipat_seconds": 0.2160189907231472,
+      "coefficient_of_variation": 1.8014402209354519,
+      "packet_overhead_percent": 67.33333333333333,
+      "wasserstein_distance_seconds": 0.16141432142281886,
+      "ks_statistic": 0.2995973154362416,
+      "sha256": "e8c2d39086461023bdee876ddf9353d387b85d351fb01adb0a50dc2bf723e3c6"
+    },
+    {
+      "strategy": "constant",
+      "packets": 220,
+      "ipat_count": 219,
+      "mean_ipat_seconds": 0.13620759360730592,
+      "median_ipat_seconds": 0.026642999999999972,
+      "maximum_ipat_seconds": 0.4832250000000009,
+      "std_ipat_seconds": 0.15501279032926896,
+      "coefficient_of_variation": 1.1380627630510782,
+      "packet_overhead_percent": 46.666666666666664,
+      "wasserstein_distance_seconds": 0.21902666896509457,
+      "ks_statistic": 0.30032790904354756,
+      "sha256": "861c6cd0e3efb6731e48c877ef2cc3c14bcf949ad7404a5bf648ae607400d878"
+    },
+    {
+      "strategy": "adaptive",
+      "packets": 195,
+      "ipat_count": 194,
+      "mean_ipat_seconds": 0.14095998969072165,
+      "median_ipat_seconds": 0.025920000000000054,
+      "maximum_ipat_seconds": 0.44212899999999955,
+      "std_ipat_seconds": 0.18673876604892226,
+      "coefficient_of_variation": 1.324764328222804,
+      "packet_overhead_percent": 30.0,
+      "wasserstein_distance_seconds": 0.22413854071819006,
+      "ks_statistic": 0.21794783090015912,
+      "sha256": "97deb6c372701874b22710c680af3714c58737b3759b353af57b31703b4abad3"
+    }
+  ]
+}
