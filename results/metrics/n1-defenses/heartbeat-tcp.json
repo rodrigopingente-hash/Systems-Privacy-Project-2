@@ -1,0 +1,53 @@
+{
+  "scenarios_passed": 3,
+  "localhost_only": true,
+  "real_tcp_transport": true,
+  "synthetic_service": true,
+  "proxy_integration_evaluated": false,
+  "mix_integration_evaluated": false,
+  "attack_evaluated": false,
+  "results": [
+    {
+      "scenario": "normal",
+      "timeout_seconds": 1.0,
+      "elapsed_seconds": 0.004502892999880714,
+      "response_received": true,
+      "acknowledged": true,
+      "expired": false,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 1,
+        "expired": 0,
+        "registered": 1
+      }
+    },
+    {
+      "scenario": "missing",
+      "timeout_seconds": 1.0,
+      "elapsed_seconds": 1.0003278929998487,
+      "response_received": false,
+      "acknowledged": false,
+      "expired": true,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1
+      }
+    },
+    {
+      "scenario": "late",
+      "timeout_seconds": 1.0,
+      "elapsed_seconds": 1.5009143190000032,
+      "response_received": true,
+      "acknowledged": false,
+      "expired": true,
+      "monitor_statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 1,
+        "registered": 1
+      }
+    }
+  ]
+}
