@@ -1,0 +1,82 @@
+{
+  "synthetic_only": true,
+  "network_evaluation_completed": false,
+  "calibration_seed": 42,
+  "evaluation_seed": 43,
+  "sequence_length": 256,
+  "noise_levels": [
+    0.05,
+    0.25,
+    0.5
+  ],
+  "association_strengths": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "calibration_pairs": 600,
+  "evaluation_pairs": 1200,
+  "metric_evaluations": 5400,
+  "threshold_selection": "calibration_only",
+  "calibration_criterion": "youden_j",
+  "equal_length_sequences": true,
+  "cross_correlation_equals_pearson": true,
+  "results": [
+    {
+      "method": "pearson",
+      "threshold": 0.11256470470804744,
+      "calibration_pairs": 600,
+      "evaluation_pairs": 1200,
+      "tp": 514,
+      "fp": 21,
+      "tn": 579,
+      "fn": 86,
+      "tpr": 0.8566666666666667,
+      "fpr": 0.035,
+      "accuracy": 0.9108333333333334,
+      "precision": 0.9607476635514018,
+      "f1": 0.905726872246696,
+      "balanced_accuracy": 0.9108333333333334,
+      "auc": 0.9668805555555555,
+      "median_runtime_ms": 0.210751
+    },
+    {
+      "method": "cross_correlation",
+      "threshold": 0.11256470470804744,
+      "calibration_pairs": 600,
+      "evaluation_pairs": 1200,
+      "tp": 514,
+      "fp": 21,
+      "tn": 579,
+      "fn": 86,
+      "tpr": 0.8566666666666667,
+      "fpr": 0.035,
+      "accuracy": 0.9108333333333334,
+      "precision": 0.9607476635514018,
+      "f1": 0.905726872246696,
+      "balanced_accuracy": 0.9108333333333334,
+      "auc": 0.9668805555555555,
+      "median_runtime_ms": 0.20686
+    },
+    {
+      "method": "spearman",
+      "threshold": 0.11044146257724878,
+      "calibration_pairs": 600,
+      "evaluation_pairs": 1200,
+      "tp": 518,
+      "fp": 27,
+      "tn": 573,
+      "fn": 82,
+      "tpr": 0.8633333333333333,
+      "fpr": 0.045,
+      "accuracy": 0.9091666666666667,
+      "precision": 0.9504587155963303,
+      "f1": 0.9048034934497816,
+      "balanced_accuracy": 0.9091666666666667,
+      "auc": 0.9650666666666666,
+      "median_runtime_ms": 0.282516
+    }
+  ]
+}

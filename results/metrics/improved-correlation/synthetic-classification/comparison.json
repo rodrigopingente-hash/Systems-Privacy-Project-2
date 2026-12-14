@@ -1,0 +1,13 @@
+{
+  "additional_true_positives": 4,
+  "additional_false_positives": 6,
+  "tpr_difference_pp": 0.6666666666666599,
+  "fpr_difference_pp": 0.9999999999999996,
+  "accuracy_difference_pp": -0.16666666666667052,
+  "precision_difference_pp": -1.0288947955071515,
+  "auc_difference": -0.0018138888888888927,
+  "runtime_increase_percent": 34.052032967815094,
+  "statistical_significance_established": false,
+  "general_superiority_demonstrated": false,
+  "network_evaluation_completed": false
+}
