@@ -1,0 +1,27 @@
+test_batch_size (test_dummy_model.DummyModelTests.test_batch_size) ... ok
+test_dummy_count (test_dummy_model.DummyModelTests.test_dummy_count) ... ok
+test_duplicate_original (test_dummy_model.DummyModelTests.test_duplicate_original) ... ok
+test_empty_batch (test_dummy_model.DummyModelTests.test_empty_batch) ... ok
+test_invalid_count (test_dummy_model.DummyModelTests.test_invalid_count) ... ok
+test_original_preserved (test_dummy_model.DummyModelTests.test_original_preserved) ... ok
+test_overhead (test_dummy_model.DummyModelTests.test_overhead) ... ok
+test_reproducibility (test_dummy_model.DummyModelTests.test_reproducibility) ... ok
+test_unique_identifiers (test_dummy_model.DummyModelTests.test_unique_identifiers) ... ok
+test_zero_padding (test_dummy_model.DummyModelTests.test_zero_padding) ... ok
+test_acknowledgement (test_heartbeat_model.HeartbeatModelTests.test_acknowledgement) ... ok
+test_detection_delay (test_heartbeat_model.HeartbeatModelTests.test_detection_delay) ... ok
+test_duplicate_registration (test_heartbeat_model.HeartbeatModelTests.test_duplicate_registration) ... ok
+test_expiration (test_heartbeat_model.HeartbeatModelTests.test_expiration) ... ok
+test_invalid_timeout (test_heartbeat_model.HeartbeatModelTests.test_invalid_timeout) ... ok
+test_late_acknowledgement (test_heartbeat_model.HeartbeatModelTests.test_late_acknowledgement) ... ok
+test_multiple_heartbeats (test_heartbeat_model.HeartbeatModelTests.test_multiple_heartbeats) ... ok
+test_no_duplicate_expiration (test_heartbeat_model.HeartbeatModelTests.test_no_duplicate_expiration) ... ok
+test_no_premature_expiration (test_heartbeat_model.HeartbeatModelTests.test_no_premature_expiration) ... ok
+test_non_monotonic_clock (test_heartbeat_model.HeartbeatModelTests.test_non_monotonic_clock) ... ok
+test_registration (test_heartbeat_model.HeartbeatModelTests.test_registration) ... ok
+test_unknown_acknowledgement (test_heartbeat_model.HeartbeatModelTests.test_unknown_acknowledgement) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.046s
+
+OK
