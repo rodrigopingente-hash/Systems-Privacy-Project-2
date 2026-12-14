@@ -1,0 +1,61 @@
+{
+  "interval_seconds": 2,
+  "timeout_seconds": 1,
+  "poll_interval_seconds": 0.1,
+  "emissions": [
+    {
+      "identifier": "heartbeat-0",
+      "scheduled_at": 0.0,
+      "sent_at": 0.0
+    },
+    {
+      "identifier": "heartbeat-1",
+      "scheduled_at": 2.0,
+      "sent_at": 2.0
+    },
+    {
+      "identifier": "heartbeat-2",
+      "scheduled_at": 4.0,
+      "sent_at": 4.0
+    }
+  ],
+  "deliveries": [
+    {
+      "identifier": "heartbeat-0",
+      "time": 0.5,
+      "status": "normal"
+    },
+    {
+      "identifier": "heartbeat-2",
+      "time": 5.5,
+      "status": "late"
+    }
+  ],
+  "alerts": [
+    {
+      "identifier": "heartbeat-1",
+      "event": "heartbeat_timeout",
+      "detected_at": 3.0,
+      "detection_delay": 1.0,
+      "response": "availability_alert"
+    },
+    {
+      "identifier": "heartbeat-2",
+      "event": "heartbeat_timeout",
+      "detected_at": 5.0,
+      "detection_delay": 1.0,
+      "response": "availability_alert"
+    }
+  ],
+  "statistics": {
+    "pending": 0,
+    "completed": 1,
+    "expired": 2,
+    "registered": 3,
+    "alerts": 2,
+    "late_deliveries": 1
+  },
+  "simulated_clock": true,
+  "autonomous_network_sender_validated": false,
+  "attack_mitigation_demonstrated": false
+}
