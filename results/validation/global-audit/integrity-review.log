@@ -1,0 +1,42 @@
+--- Lab 8: estado final ---
+results/validation/lab8/normal-path/client.log: OK
+results/validation/lab8/normal-path/mix.log: OK
+results/validation/lab8/normal-path/proxy.log: OK
+results/validation/lab8/normal-path/receiver.log: OK
+--- Shadow: executaveis recuperados ---
+build/src/main/shadow: OK
+/home/rodrigo/.local/bin/shadow: OK
+/home/rodrigo/.local/lib/libshadow_injector.so: OK
+/home/rodrigo/.local/lib/libshadow_libc.so: OK
+/home/rodrigo/.local/lib/libshadow_openssl_crypto.so: OK
+/home/rodrigo/.local/lib/libshadow_openssl_rng.so: OK
+/home/rodrigo/.local/lib/libshadow_shim.so: OK
+--- Tor: compilacao ---
+src/app/tor: OK
+src/tools/tor-gencert: OK
+--- OnionTrace: compilacao ---
+build/oniontrace: OK
+/home/rodrigo/.local/bin/oniontrace: OK
+--- Tornettools: evidencias ---
+./oniontrace/build.log: OK
+./oniontrace/configure.log: OK
+./oniontrace/environment.txt: OK
+./oniontrace/executables-sha256.txt: OK
+./oniontrace/install.log: OK
+./oniontrace/ldd.txt: OK
+./oniontrace/source-commit.txt: OK
+./tornettools/dependencies.log: OK
+./tornettools/executables-sha256.txt: OK
+./tornettools/help-archive.txt: OK
+./tornettools/help-generate.txt: OK
+./tornettools/help-main.txt: OK
+./tornettools/help-parse.txt: OK
+./tornettools/help-plot.txt: OK
+./tornettools/help-simulate.txt: OK
+./tornettools/help-stage.txt: OK
+./tornettools/initial-environment.txt: OK
+./tornettools/install.log: OK
+./tornettools/pip-upgrade.log: OK
+./tornettools/requirements-lock.txt: OK
+./tornettools/source-commit.txt: OK
+CURRENT_MANIFESTS_VALIDATED
