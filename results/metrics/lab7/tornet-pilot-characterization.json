@@ -1,0 +1,72 @@
+{
+  "seed": 42,
+  "eligible_captures": 243,
+  "selected_captures": 6,
+  "maximum_capture_bytes": 104857600,
+  "total_packet_records": 124393,
+  "total_ipat": 124387,
+  "total_zero_ipat": 93271,
+  "zero_ipat_percentage": 74.98452410621688,
+  "captures": [
+    {
+      "capture": "hosts/perfclient64exit/eth0.pcap",
+      "sha256": "4ccbe11ff78ef0f529321c4fa4561f00a5f71484d9220b3024854ffd011c8be2",
+      "file_bytes": 431002,
+      "packet_records": 954,
+      "ipat_count": 953,
+      "zero_ipat_count": 219,
+      "negative_ipat_count": 0,
+      "zero_ipat_percentage": 22.9800629590766
+    },
+    {
+      "capture": "hosts/markovclient32exit/eth0.pcap",
+      "sha256": "30ee2d77b385da71af20bcbfdee9492c12fb15846f2b89347ab3710e7706f2fc",
+      "file_bytes": 56255716,
+      "packet_records": 53988,
+      "ipat_count": 53987,
+      "zero_ipat_count": 41212,
+      "negative_ipat_count": 0,
+      "zero_ipat_percentage": 76.336895919388
+    },
+    {
+      "capture": "hosts/markovclient12exit/eth0.pcap",
+      "sha256": "db02481534274a82c68b93b33893b2e45cd9b12f246ed690a6f6cb3f994513ba",
+      "file_bytes": 37801447,
+      "packet_records": 36596,
+      "ipat_count": 36595,
+      "zero_ipat_count": 28178,
+      "negative_ipat_count": 0,
+      "zero_ipat_percentage": 76.99959010793825
+    },
+    {
+      "capture": "hosts/perfclient88exit/eth0.pcap",
+      "sha256": "38ee2f4fa3a0ae4aedf36604d7b824e5dd9ae8e330ab0ff36a2e2c68d7e22c0a",
+      "file_bytes": 516262,
+      "packet_records": 1198,
+      "ipat_count": 1197,
+      "zero_ipat_count": 260,
+      "negative_ipat_count": 0,
+      "zero_ipat_percentage": 21.72096908939014
+    },
+    {
+      "capture": "hosts/markovclient70exit/eth0.pcap",
+      "sha256": "769de23e8f1fa48c328cf96fc640fcca630607164a1d21c90ca0d737aaa0ae6a",
+      "file_bytes": 15293849,
+      "packet_records": 15318,
+      "ipat_count": 15317,
+      "zero_ipat_count": 11388,
+      "negative_ipat_count": 0,
+      "zero_ipat_percentage": 74.3487628125612
+    },
+    {
+      "capture": "hosts/markovclient63exit/eth0.pcap",
+      "sha256": "8239ab193064466e0347195bc65ed9e12e73682f46ebb8da173540aa501aff19",
+      "file_bytes": 15898319,
+      "packet_records": 16339,
+      "ipat_count": 16338,
+      "zero_ipat_count": 12014,
+      "negative_ipat_count": 0,
+      "zero_ipat_percentage": 73.53409230015914
+    }
+  ]
+}

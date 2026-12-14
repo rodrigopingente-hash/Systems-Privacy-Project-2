@@ -1,0 +1,19 @@
+{
+  "simple_network_zero_ipat_percentage": 93.37523863946285,
+  "tornet_pilot_zero_ipat_percentage": 74.98452410621688,
+  "difference_percentage_points": 18.39071453324597,
+  "client_groups": {
+    "markovclient": {
+      "captures": 4,
+      "ipat_count": 122237,
+      "zero_ipat_count": 92792,
+      "zero_ipat_percentage": 75.91154887636313
+    },
+    "perfclient": {
+      "captures": 2,
+      "ipat_count": 2150,
+      "zero_ipat_count": 479,
+      "zero_ipat_percentage": 22.27906976744186
+    }
+  }
+}
