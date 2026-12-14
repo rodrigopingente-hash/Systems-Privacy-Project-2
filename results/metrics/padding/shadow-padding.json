@@ -1,0 +1,73 @@
+{
+  "source_sha256": "f2c74143c02d44453c2ca2171f03129792d77e9d693ecb4ae7b44ad9976a4d73",
+  "source_packets": 10648,
+  "source_captured_bytes": 12109970,
+  "duration_seconds": 898.57,
+  "constant_observation_window_seconds": 898.570001,
+  "seed": 42,
+  "assumed_artificial_packet_bytes": 156,
+  "baseline": {
+    "events": 10648,
+    "ipat_count": 10647,
+    "mean_ipat_ms": 84.39654362731287,
+    "std_ipat_ms": 554.8477556180775,
+    "maximum_ipat_ms": 8210.000000000007,
+    "zero_ipat_percent": 88.18446510754202
+  },
+  "results": [
+    {
+      "strategy": "random",
+      "original_events": 10648,
+      "artificial_events": 2740,
+      "packet_overhead_percent": 25.732531930879038,
+      "estimated_extra_bytes": 427440,
+      "estimated_byte_overhead_percent": 3.5296536655334405,
+      "temporal_statistics": {
+        "events": 13388,
+        "ipat_count": 13387,
+        "mean_ipat_ms": 67.12258160902368,
+        "std_ipat_ms": 180.05622194591072,
+        "maximum_ipat_ms": 2426.4770000000053,
+        "zero_ipat_percent": 70.13520579666842
+      }
+    },
+    {
+      "strategy": "constant",
+      "original_events": 10648,
+      "artificial_events": 2289,
+      "packet_overhead_percent": 21.496994740796392,
+      "estimated_extra_bytes": 357084,
+      "estimated_byte_overhead_percent": 2.94867782496571,
+      "temporal_statistics": {
+        "events": 12937,
+        "ipat_count": 12936,
+        "mean_ipat_ms": 69.46273964131107,
+        "std_ipat_ms": 134.60457170471796,
+        "maximum_ipat_ms": 499.6670000000023,
+        "zero_ipat_percent": 72.58039579468151
+      }
+    },
+    {
+      "strategy": "adaptive",
+      "original_events": 10648,
+      "artificial_events": 1524,
+      "packet_overhead_percent": 14.312546957175057,
+      "estimated_extra_bytes": 237744,
+      "estimated_byte_overhead_percent": 1.963208827106921,
+      "temporal_statistics": {
+        "events": 12172,
+        "ipat_count": 12171,
+        "mean_ipat_ms": 73.82877331361433,
+        "std_ipat_ms": 169.95496675180775,
+        "maximum_ipat_ms": 746.3639999999998,
+        "zero_ipat_percent": 77.14238764275737
+      }
+    }
+  ],
+  "offline_timestamp_model": true,
+  "source_capture_unchanged": true,
+  "modified_pcap_generated": false,
+  "byte_overhead_measured": false,
+  "correlation_efficacy_demonstrated": false,
+  "anonymity_improvement_demonstrated": false
+}
