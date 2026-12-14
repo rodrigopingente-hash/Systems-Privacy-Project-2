@@ -1,0 +1,3 @@
+73123d73f1742341a7272f3d5d29bb245f594cb2f31a721ca6f6e9e2ddb48a6c  network/shadow.pilot.yaml
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  evidence/pilot-resolved-config.txt
+e73a08a4da0b64b1c5921ea800013c415bceb748fada300a2565655b36ef8a3c  evidence/pilot-config-stderr.txt

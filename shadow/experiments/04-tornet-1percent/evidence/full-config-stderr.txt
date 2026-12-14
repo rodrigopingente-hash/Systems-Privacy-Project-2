@@ -1,0 +1,5 @@
+Failed to load configuration file shadow.full.yaml
+
+Caused by:
+    0: Could not parse configuration file
+    1: unknown field `options`, expected one of `network_node_id`, `processes`, `ip_addr`, `bandwidth_down`, `bandwidth_up`, `host_options`

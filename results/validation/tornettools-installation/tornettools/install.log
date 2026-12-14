@@ -1,0 +1,15 @@
+Processing ./.
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: tornettools
+  Building wheel for tornettools (pyproject.toml): started
+  Building wheel for tornettools (pyproject.toml): finished with status 'done'
+  Created wheel for tornettools: filename=tornettools-2.0.0-py3-none-any.whl size=63428 sha256=efe8da38869477f597cdbc801ec0b3dcf4b4fdf8b0482499f246fb356ee672c6
+  Stored in directory: /tmp/pip-ephem-wheel-cache-o3419tak/wheels/0a/b6/d7/7e433024d78809ea755376df9a55693d3d31d10b194f9dbb42
+Successfully built tornettools
+Installing collected packages: tornettools
+Successfully installed tornettools-2.0.0

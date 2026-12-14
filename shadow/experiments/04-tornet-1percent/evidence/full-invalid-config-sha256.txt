@@ -1,0 +1,3 @@
+afc4e0ebb15343cbcdbf7fae039fda40902b18672dcbee34de06b7a3f9252aec  network/shadow.full.yaml
+53c869833d138ab84a8bf08c5327c3dac4096d85801fa476317815cb237deec5  evidence/full-config-stderr.txt
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  evidence/full-resolved-config.txt

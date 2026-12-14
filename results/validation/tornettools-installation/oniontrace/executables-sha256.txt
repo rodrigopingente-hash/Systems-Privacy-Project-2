@@ -1,0 +1,2 @@
+0f08278bab3c97ebf48b1fd98b1ab62d97f992e7fe1ac25ea9336c6c1fabb62c  build/oniontrace
+4262a13b568da2ecf73a9486725d2a17c82212e21a8cb85e835d84b0a353a30a  /home/rodrigo/.local/bin/oniontrace

@@ -1,0 +1,323 @@
+[
+  {
+    "path": "network/shadow.data-full/hosts/markovclient15exit/eth0.pcap",
+    "bytes": 809175957,
+    "records": 728176,
+    "valid_prefix_bytes": 809175957,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "d01175f44d8d81e32d1e17c2c0fe50091a85cdaae4b564d821dd03a2f3231dd8"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/markovclient15exit/lo.pcap",
+    "bytes": 1467687406,
+    "records": 1333314,
+    "valid_prefix_bytes": 1467687406,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "7a807d4012c73d53e1666edc3cf818ec25f06a280d6153501eb3da3e4cc06c33"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/markovclient33exit/eth0.pcap",
+    "bytes": 665167600,
+    "records": 605706,
+    "valid_prefix_bytes": 665167600,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "6abf22b6f67b529e512ccf47670a8a9fee3f0999a519b163e62d8ec722334bf2"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/markovclient33exit/lo.pcap",
+    "bytes": 1204679636,
+    "records": 1097834,
+    "valid_prefix_bytes": 1204679636,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "648f81db8c9427ec4c4393442a440720fd1a6865805f046cafbcf3fa721d6c94"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/markovclient35exit/eth0.pcap",
+    "bytes": 720105326,
+    "records": 651486,
+    "valid_prefix_bytes": 720105326,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "1cf099681a2c8c000d77fbbd68d77b4f7674cd9e3d99b603aa447e02e367cba8"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/markovclient35exit/lo.pcap",
+    "bytes": 1305571232,
+    "records": 1194718,
+    "valid_prefix_bytes": 1305571232,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "0aa081ca6c9f356a45847970cc91d76cbc4284750d13305ce2929250ceadca7d"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/markovclient41exit/eth0.pcap",
+    "bytes": 785168813,
+    "records": 708801,
+    "valid_prefix_bytes": 785168813,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "128b3ba1291588d9ff3704e01424549cfded23d88a8fd729516a439c6601e6a3"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/markovclient41exit/lo.pcap",
+    "bytes": 1422494368,
+    "records": 1292660,
+    "valid_prefix_bytes": 1422494368,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "0925babf8ccf71d19de573bfdeba6cd2fcba8930e4dad5eeb5b54feab3ef6ed4"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/markovclient61exit/eth0.pcap",
+    "bytes": 613598213,
+    "records": 558676,
+    "valid_prefix_bytes": 613598213,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "55bb0dd17f5a0fb79fd9ad3ca6d68c46edb5ee67102d88376931c09039ae2fdd"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/markovclient61exit/lo.pcap",
+    "bytes": 1109430262,
+    "records": 1015226,
+    "valid_prefix_bytes": 1109430262,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "94ef79dcab6c707eb85fd3d15b7bf96dfc2f060f85dd265558209b13b71db3ce"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/markovclient66exit/eth0.pcap",
+    "bytes": 625044542,
+    "records": 567330,
+    "valid_prefix_bytes": 625044542,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "fb31b4d95a612ba8a17b30c4760e248ce01e3ae56f1280b2241c7b2c73ce5a05"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/markovclient66exit/lo.pcap",
+    "bytes": 1130395488,
+    "records": 1033860,
+    "valid_prefix_bytes": 1130395488,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "c2b8416fb2325b209de60ee42b46483eec503a93baed8df7c2d05c7363786d15"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/markovclient73exit/eth0.pcap",
+    "bytes": 739595143,
+    "records": 669419,
+    "valid_prefix_bytes": 739595143,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "47d5feec4ae7a6744ad0b4155638cad0faacc97f669c1ea7d9e4a763ee6f3574"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/markovclient73exit/lo.pcap",
+    "bytes": 1338703828,
+    "records": 1222700,
+    "valid_prefix_bytes": 1338703828,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "91e98dc16780d6f9980fdafb25e55aa39451f876a3669416ac71ed2676308ccd"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/perfclient67exit/eth0.pcap",
+    "bytes": 8226667,
+    "records": 12876,
+    "valid_prefix_bytes": 8226667,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "7327aaf4f1de5463f8519d1a71a49649ec245f57e91c005129b0916be08cd195"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/perfclient67exit/lo.pcap",
+    "bytes": 10864600,
+    "records": 14948,
+    "valid_prefix_bytes": 10864600,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "b6fcc4f124a148dbadbbffc5f434967c8bcf5db248444468ce19747bbb74635f"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/perfclient8exit/eth0.pcap",
+    "bytes": 9324075,
+    "records": 13563,
+    "valid_prefix_bytes": 9324075,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "f077b149bef9f65b8c6d38c6312fda9cc777a5b883bced1703d742667f54fdb5"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/perfclient8exit/lo.pcap",
+    "bytes": 12942980,
+    "records": 16448,
+    "valid_prefix_bytes": 12942980,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "6e12208daedca1575f9a24520b7c3740107206cf181c4f5b376c3562cf3da33e"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/perfclient90exit/eth0.pcap",
+    "bytes": 10563900,
+    "records": 14818,
+    "valid_prefix_bytes": 10563900,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "fd7bcfea1c82105d3371b8a9a1327adef905f3ce8dba53348dd8467b727ede26"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/perfclient90exit/lo.pcap",
+    "bytes": 15044894,
+    "records": 17964,
+    "valid_prefix_bytes": 15044894,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "a53c654fbc05009a2ce2c729d0c6b3c8e049324b00b84052ded959ed2c89699e"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/relay12exitguard/eth0.pcap",
+    "bytes": 904038243,
+    "records": 808430,
+    "valid_prefix_bytes": 904038243,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "3aaca40acf37d3c321ca7e80cc779c71ab78c84f26e9772844521ecd03430a6a"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/relay12exitguard/lo.pcap",
+    "bytes": 612424,
+    "records": 5382,
+    "valid_prefix_bytes": 612424,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "2abd9c8bc570fa928bf3ae4feb19a97d1573ebcec79e0e178b1838eb2e2b3ed0"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/relay26exit/eth0.pcap",
+    "bytes": 821576343,
+    "records": 716040,
+    "valid_prefix_bytes": 821576343,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "abf81186a0be9b2b66bde0a919ecb4a6e671750875d06bd4e3e7c4933e3f752a"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/relay26exit/lo.pcap",
+    "bytes": 500002,
+    "records": 4456,
+    "valid_prefix_bytes": 500002,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "5de9763a26732655b1d817a2bb438817d7cdf8066b1cb27a80b3cce4326daade"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/relay27exit/eth0.pcap",
+    "bytes": 2262056,
+    "records": 4132,
+    "valid_prefix_bytes": 2262056,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "d213e749f4df140c38c9eebb067a9bca9195b16650fea3c65fd1e093bd4e979c"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/relay27exit/lo.pcap",
+    "bytes": 421762,
+    "records": 3892,
+    "valid_prefix_bytes": 421762,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "9cafb097a35682a23f889eaa659315df1841703ddee3d26389f3f8f9254f5e71"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/relay4exitguard/eth0.pcap",
+    "bytes": 4817885072,
+    "records": 4136745,
+    "valid_prefix_bytes": 4817885072,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "d088199e261d0480825c17c05262a17b746b76b1c63c4804f742e0a0dff130ca"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/relay4exitguard/lo.pcap",
+    "bytes": 637470,
+    "records": 5634,
+    "valid_prefix_bytes": 637470,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "ef42dd94a51ebcbc37e5ea82f549a4b5651e0112c761d423134f2497e3685000"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/relay6exitguard/eth0.pcap",
+    "bytes": 3181009462,
+    "records": 2740443,
+    "valid_prefix_bytes": 3181009462,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "99fdc3ac1426b556fd95ab6e65134bea1c753248e43354b65c28061c73b7ea01"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/relay6exitguard/lo.pcap",
+    "bytes": 676408,
+    "records": 5892,
+    "valid_prefix_bytes": 676408,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "f4875011983590d38c6bdc384e34a626cc90dfdc48d50230a2e91439ec87fca6"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/server10exit/eth0.pcap",
+    "bytes": 6801448830,
+    "records": 5367572,
+    "valid_prefix_bytes": 6801448830,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "87e5389ec2efa9d424e9ac0aeb3ed11a79663e692c0eb8ec694481ad77fdfbb5"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/server10exit/lo.pcap",
+    "bytes": 0,
+    "records": 0,
+    "valid_prefix_bytes": 0,
+    "status": "invalid-header",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/server6exit/eth0.pcap",
+    "bytes": 6783214289,
+    "records": 5350344,
+    "valid_prefix_bytes": 6783214289,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "655c3d6cd1e2edb3b342e662d1da973bbb2234cd7d8f319c600e3cf81f594ad3"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/server6exit/lo.pcap",
+    "bytes": 0,
+    "records": 0,
+    "valid_prefix_bytes": 0,
+    "status": "invalid-header",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/server8exit/eth0.pcap",
+    "bytes": 6900659114,
+    "records": 5445578,
+    "valid_prefix_bytes": 6900659114,
+    "status": "valid",
+    "snaplen": 65535,
+    "sha256": "a0aefc8869c07214b159a214a1c74d3f0f60cf09cbe00058304580057ee7518e"
+  },
+  {
+    "path": "network/shadow.data-full/hosts/server8exit/lo.pcap",
+    "bytes": 0,
+    "records": 0,
+    "valid_prefix_bytes": 0,
+    "status": "invalid-header",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+]

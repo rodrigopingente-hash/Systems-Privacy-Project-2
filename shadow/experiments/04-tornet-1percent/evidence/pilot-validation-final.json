@@ -1,0 +1,32 @@
+{
+  "configured_hosts": 303,
+  "template_directories": [
+    "bwauthority"
+  ],
+  "bootstrap_distribution": {
+    "100": 285,
+    "0": 8
+  },
+  "incomplete_bootstrap": {
+    "relay19exit": 0,
+    "relay20exit": 0,
+    "relay26exit": 0,
+    "relay27exit": 0,
+    "relay35guard": 0,
+    "relay51guard": 0,
+    "relay78middle": 0,
+    "relay81middle": 0
+  },
+  "tgen_events": {
+    "success": 20640,
+    "error": 62
+  },
+  "tgen_active_hosts": 210,
+  "oniontrace_events": {
+    "BW": 53013,
+    "CIRC": 41106
+  },
+  "oniontrace_active_hosts": 285,
+  "pcap_count": 606,
+  "pcap_bytes": 34603256829
+}

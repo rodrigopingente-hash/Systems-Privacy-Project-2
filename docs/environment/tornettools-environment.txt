@@ -1,0 +1,47 @@
+Ambiente experimental Tornettools
+Data: 2026-12-14T14:50:08Z
+
+Linux DESKTOP-FEQVOIV 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+
+===== SHADOW =====
+Shadow 3.3.0 — v3.3.0-0-g5a05740ba 2025-10-16--11:24:01
+
+===== TOR =====
+Tor version 0.4.8.18 (git-801ef23181a1c09c).
+Tor is running on Linux with Libevent 2.1.12-stable, OpenSSL 3.0.13, Zlib 1.3, Liblzma N/A, Libzstd N/A and Glibc 2.39 as libc.
+Tor compiled with GCC version 13.3.0
+
+===== PYTHON =====
+Python 3.12.3
+
+===== SOURCE COMMITS =====
+shadow: 5a05740bad995b6dbb90b8a16effecf59eceee09
+tor: 801ef23181a1c09c06701f49003b35825b9e9a5c
+tgen: 816d68cd3d0ff7d0ec71e8bbbae24ecd6a636117
+tornettools: e0b0b1297ba803977265d3abcac0907cf18d4363
+oniontrace: 3696db43288c8a116e8a1cff42a9c698d1d4ab33
+tmodel: a20f2be7ca3774d6689321808688ef5536365677
+
+===== DEPENDENCY VALIDATION =====
+No broken requirements found.
+
+===== EXECUTABLE HASHES =====
+525b564f3a6f3825b887fe2e562d28b15319d7dc656f5c910d487f89159b29c2  /home/rodrigo/.local/bin/shadow
+8b9b81a0876f655ad0420f5d475932db359e63812af22375301ae43e1e54d802  /home/rodrigo/.local/bin/tor
+1e6ade9f924043e738a6ce6b95e47835727c86f59cfede72451a77ce9779372d  /home/rodrigo/.local/bin/tor-gencert
+30afe655cc745f977d17196d33a0762ba7a6b9d86b5a35cc9cb99f7d843bc0f8  /home/rodrigo/.local/bin/tgen
+4262a13b568da2ecf73a9486725d2a17c82212e21a8cb85e835d84b0a353a30a  /home/rodrigo/.local/bin/oniontrace
+9a502d5d200aed039fe1b9b3689d9e1931888b8b8314d5c3b275bbe4ea52a2a8  /home/rodrigo/systems-privacy/venvs/tornettools/bin/tornettools

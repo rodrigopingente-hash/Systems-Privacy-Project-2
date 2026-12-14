@@ -36,3 +36,21 @@ Consultar docs/environment/versions.txt.
 ## Documentação técnica
 
 - [Rede Tor experimental e instruções de reconstrução](tor-testnet/README.md)
+
+## Rede Tor simulada com Shadow
+
+Foram implementadas e validadas experiências com:
+
+- Rede HTTP simples.
+- Geração de tráfego com TGen.
+- Integração Tor e TGen.
+- Rede Tor à escala de 1% com Tornettools.
+
+A experiência piloto de 1% foi concluída. Uma execução
+de maior duração foi interrompida por limitações de
+armazenamento, tendo sido preservadas as evidências
+e uma amostra das capturas.
+
+Consultar shadow/experiments/04-tornet-1percent/README.md
+para os resultados, limitações e localização dos dados.
+

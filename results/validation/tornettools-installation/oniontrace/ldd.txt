@@ -1,0 +1,8 @@
+	linux-vdso.so.1 (0x0000790305162000)
+	libglib-2.0.so.0 => /lib/x86_64-linux-gnu/libglib-2.0.so.0 (0x0000790304ff7000)
+	libgthread-2.0.so.0 => /lib/x86_64-linux-gnu/libgthread-2.0.so.0 (0x0000790304ff2000)
+	libgmodule-2.0.so.0 => /lib/x86_64-linux-gnu/libgmodule-2.0.so.0 (0x0000790304feb000)
+	libc.so.6 => /lib/x86_64-linux-gnu/libc.so.6 (0x0000790304c00000)
+	libm.so.6 => /lib/x86_64-linux-gnu/libm.so.6 (0x0000790304f02000)
+	libpcre2-8.so.0 => /lib/x86_64-linux-gnu/libpcre2-8.so.0 (0x0000790304e66000)
+	/lib64/ld-linux-x86-64.so.2 (0x0000790305164000)

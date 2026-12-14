@@ -1,0 +1,67 @@
+[  7%] Building C object CMakeFiles/oniontrace.dir/src/oniontrace.c.o
+[ 15%] Building C object CMakeFiles/oniontrace.dir/src/oniontrace-circuit.c.o
+[ 23%] Building C object CMakeFiles/oniontrace.dir/src/oniontrace-driver.c.o
+[ 30%] Building C object CMakeFiles/oniontrace.dir/src/oniontrace-config.c.o
+[ 38%] Building C object CMakeFiles/oniontrace.dir/src/oniontrace-event-manager.c.o
+[ 46%] Building C object CMakeFiles/oniontrace.dir/src/oniontrace-file.c.o
+[ 53%] Building C object CMakeFiles/oniontrace.dir/src/oniontrace-logger.c.o
+[ 61%] Building C object CMakeFiles/oniontrace.dir/src/oniontrace-peer.c.o
+[ 69%] Building C object CMakeFiles/oniontrace.dir/src/oniontrace-player.c.o
+[ 84%] Building C object CMakeFiles/oniontrace.dir/src/oniontrace-timer.c.o
+[ 84%] Building C object CMakeFiles/oniontrace.dir/src/oniontrace-recorder.c.o
+[ 92%] Building C object CMakeFiles/oniontrace.dir/src/oniontrace-torctl.c.o
+In file included from /usr/include/glib-2.0/glib/giochannel.h:36,
+                 from /usr/include/glib-2.0/glib.h:56,
+                 from /home/rodrigo/systems-privacy/tools/oniontrace/src/oniontrace.h:23,
+                 from /home/rodrigo/systems-privacy/tools/oniontrace/src/oniontrace-torctl.c:5:
+/home/rodrigo/systems-privacy/tools/oniontrace/src/oniontrace-torctl.c: In function ‘oniontracetorctl_new’:
+/usr/include/glib-2.0/glib/gstring.h:74:5: warning: ignoring return value of ‘g_string_free_and_steal’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   70 |   (__builtin_constant_p (free_segment) ?        \
+      |   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   71 |     ((free_segment) ?                           \
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   72 |       (g_string_free) ((str), (free_segment)) : \
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   73 |       g_string_free_and_steal (str))            \
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   74 |     :                                           \
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   75 |     (g_string_free) ((str), (free_segment)))
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/rodrigo/systems-privacy/tools/oniontrace/src/oniontrace-torctl.c:590:9: note: in expansion of macro ‘g_string_free’
+  590 |         g_string_free(idbuf, FALSE);
+      |         ^~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/gstring.h:74:5: warning: ignoring return value of ‘g_string_free_and_steal’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   70 |   (__builtin_constant_p (free_segment) ?        \
+      |   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   71 |     ((free_segment) ?                           \
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   72 |       (g_string_free) ((str), (free_segment)) : \
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   73 |       g_string_free_and_steal (str))            \
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   74 |     :                                           \
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   75 |     (g_string_free) ((str), (free_segment)))
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/rodrigo/systems-privacy/tools/oniontrace/src/oniontrace-torctl.c:607:9: note: in expansion of macro ‘g_string_free’
+  607 |         g_string_free(idbuf, FALSE);
+      |         ^~~~~~~~~~~~~
+/usr/include/glib-2.0/glib/gstring.h:74:5: warning: ignoring return value of ‘g_string_free_and_steal’ declared with attribute ‘warn_unused_result’ [-Wunused-result]
+   70 |   (__builtin_constant_p (free_segment) ?        \
+      |   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   71 |     ((free_segment) ?                           \
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   72 |       (g_string_free) ((str), (free_segment)) : \
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   73 |       g_string_free_and_steal (str))            \
+      |       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   74 |     :                                           \
+      |     ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+   75 |     (g_string_free) ((str), (free_segment)))
+      |     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/rodrigo/systems-privacy/tools/oniontrace/src/oniontrace-torctl.c:623:9: note: in expansion of macro ‘g_string_free’
+  623 |         g_string_free(idbuf, FALSE);
+      |         ^~~~~~~~~~~~~
+[100%] Linking C executable oniontrace
+[100%] Built target oniontrace

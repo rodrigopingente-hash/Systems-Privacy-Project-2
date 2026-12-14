@@ -1,0 +1,4 @@
+2fc816801dca9e96d068a7be6247537d870b08da1bd996cef294281daec79c56  evidence/full-run.log
+34765d797a8c4cd8e6e09ea2e4a958f1621cce0020fd4fe53048726583cd1abf  evidence/full-resource-monitor.tsv
+e3b9c2844b5a5c2677b3a2279db2ec8487491dd9a23d6b22fac153391b3bb63c  evidence/full-exit-code.txt
+5a4c83e3a8c2d166a0910e17f69b78a706f6689966419542ad28b24fc04f0042  evidence/full-stop-reason.txt

@@ -1,0 +1,39 @@
+usage: tornettools parse [-h] [-m N] [-s] [-c N] [-r N] tornet_config_path
+
+Parses log files created by simulations run with the simulate
+command; extracts and stores various useful performance metrics.
+
+This command should be used after running simulate.
+
+positional arguments:
+  tornet_config_path    Path to a tornet configuration directory after running
+                        the 'simulate' command
+
+options:
+  -h, --help            show this help message and exit
+  -m N, --multiproc N   Enable multiprocessing with N worker processes, which
+                        may be '0' to use the number of available processor
+                        cores (use '1' to disable) (default: 0)
+  -s, --skip-raw        Skip trying to parse raw logs from
+                        <tornet_config_path>/shadow.data/hosts into
+                        <tornet_config_path>/*.json.xz, continuing on to parse
+                        <tornet_config_path>/*.json.xz into
+                        <tornet_config_path>/tornet.plot.data/*.json. This is
+                        useful if you no longer have those raw logs, but want
+                        to re-parse and/or re-plot with updated post-
+                        processing. (default: False)
+  -c N, --converge-time N
+                        The number of seconds after the beginning of the
+                        simulation that we should ignore in the tgen and
+                        oniontrace log files, i.e., so we don't track network
+                        performance before the network has reached steady-
+                        state. Log messages during the interval [0,
+                        converge_time) will be ignored. (default: 1200)
+  -r N, --run-time N    The number of seconds after the converge-time is
+                        reached that we should consider the tgen and
+                        oniontrace log files valid for the purpose of
+                        extracting performance stats. Log messages during the
+                        interval [converge_time, converge_time + run_time)
+                        will be parsed. A negative value indicates that we
+                        should parse all available data, i.e, during the
+                        interval [converge_time, ∞). (default: -1)

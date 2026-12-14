@@ -1,0 +1,21 @@
+Mon Dec 14 11:25:17 UTC 2026
+Linux 6.18.58.1-microsoft-standard-WSL2 x86_64 GNU/Linux
+https://github.com/shadow/tornettools.git
+e0b0b1297ba803977265d3abcac0907cf18d4363
+commit e0b0b1297ba803977265d3abcac0907cf18d4363
+Merge: 12e70cf 7f553f9
+Author:     Rob Jansen <jansen@cs.umn.edu>
+AuthorDate: Thu Oct 22 16:35:15 2026 -0400
+Commit:     GitHub <noreply@github.com>
+CommitDate: Thu Oct 22 16:35:15 2026 -0400
+
+    Merge pull request #126 from louisgregg/prune-nodes-without-country-code
+    
+    Add CLI flag to prune network nodes without `country_code` key
+Python 3.12.3
+pip 24.0 from /home/rodrigo/systems-privacy/venvs/tornettools/lib/python3.12/site-packages/pip (python 3.12)
+               total        used        free      shared  buff/cache   available
+Mem:            15Gi       5.8Gi       8.5Gi        33Mi       1.3Gi       9.5Gi
+Swap:          4.0Gi          0B       4.0Gi
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdf       1007G   13G  944G   2% /

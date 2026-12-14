@@ -1,0 +1,65 @@
+2026-12-14 12:11:39 1797250299.156082 [tornettools] [INFO] Logging system initialized! Logging events to stdout and to '/home/rodrigo/systems-privacy/experiments/04-tornet-1percent/network/tornettools.generate.2026-12-14.12.11.39.log'
+2026-12-14 12:11:39 1797250299.156280 [tornettools] [INFO] Seeded standard and numpy PRNGs with seed=42
+2026-12-14 12:11:39 1797250299.156349 [tornettools] [INFO] The argument namespace is: Namespace(do_version=False, quiet=0, seed=42, command='generate', relay_info_path='/home/rodrigo/systems-privacy/data/tor-metrics/2026-10/staging-retry/relayinfo_staging_2026-10-01--2026-10-31.json', user_info_path='/home/rodrigo/systems-privacy/data/tor-metrics/2026-10/staging-retry/userinfo_staging_2026-10-01--2026-10-31.json', network_info_path='/home/rodrigo/systems-privacy/data/tor-metrics/2026-10/staging-retry/networkinfo_staging.gml', tmodel_git_path='/home/rodrigo/systems-privacy/tools/tmodel', prefix='/home/rodrigo/systems-privacy/experiments/04-tornet-1percent/network', nprocesses=4, network_scale=0.01, process_scale=0.01, server_scale=0.1, torperf_num_exit=100, torperf_num_onion_service=0, load_scale=1.0, onion_service_user_scale=0.0, exit_user_scale=1.0, atlas_path=None, events_csv='BW,CIRC', do_trace=False, torexe='/home/rodrigo/.local/bin/tor', torgencertexe='/home/rodrigo/.local/bin/tor-gencert', geoip_path=None, func=<function generate at 0x7168ce9831a0>, formatter_class=<class '__main__.CustomHelpFormatter'>)
+2026-12-14 12:11:39 1797250299.159316 [tornettools] [INFO] The platform is: Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.39
+2026-12-14 12:11:39 1797250299.159381 [tornettools] [INFO] System info: uname_result(system='Linux', node='DESKTOP-FEQVOIV', release='6.18.58.1-microsoft-standard-WSL2', version='#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026', machine='x86_64')
+2026-12-14 12:11:39 1797250299.355833 [tornettools] [INFO] Generating network using tor and tor-gencert at /home/rodrigo/.local/bin/tor and /home/rodrigo/.local/bin/tor-gencert
+2026-12-14 12:11:39 1797250299.356100 [tornettools] [INFO] Copying atlas topology file (use the '-a/--atlas' option to disable)
+2026-12-14 12:11:39 1797250299.361328 [tornettools] [INFO] Reading staged network info /home/rodrigo/systems-privacy/data/tor-metrics/2026-10/staging-retry/networkinfo_staging.gml
+2026-12-14 12:11:39 1797250299.477097 [tornettools] [INFO] Finished reading staged network info
+2026-12-14 12:11:39 1797250299.477242 [tornettools] [INFO] Sampling Tor relays now
+2026-12-14 12:11:40 1797250300.052891 [tornettools] [INFO] A full Tor network has 9112 relays with total capacity of 1515.66943264 Gbit/s
+2026-12-14 12:11:40 1797250300.074515 [tornettools] [INFO] Bandwidth-weights (relevant ones) of a typical consensus:
+2026-12-14 12:11:40 1797250300.074634 [tornettools] [INFO] Casename: Case 3a (E scarce), with: Wgg=7691.878899599624, Wgd=0, Wee=10000, Wed=10000, Wmg=2308.1211004003767, Wme=0, Wmd=0
+2026-12-14 12:11:40 1797250300.074728 [tornettools] [INFO] 91 relays: relative position weights:
+2026-12-14 12:11:40 1797250300.074750 [tornettools] [INFO] g: chosen=0.448079182193617, target=0.4440811892317209, diff=0.0039979929618960686
+2026-12-14 12:11:40 1797250300.074766 [tornettools] [INFO] e: chosen=0.18717591403751538, target=0.18492390218510874, diff=0.0022520118524066435
+2026-12-14 12:11:40 1797250300.074780 [tornettools] [INFO] ge: chosen=0.1259199382921099, target=0.1319123519827734, diff=-0.005992413690663501
+2026-12-14 12:11:40 1797250300.074793 [tornettools] [INFO] m: chosen=0.23882496547675774, target=0.23908255660039537, diff=-0.00025759112363762937
+2026-12-14 12:11:40 1797250300.074806 [tornettools] [INFO] The max weight divergence between positions is 0.005992413690663501
+2026-12-14 12:11:40 1797250300.074843 [tornettools] [INFO] Renormalizing weights for scaled network using total weight=0.009469922350711963
+2026-12-14 12:11:40 1797250300.074905 [tornettools] [INFO] Bandwidth-weights (relevant ones) of our scaled down consensus of 90 relays:
+2026-12-14 12:11:40 1797250300.074926 [tornettools] [INFO] Casename: Case 3a (E scarce), with: Wgg=7664.986178420139, Wgd=0, Wee=10000, Wed=10000, Wmg=2335.0138215798606, Wme=0, Wmd=0
+2026-12-14 12:11:40 1797250300.075199 [tornettools] [INFO] Chose 90 of 9112 relays using scale factor 0.01
+2026-12-14 12:11:40 1797250300.078759 [tornettools] [INFO] Generating Tor key material now, this may take awhile...
+2026-12-14 12:11:46 1797250306.075591 [tornettools] [INFO] Generated fingerprints and keys for 93 Tor nodes (3 authorities and 90 relays)
+2026-12-14 12:11:48 1797250308.731905 [tornettools] [INFO] Generating Clients
+2026-12-14 12:11:48 1797250308.733094 [tornettools] [INFO] Privcount measurements scaled to 11121 Tor users, 7919 active and 2695 inactive
+2026-12-14 12:11:48 1797250308.733166 [tornettools] [INFO] Privcount measurements scaled to 28809 exit circuits, 14919 active and 13275 inactive
+2026-12-14 12:11:48 1797250308.735932 [tornettools] [INFO] We will use 100 TGen client processes to emulate 7523.05 Tor exit users and create 14900 exit circuits every 10 minutes in aggregate
+2026-12-14 12:11:48 1797250308.736010 [tornettools] [INFO] We will use 0 TGen client processes to emulate 0.0 Tor onion-service users and create 0 onion-service circuits every 10 minutes in aggregate
+2026-12-14 12:11:48 1797250308.736533 [tornettools] [INFO] We will use 100 exit perf nodes to benchmark Tor exit performance
+2026-12-14 12:11:48 1797250308.736587 [tornettools] [INFO] We will use 0 onion-service perf nodes to benchmark Tor onion-service performance
+2026-12-14 12:11:48 1797250308.736629 [tornettools] [INFO] Generating Servers
+2026-12-14 12:11:48 1797250308.741729 [tornettools] [DEBUG] System call: /home/rodrigo/.local/bin/tor --version (runtime: 0.00)
+2026-12-14 12:11:48 1797250308.950328 [tornettools] [DEBUG] GETCONF __owningcontrollerprocess (runtime: 0.0002)
+2026-12-14 12:11:48 1797250308.951618 [tornettools] [DEBUG] RESETCONF __OwningControllerProcess (runtime: 0.0011)
+2026-12-14 12:11:48 1797250308.951910 [tornettools] [DEBUG] GETINFO version (runtime: 0.0002)
+2026-12-14 12:11:48 1797250308.952666 [tornettools] [INFO] Error while receiving a control message (SocketClosed): received exception "read of closed file"
+2026-12-14 12:11:48 1797250308.954123 [tornettools] [INFO] We will use 10 TGen exit servers and 0 TGen onion-service servers to serve 100 TGen exit clients and 0 TGen onion-service clients
+2026-12-14 12:11:48 1797250308.954560 [tornettools] [INFO] Generating Tor configuration files
+2026-12-14 12:11:48 1797250308.987912 [tornettools] [INFO] Generating TGen configuration files
+2026-12-14 12:11:49 1797250309.019708 [tornettools] [INFO] Constructing Shadow config YAML file
+	Command being timed: "tornettools --seed 42 generate /home/rodrigo/systems-privacy/data/tor-metrics/2026-10/staging-retry/relayinfo_staging_2026-10-01--2026-10-31.json /home/rodrigo/systems-privacy/data/tor-metrics/2026-10/staging-retry/userinfo_staging_2026-10-01--2026-10-31.json /home/rodrigo/systems-privacy/data/tor-metrics/2026-10/staging-retry/networkinfo_staging.gml /home/rodrigo/systems-privacy/tools/tmodel --prefix /home/rodrigo/systems-privacy/experiments/04-tornet-1percent/network --network_scale 0.01 --process_scale 0.01 --server_scale 0.1 --load_scale 1.0 --multiproc 4 --torperf_num_exit 100 --torperf_num_onion_service 0 --onion_service_user_scale 0.0 --exit_user_scale 1.0 --events BW,CIRC --tor /home/rodrigo/.local/bin/tor --torgencert /home/rodrigo/.local/bin/tor-gencert"
+	User time (seconds): 30.23
+	System time (seconds): 0.55
+	Percent of CPU this job got: 259%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:11.85
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 74732
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 38
+	Minor (reclaiming a frame) page faults: 85837
+	Voluntary context switches: 2064
+	Involuntary context switches: 104
+	Swaps: 0
+	File system inputs: 108592
+	File system outputs: 47112
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

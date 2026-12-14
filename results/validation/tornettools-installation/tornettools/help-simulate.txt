@@ -1,0 +1,30 @@
+usage: tornettools simulate [-h] [-s PATH] [-a SHADOW_ARGS] [-f SHADOW_CONFIG]
+                            [-c] [--use-realtime]
+                            tornet_config_path
+
+Runs a Tor simulation using Shadow and the TorNet network
+configurations files generated with the generate command.
+
+This command should be used after running generate.
+
+positional arguments:
+  tornet_config_path    Path to a tornet configuration directory produced with
+                        the 'generate' command
+
+options:
+  -h, --help            show this help message and exit
+  -s PATH, --shadow PATH
+                        Path to a compiled 'shadow' executable to use when
+                        running the simulation. (default:
+                        /home/rodrigo/.local/bin/shadow)
+  -a SHADOW_ARGS, --args SHADOW_ARGS
+                        The Shadow options to use when running the simulation.
+                        (default: --parallelism=11 --seed=666 --template-
+                        directory=shadow.data.template)
+  -f SHADOW_CONFIG, --filename SHADOW_CONFIG
+                        The Shadow config filename to use when running the
+                        simulation. (default: shadow.config.yaml)
+  -c, --compress        Compress log output from Shadow using lzma. (default:
+                        False)
+  --use-realtime        Use realtime scheduling by running shadow under chrt.
+                        (default: False)

@@ -1,0 +1,96 @@
+{
+  "total": 17,
+  "valid_count": 15,
+  "invalid_count": 2,
+  "valid": [
+    {
+      "file": "onionperf-2026-10/28/2026-10-28.op-nl9a-cc.onionperf.analysis.json.xz",
+      "size_bytes": 969476,
+      "sha256": "4eeaac642646724ae14cb2f18228d1c02faa6bce7c7b93d384dbb7f88a4208d4"
+    },
+    {
+      "file": "onionperf-2026-10/28/2026-10-28.op-nl9a-conflux.onionperf.analysis.json.xz",
+      "size_bytes": 1135616,
+      "sha256": "7ac6f6e043ef69c5bb90d4af7d08fa5bc2073b1bc5ed328a7c36280eb9948da7"
+    },
+    {
+      "file": "onionperf-2026-10/29/2026-10-29.op-hk9a-cc.onionperf.analysis.json.xz",
+      "size_bytes": 839036,
+      "sha256": "16d79d3ecc063b6118e41879504299d763ddbfdce67f9f34f1ddcae1d8e300a6"
+    },
+    {
+      "file": "onionperf-2026-10/29/2026-10-29.op-hk9a-conflux.onionperf.analysis.json.xz",
+      "size_bytes": 971320,
+      "sha256": "01b3d807e77375c59ea0cf59b4e7a01fe7511a2805202efbda56133254810533"
+    },
+    {
+      "file": "onionperf-2026-10/29/2026-10-29.op-nl9a-cc.onionperf.analysis.json.xz",
+      "size_bytes": 970828,
+      "sha256": "70aa574ae142bbadff781dad0fcf855af139a9c569fceda6de9bbe28a5485df2"
+    },
+    {
+      "file": "onionperf-2026-10/29/2026-10-29.op-nl9a-conflux.onionperf.analysis.json.xz",
+      "size_bytes": 1116556,
+      "sha256": "02e00ae5ecc5312e8581ab81c056b5b19003f2bf05ac52363c92f08800ff4e26"
+    },
+    {
+      "file": "onionperf-2026-10/29/2026-10-29.op-us9a-cc.onionperf.analysis.json.xz",
+      "size_bytes": 1009368,
+      "sha256": "ffdc2d37d5f9955d06d26f505e15a1396c950be8a2b89f10ccd070060847adca"
+    },
+    {
+      "file": "onionperf-2026-10/30/2026-10-30.op-nl9a-cc.onionperf.analysis.json.xz",
+      "size_bytes": 980776,
+      "sha256": "5d42e16afb1d97b4f0b91dfbfd81daab08348b6b630215b492047731f2d7d491"
+    },
+    {
+      "file": "onionperf-2026-10/30/2026-10-30.op-us9a-cc.onionperf.analysis.json.xz",
+      "size_bytes": 1031548,
+      "sha256": "b2778d103ea0bcc1dba26bb362df695e7757a7618f72116f35daf07184361a7b"
+    },
+    {
+      "file": "onionperf-2026-10/30/2026-10-30.op-us9a-conflux.onionperf.analysis.json.xz",
+      "size_bytes": 410820,
+      "sha256": "72ec63339a75520e98c781a2d12d0e30928855df0f420d7d6d23dd0ad2f63b84"
+    },
+    {
+      "file": "onionperf-2026-10/31/2026-10-31.op-hk9a-cc.onionperf.analysis.json.xz",
+      "size_bytes": 797860,
+      "sha256": "01d95b5adf31f2f785feb48ab5dae61979a9616ec8486c3eb319ada5a639e59e"
+    },
+    {
+      "file": "onionperf-2026-10/31/2026-10-31.op-hk9a-conflux.onionperf.analysis.json.xz",
+      "size_bytes": 910004,
+      "sha256": "d384ea5bc718502c74287d5be66d9a1c704f959a5f60ca345105b807bcec897f"
+    },
+    {
+      "file": "onionperf-2026-10/31/2026-10-31.op-nl9a-cc.onionperf.analysis.json.xz",
+      "size_bytes": 973936,
+      "sha256": "22632f02a88276b76cec2f1d75b3db8dc7ed1ceda962e2b07e78f886bf3b3342"
+    },
+    {
+      "file": "onionperf-2026-10/31/2026-10-31.op-us9a-cc.onionperf.analysis.json.xz",
+      "size_bytes": 1049400,
+      "sha256": "3568fc1535f0e2bb828a31ed2b2c4a43f10adf9296a4711116295b4887dfff09"
+    },
+    {
+      "file": "onionperf-2026-10/31/2026-10-31.op-us9a-conflux.onionperf.analysis.json.xz",
+      "size_bytes": 1033048,
+      "sha256": "a80f64aaacea79d2f822b44a054bd83f0e38e4391a31f18ae7a490195a8bd863"
+    }
+  ],
+  "invalid": [
+    {
+      "file": "onionperf-2026-10/30/2026-10-30.op-hk9a-cc.onionperf.analysis.json.xz",
+      "size_bytes": 491589,
+      "sha256": "5426f85ee9b69c0a33988ce903dd0e2a6f3e1c0cb71917349f1bc44b9541adfd",
+      "error": "Compressed file ended before the end-of-stream marker was reached"
+    },
+    {
+      "file": "onionperf-2026-10/31/2026-10-31.op-nl9a-conflux.onionperf.analysis.json.xz",
+      "size_bytes": 614470,
+      "sha256": "a9d706f50ce065c711aa3c138c23c62b4808256070345387397719399d867802",
+      "error": "Compressed file ended before the end-of-stream marker was reached"
+    }
+  ]
+}

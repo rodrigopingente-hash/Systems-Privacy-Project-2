@@ -1,0 +1,53 @@
+===== 1. HOSTS =====
+Expected: 303
+Found: 304
+
+===== 2. PROCESS START TIMES =====
+tor count: 293
+Start times: Counter({'240': 200, '5': 33, '4': 30, '3': 15, '2': 12, '1': 3})
+oniontrace count: 293
+Start times: Counter({'241': 200, '6': 33, '5': 30, '4': 15, '3': 12, '2': 3})
+tgen count: 210
+Start times: Counter({'300': 210})
+
+===== 3. TOR BOOTSTRAP =====
+Tor stdout logs: 0
+Bootstrap distribution: {}
+Hosts bootstrapped to 100%: 0
+
+===== 4. TGEN =====
+TGen stdout logs: 0
+Stream events: {}
+Hosts with successful streams: 0
+
+===== 5. ONIONTRACE =====
+OnionTrace stdout logs: 0
+Nonempty logs: 0
+Event-related lines: {}
+
+===== 6. PCAP INVENTORY =====
+PCAP count: 606
+Total bytes: 34603256829
+PCAPs larger than 24 bytes: 596
+
+Largest PCAP files:
+1970.06 MiB network/shadow.data-pilot/hosts/relay28guard/eth0.pcap
+1128.47 MiB network/shadow.data-pilot/hosts/relay29guard/eth0.pcap
+937.09 MiB network/shadow.data-pilot/hosts/relay30guard/eth0.pcap
+858.54 MiB network/shadow.data-pilot/hosts/relay32guard/eth0.pcap
+801.12 MiB network/shadow.data-pilot/hosts/relay1exitguard/eth0.pcap
+739.67 MiB network/shadow.data-pilot/hosts/relay34guard/eth0.pcap
+723.47 MiB network/shadow.data-pilot/hosts/relay13exit/eth0.pcap
+706.84 MiB network/shadow.data-pilot/hosts/relay58middle/eth0.pcap
+662.85 MiB network/shadow.data-pilot/hosts/relay36guard/eth0.pcap
+618.99 MiB network/shadow.data-pilot/hosts/relay35guard/eth0.pcap
+607.81 MiB network/shadow.data-pilot/hosts/relay14exit/eth0.pcap
+600.40 MiB network/shadow.data-pilot/hosts/relay2exitguard/eth0.pcap
+594.10 MiB network/shadow.data-pilot/hosts/relay33guard/eth0.pcap
+451.64 MiB network/shadow.data-pilot/hosts/relay38guard/eth0.pcap
+445.48 MiB network/shadow.data-pilot/hosts/relay31guard/eth0.pcap
+
+===== 7. STDERR =====
+Nonempty stderr files: 0
+
+===== 8. VALIDATION SUMMARY =====

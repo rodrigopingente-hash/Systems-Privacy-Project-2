@@ -38,3 +38,8 @@ shadow/experiments/03-tor-tgen-network/** -text
 results/validation/tor-installation/** -text
 
 docs/environment/tor-installation.txt -text
+
+# Tornettools experimental evidence
+shadow/experiments/04-tornet-1percent/** -text
+results/validation/tornettools-installation/** -text
+docs/environment/tornettools-environment.txt -text

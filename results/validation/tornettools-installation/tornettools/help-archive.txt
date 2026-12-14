@@ -1,0 +1,17 @@
+usage: tornettools archive [-h] [-m N] tornet_config_path
+
+Prepares a Shadow simulation directory for archival by compressing
+simulation output log files and data directories.
+
+This command can be used any time after running simulate, but
+ideally after parsing and plotting is also completed.
+
+positional arguments:
+  tornet_config_path   Path to a tornet configuration directory after running
+                       the 'plot' command
+
+options:
+  -h, --help           show this help message and exit
+  -m N, --multiproc N  Enable multiprocessing with N worker processes, which
+                       may be '0' to use the number of available processor
+                       cores (use '1' to disable) (default: 0)
