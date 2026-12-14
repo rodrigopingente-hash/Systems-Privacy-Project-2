@@ -43,3 +43,6 @@ docs/environment/tor-installation.txt -text
 shadow/experiments/04-tornet-1percent/** -text
 results/validation/tornettools-installation/** -text
 docs/environment/tornettools-environment.txt -text
+
+# Preservacao dos componentes originais do Lab 8
+n1-attack/reference/*.py -text whitespace=cr-at-eol

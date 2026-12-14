@@ -1,0 +1,1 @@
+# Componentes originais: biblioteca padrão do Python.

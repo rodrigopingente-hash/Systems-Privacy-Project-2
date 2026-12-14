@@ -1,0 +1,55 @@
+test_complete_batch (test_reference.ThresholdMixTests.test_complete_batch) ... 17:11:18  [MIX]  INFO     Pool: 1/5  (new msg id=d1bcdd90 from=synthetic-0 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 2/5  (new msg id=89262d29 from=synthetic-1 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 3/5  (new msg id=c11ba255 from=synthetic-2 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 4/5  (new msg id=70fd0c72 from=synthetic-3 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 5/5  (new msg id=ebcde510 from=synthetic-4 to=test-recipient)
+17:11:18  [MIX]  INFO     *** BATCH #1 FIRED — 5 messages (shuffled order) ***
+ok
+test_initial_state (test_reference.ThresholdMixTests.test_initial_state) ... ok
+test_message_preservation (test_reference.ThresholdMixTests.test_message_preservation) ... 17:11:18  [MIX]  INFO     Pool: 1/5  (new msg id=09ed8da7 from=synthetic-0 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 2/5  (new msg id=36b6b720 from=synthetic-1 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 3/5  (new msg id=681c4849 from=synthetic-2 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 4/5  (new msg id=f6401d32 from=synthetic-3 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 5/5  (new msg id=03900f7e from=synthetic-4 to=test-recipient)
+17:11:18  [MIX]  INFO     *** BATCH #1 FIRED — 5 messages (shuffled order) ***
+ok
+test_multiple_batches (test_reference.ThresholdMixTests.test_multiple_batches) ... 17:11:18  [MIX]  INFO     Pool: 1/5  (new msg id=f6467796 from=synthetic-0 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 2/5  (new msg id=93479924 from=synthetic-1 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 3/5  (new msg id=ce852a36 from=synthetic-2 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 4/5  (new msg id=a75e110a from=synthetic-3 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 5/5  (new msg id=1145bd91 from=synthetic-4 to=test-recipient)
+17:11:18  [MIX]  INFO     *** BATCH #1 FIRED — 5 messages (shuffled order) ***
+17:11:18  [MIX]  INFO     Pool: 1/5  (new msg id=623e89ad from=synthetic-5 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 2/5  (new msg id=bcc41ac4 from=synthetic-6 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 3/5  (new msg id=008e0fb6 from=synthetic-7 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 4/5  (new msg id=7166b929 from=synthetic-8 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 5/5  (new msg id=ca87d610 from=synthetic-9 to=test-recipient)
+17:11:18  [MIX]  INFO     *** BATCH #2 FIRED — 5 messages (shuffled order) ***
+ok
+test_reference_imports (test_reference.ThresholdMixTests.test_reference_imports) ... ok
+test_remaining_messages (test_reference.ThresholdMixTests.test_remaining_messages) ... 17:11:18  [MIX]  INFO     Pool: 1/5  (new msg id=2244d731 from=synthetic-0 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 2/5  (new msg id=cf6e953f from=synthetic-1 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 3/5  (new msg id=e615ca31 from=synthetic-2 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 4/5  (new msg id=b630211f from=synthetic-3 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 5/5  (new msg id=a2d0944d from=synthetic-4 to=test-recipient)
+17:11:18  [MIX]  INFO     *** BATCH #1 FIRED — 5 messages (shuffled order) ***
+17:11:18  [MIX]  INFO     Pool: 1/5  (new msg id=75439f4d from=synthetic-5 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 2/5  (new msg id=50987c57 from=synthetic-6 to=test-recipient)
+ok
+test_shuffle_invoked (test_reference.ThresholdMixTests.test_shuffle_invoked) ... 17:11:18  [MIX]  INFO     Pool: 1/5  (new msg id=5112092a from=synthetic-0 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 2/5  (new msg id=bcacf79b from=synthetic-1 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 3/5  (new msg id=7037ed5b from=synthetic-2 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 4/5  (new msg id=8b522273 from=synthetic-3 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 5/5  (new msg id=662a0417 from=synthetic-4 to=test-recipient)
+17:11:18  [MIX]  INFO     *** BATCH #1 FIRED — 5 messages (shuffled order) ***
+ok
+test_threshold_not_reached (test_reference.ThresholdMixTests.test_threshold_not_reached) ... 17:11:18  [MIX]  INFO     Pool: 1/5  (new msg id=77b81ef8 from=synthetic-0 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 2/5  (new msg id=8b3dc106 from=synthetic-1 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 3/5  (new msg id=9962a4b3 from=synthetic-2 to=test-recipient)
+17:11:18  [MIX]  INFO     Pool: 4/5  (new msg id=c0811757 from=synthetic-3 to=test-recipient)
+ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.068s
+
+OK

@@ -1,0 +1,6 @@
+Lab 8 - Ambiente experimental
+Mon Dec 14 17:12:03 UTC 2026
+Python 3.12.3
+pip 24.0 from /home/rodrigo/systems-privacy/venvs/n1-attack/lib/python3.12/site-packages/pip (python 3.12)
+Linux 6.18.58.1-microsoft-standard-WSL2 x86_64 GNU/Linux
+No broken requirements found.
