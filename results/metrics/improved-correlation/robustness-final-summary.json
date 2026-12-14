@@ -1,0 +1,34 @@
+{
+  "synthetic_pairs": 4500,
+  "metric_evaluations": 13500,
+  "configurations": 45,
+  "coefficient_comparison": {
+    "linear": {
+      "configurations": 15,
+      "mean_coefficient_difference": 0.0002476504329342581,
+      "minimum_coefficient_difference": -0.004639464974662055,
+      "maximum_coefficient_difference": 0.007202349606650116
+    },
+    "nonlinear": {
+      "configurations": 15,
+      "mean_coefficient_difference": 0.07191196090168181,
+      "minimum_coefficient_difference": -0.0193837964361675,
+      "maximum_coefficient_difference": 0.14226229308670957
+    },
+    "independent": {
+      "configurations": 15,
+      "mean_coefficient_difference": 0.0007215552650697753,
+      "minimum_coefficient_difference": -0.00017270664574182368,
+      "maximum_coefficient_difference": 0.0042697697743872606
+    }
+  },
+  "median_of_group_runtime_medians_ms": {
+    "cross_correlation": 0.209432,
+    "pearson": 0.2000045,
+    "spearman": 0.274862
+  },
+  "maximum_pearson_cross_difference": 0.0,
+  "statistical_significance_demonstrated": false,
+  "network_identification_evaluated": false,
+  "general_superiority_demonstrated": false
+}
