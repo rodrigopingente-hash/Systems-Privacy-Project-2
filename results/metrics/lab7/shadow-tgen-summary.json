@@ -1,0 +1,26 @@
+[
+  {
+    "host": "client",
+    "log": "tgen.1000.stdout",
+    "sha256": "f38bc3a43f941941be78c1d4c5ca24733d5b06947239508d77068c386f2cff08",
+    "log_bytes": 29121,
+    "success_events": 10,
+    "error_events": 0
+  },
+  {
+    "host": "torclient",
+    "log": "tgen.1003.stdout",
+    "sha256": "cc019662c08756bc4fba28db04025e026d630e89c6d7c8bd5e7e6dd9bdab7513",
+    "log_bytes": 27592,
+    "success_events": 10,
+    "error_events": 0
+  },
+  {
+    "host": "fileserver",
+    "log": "tgen.1000.stdout",
+    "sha256": "d615db7548bd0ffa7df7686e32ef3c2dc3c83db69cb7d5123c3d78608e8c2158",
+    "log_bytes": 341818,
+    "success_events": 20,
+    "error_events": 0
+  }
+]
