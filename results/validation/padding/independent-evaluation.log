@@ -1,0 +1,33 @@
+SYNTHETIC_PCAP_VALIDATED
+profile   method intensity  repetitions  overhead_mean  overhead_std  gap_reduction_mean  gap_reduction_std  mean_ipat
+regular   Random       low           30      20.933333      3.917150            0.185783       3.824886e-01   0.165379
+regular   Random    medium           30      60.422222      4.676454            0.814422       1.390793e+00   0.124543
+regular   Random      high           30      98.288889      8.709326            1.331208       1.452162e+00   0.100848
+regular Constant       low           30       0.000000      0.000000            0.000000       0.000000e+00   0.199991
+regular Constant    medium           30       0.000000      0.000000            0.000000       0.000000e+00   0.199991
+regular Constant      high           30       0.000000      0.000000            0.000000       0.000000e+00   0.199991
+regular Adaptive       low           30       0.000000      0.000000            0.000000       0.000000e+00   0.199991
+regular Adaptive    medium           30       0.000000      0.000000            0.000000       0.000000e+00   0.199991
+regular Adaptive      high           30      49.466667      2.447299           15.391362       7.621248e-01   0.133541
+ bursty   Random       low           30      18.866667      3.280734           10.112544       1.113470e+01   0.163582
+ bursty   Random    medium           30      61.688889      6.031166           43.861579       1.220572e+01   0.122855
+ bursty   Random      high           30      99.933333      6.480977           62.000101       7.102334e+00   0.099598
+ bursty Constant       low           30      13.333333      0.000000           60.308351       3.528212e-02   0.173962
+ bursty Constant    medium           30      46.666667      0.000000           85.409695       2.455955e-02   0.135767
+ bursty Constant      high           30      80.000000      0.000000           90.429964       2.345038e-02   0.110779
+ bursty Adaptive       low           30      12.000000      0.000000           66.666667       3.054735e-14   0.163773
+ bursty Adaptive    medium           30      30.000000      0.000000           83.333333       3.088741e-14   0.140980
+ bursty Adaptive      high           30      60.000000      0.000000           90.909091       3.099993e-14   0.114435
+ random   Random       low           30      20.511111      3.343357           12.271793       1.207865e+01   0.164797
+ random   Random    medium           30      59.533333      7.083844           29.999390       1.807962e+01   0.124951
+ random   Random      high           30      97.688889      8.484800           43.053945       1.575880e+01   0.101068
+ random Constant       low           30       0.155556      0.286789            4.780605       1.146685e+01   0.198035
+ random Constant    medium           30      11.511111      1.810428           49.796332       1.057484e+01   0.178849
+ random Constant      high           30      36.844444      2.450637           67.800207       7.903140e+00   0.146040
+ random Adaptive       low           30       0.755556      0.694441           20.409650       1.702935e+01   0.196852
+ random Adaptive    medium           30       8.422222      1.692746           55.842467       9.528384e+00   0.182882
+ random Adaptive      high           30      57.777778      2.434322           82.013025       3.960339e+00   0.125422
+TOTAL_EVALUATIONS: 810
+TOTAL_BASELINES: 90
+SUMMARY_GROUPS: 27
+PADDING_EXPERIMENT_VALIDATED
