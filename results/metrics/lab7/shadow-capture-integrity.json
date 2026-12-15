@@ -1,0 +1,233 @@
+{
+  "experiment": "03-tor-tgen-network",
+  "run": "run-01",
+  "captures": 20,
+  "verified_hashes": 20,
+  "nonempty_captures": 11,
+  "total_packets": 147578,
+  "truncated_packets": 0,
+  "timestamp_reversals": 0,
+  "flow_correspondence_established": false,
+  "details": [
+    {
+      "capture": "hosts/4uthority/eth0.pcap",
+      "sha256": "6a225f2a106233b0cff51804c058fb536382547edecaf52aa0c704ae435ac3cd",
+      "hash_verified": true,
+      "file_bytes": 2867419,
+      "packets": 7317,
+      "captured_bytes": 2750323,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/4uthority/lo.pcap",
+      "sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "hash_verified": true,
+      "file_bytes": 24,
+      "packets": 0,
+      "captured_bytes": 0,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/client/eth0.pcap",
+      "sha256": "82d0cc41b3f29a927ab347ce60c48438fbfd6b5b2f5586869bd68bf81cd384bc",
+      "hash_verified": true,
+      "file_bytes": 10949284,
+      "packets": 7679,
+      "captured_bytes": 10826396,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/client/lo.pcap",
+      "sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "hash_verified": true,
+      "file_bytes": 24,
+      "packets": 0,
+      "captured_bytes": 0,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/exit1/eth0.pcap",
+      "sha256": "a78bfd834daa11025df09df2af3119cf5529f761483c4d0cc17e02662cfc142b",
+      "hash_verified": true,
+      "file_bytes": 26898447,
+      "packets": 22367,
+      "captured_bytes": 26540551,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/exit1/lo.pcap",
+      "sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "hash_verified": true,
+      "file_bytes": 24,
+      "packets": 0,
+      "captured_bytes": 0,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/exit2/eth0.pcap",
+      "sha256": "bca0a90160bd12952328ef017eddc0c7d8ff871f53aa6050da3832b44ef244fc",
+      "hash_verified": true,
+      "file_bytes": 2708119,
+      "packets": 3429,
+      "captured_bytes": 2653231,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/exit2/lo.pcap",
+      "sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "hash_verified": true,
+      "file_bytes": 24,
+      "packets": 0,
+      "captured_bytes": 0,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/fileserver/eth0.pcap",
+      "sha256": "62d651049b0ed1cc15284ad4b0b904c67c7dc3367601028783e72b7f898606d8",
+      "hash_verified": true,
+      "file_bytes": 21900587,
+      "packets": 15394,
+      "captured_bytes": 21654259,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/fileserver/lo.pcap",
+      "sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "hash_verified": true,
+      "file_bytes": 24,
+      "packets": 0,
+      "captured_bytes": 0,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/relay1/eth0.pcap",
+      "sha256": "ceaf0a7d3be9e122f8783f05ff144c7535599e3570a46a58a73ada7d6961a97f",
+      "hash_verified": true,
+      "file_bytes": 5313596,
+      "packets": 6269,
+      "captured_bytes": 5213268,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/relay1/lo.pcap",
+      "sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "hash_verified": true,
+      "file_bytes": 24,
+      "packets": 0,
+      "captured_bytes": 0,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/relay2/eth0.pcap",
+      "sha256": "dc46726675d99e9014f034f115ccb16883ad05ea2ebf399ad9e6898d67b0dfc3",
+      "hash_verified": true,
+      "file_bytes": 29054717,
+      "packets": 26058,
+      "captured_bytes": 28637765,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/relay2/lo.pcap",
+      "sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "hash_verified": true,
+      "file_bytes": 24,
+      "packets": 0,
+      "captured_bytes": 0,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/relay3/eth0.pcap",
+      "sha256": "3d69400a84ca699e8c025f3623652a20bb5bd27a3c2cadeee46d741527a5e18c",
+      "hash_verified": true,
+      "file_bytes": 19934200,
+      "packets": 18157,
+      "captured_bytes": 19643664,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/relay3/lo.pcap",
+      "sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "hash_verified": true,
+      "file_bytes": 24,
+      "packets": 0,
+      "captured_bytes": 0,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/relay4/eth0.pcap",
+      "sha256": "dc183c75b9a83d97e244cb8ed81a60363cb81dc7360d35524e6e8cb8e7cae757",
+      "hash_verified": true,
+      "file_bytes": 13190431,
+      "packets": 12772,
+      "captured_bytes": 12986055,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/relay4/lo.pcap",
+      "sha256": "7fc34f2f51797bc1deb12f9f856941cf6e997187a347bd09ed065dc34bbe969d",
+      "hash_verified": true,
+      "file_bytes": 24,
+      "packets": 0,
+      "captured_bytes": 0,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/torclient/eth0.pcap",
+      "sha256": "f2c74143c02d44453c2ca2171f03129792d77e9d693ecb4ae7b44ad9976a4d73",
+      "hash_verified": true,
+      "file_bytes": 12280362,
+      "packets": 10648,
+      "captured_bytes": 12109970,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    },
+    {
+      "capture": "hosts/torclient/lo.pcap",
+      "sha256": "707f4bff1964c43644955e5077ebcde1c95e4976024021c25b410b9aaf398fa3",
+      "hash_verified": true,
+      "file_bytes": 22018378,
+      "packets": 17488,
+      "captured_bytes": 21738546,
+      "truncated_packets": 0,
+      "timestamp_reversals": 0,
+      "linktype": 101
+    }
+  ]
+}
