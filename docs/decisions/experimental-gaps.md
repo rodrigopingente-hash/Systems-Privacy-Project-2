@@ -29,8 +29,10 @@ A eficácia contra a correlação não foi demonstrada.
 O cliente, os componentes de referência e o
 servidor HTTP de controlo foram validados.
 
-A execução integrada do ataque N-1 e o respetivo
-resultado experimental permanecem pendentes.
+Foi apresentada uma execução experimental local
+do ataque N-1, com resultado registado e logs
+preservados. A generalização do resultado e a
+avaliação comparativa das defesas permanecem pendentes.
 
 ## Defesas N-1
 
@@ -98,7 +100,7 @@ e overhead de 40% para duas mensagens adicionais.
 
 Continuam pendentes:
 
-- Baseline experimental do ataque N-1.
+- Avaliação repetida e comparativa do baseline N-1.
 - Demonstracao de mitigacao do ataque.
 - Indistinguibilidade das mensagens artificiais.
 - Heartbeats periodicos autonomos.
@@ -112,3 +114,45 @@ a demonstracao experimental de seguranca.
 
 Os resultados devem ser apresentados no artigo
 de acordo com o respetivo alcance experimental.
+
+
+## Atualização final da conformidade
+
+### Capturas Docker
+
+Foram preservadas capturas diagnósticas do cliente
+e do exit, acompanhadas por evidências Wireshark.
+
+As capturas são sequenciais e não demonstram
+correspondência entre fluxos.
+
+### Correlação
+
+A avaliação Top-1 foi realizada com dados sintéticos.
+
+A identificação de fluxos Tor correspondentes
+permanece por demonstrar.
+
+### Padding
+
+Os modelos temporais foram aplicados a uma captura
+Shadow através de uma representação offline.
+
+A geração de PCAP Tor modificados e a comparação
+com o exit inalterado permanecem pendentes.
+
+### Lab 8
+
+A implementação e as evidências experimentais
+foram versionadas nos commits 249dfe4 e 4ac33a8.
+
+A documentação de reprodução necessita de revisão.
+
+### Defesas
+
+O agendamento periódico de heartbeats foi validado
+com relógio simulado.
+
+Não foi demonstrada emissão autónoma em rede,
+indistinguibilidade das mensagens artificiais ou
+mitigação efetiva do ataque.

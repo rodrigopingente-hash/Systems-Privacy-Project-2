@@ -57,8 +57,9 @@ novos PCAP modificados.
 Não foi demonstrada eficácia do padding
 contra a correlação de tráfego.
 
-Não foi concluída uma avaliação experimental
-integral do ataque N-1.
+Foi registada uma execução experimental local
+do ataque N-1. Não foi realizada uma avaliação
+repetida e comparativa da eficácia das defesas.
 
 O agendamento periódico de heartbeats foi
 validado com um relógio simulado.
@@ -90,3 +91,36 @@ de segurança sem evidência experimental.
 - docs/decisions/requirements-compliance.md
 - docs/decisions/experimental-gaps.md
 - docs/decisions/final-evidence-index.md
+
+
+## Atualização final da conformidade
+
+A revisão documental posterior ao encerramento
+técnico incorporou:
+
+- Capturas diagnósticas Docker e evidências Wireshark.
+- Avaliação sintética de identificação Top-1.
+- Registo experimental local do Lab 8.
+- Consolidação dos resultados de padding.
+- Consolidação das evidências defensivas.
+
+### Estado quantitativo
+
+| Classificação | Quantidade |
+|---|---:|
+| Cumprido | 51 |
+| Parcialmente cumprido | 19 |
+| Não demonstrado | 11 |
+| Por verificar | 1 |
+| Total | 82 |
+
+A conformidade integral corresponde a 62,20%.
+
+A conformidade integral ou parcial corresponde
+a 85,37%.
+
+Estes indicadores não representam uma previsão
+da classificação académica.
+
+A transição para a redação científica não elimina
+as limitações experimentais identificadas.

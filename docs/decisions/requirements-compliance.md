@@ -19,7 +19,7 @@ não uma estimativa da classificação académica.
 | L6-03 | Relays e consenso | C | results/validation/tor-relays |
 | L6-04 | Servidor Web | C | results/validation/webserver |
 | L6-05 | Comunicação através de Tor | C | results/validation/tor-client |
-| L6-06 | Capturas Docker cliente e exit | P | Diagnóstico PCAP no cliente validado; captura no exit em falta |
+| L6-06 | Capturas Docker cliente e exit | C | Capturas diagnosticas cliente e exit; Wireshark validado; sem correspondencia de fluxos |
 | L6-07 | Reconstrução da infraestrutura | C | results/validation/tor-reproducibility |
 
 ## Shadow e Tornettools
@@ -58,9 +58,9 @@ não uma estimativa da classificação académica.
 | L8-03 | Interface HTTP | C | n1-attack/src/control_server.py |
 | L8-04 | Integração funcional | C | results/metrics/lab8/integrated-control.json |
 | L8-05 | Modelo de anonimato | C | n1-attack/src/anonymity_model.py |
-| L8-06 | Servidor de ataque | N | Entregável em falta |
-| L8-07 | Evidência ATTACK RESULT | N | Resultado não demonstrado |
-| L8-08 | Documentação de reprodução | P | README existente, conteúdo por rever |
+| L8-06 | Servidor de ataque | C | Implementacao desenvolvida autonomamente; commit 249dfe4 |
+| L8-07 | Evidência ATTACK RESULT | C | Resultado experimental apresentado; logs preservados no commit 4ac33a8 |
+| L8-08 | Documentação de reprodução | P | RUNNING.md e registo experimental disponiveis; documentacao final por rever |
 | L8-09 | Secção do artigo | N | Redação pendente |
 
 ## Project 2 — Part 1: Improved Correlation
@@ -73,7 +73,7 @@ não uma estimativa da classificação académica.
 | P1-04 | Robustez ao ruído | C | results/metrics/improved-correlation |
 | P1-05 | Custo computacional | C | Resultados de runtime |
 | P1-06 | Pares correspondentes e não correspondentes | P | Classificacao sintetica de pares; ground truth Tor por validar |
-| P1-07 | Taxa de identificação correta | N | Classificacao binaria sintetica disponivel; identificacao entre candidatos nao demonstrada |
+| P1-07 | Taxa de identificação correta | P | Identificacao Top-1 sintetica avaliada; ground truth Tor pendente |
 | P1-08 | True Positive Rate | P | TPR calculado em classificacao sintetica; avaliacao Tor pendente |
 | P1-09 | False Positive Rate | P | FPR calculado em classificacao sintetica; avaliacao Tor pendente |
 | P1-10 | Melhoria experimental demonstrada | P | Robustez e classificacao sintetica avaliadas; superioridade geral nao demonstrada |
@@ -92,7 +92,7 @@ não uma estimativa da classificação académica.
 | P2-07 | Overhead | C | results/metrics/padding |
 | P2-08 | Diferentes intensidades | C | 2700 avaliacoes adicionais de estabilidade com diferentes intensidades |
 | P2-09 | Distribuições IPAT | C | pcap-distributions.json |
-| P2-10 | Aplicação a capturas Tor | N | Avaliação em falta |
+| P2-10 | Aplicação a capturas Tor | P | Modelo temporal offline aplicado a Shadow; PCAP Tor modificados pendentes |
 | P2-11 | Comparação com exit inalterado | N | Avaliação em falta |
 | P2-12 | Impacto nas três métricas | N | Avaliação em falta |
 | P2-13 | Eficácia versus overhead | N | Overhead e alteracoes temporais quantificados; eficacia contra correlacao nao demonstrada |
@@ -105,7 +105,7 @@ não uma estimativa da classificação académica.
 | P3-02 | Integração Dummy Messages | C | integrated-dummy.json |
 | P3-03 | Modelo Heartbeat | C | n1-defenses/src/heartbeat_model.py |
 | P3-04 | Integração Heartbeat | P | HeartbeatObserver integrado com threshold 5; entrega normal validada |
-| P3-05 | Mensagens de loop periódicas | N | Integração incompleta |
+| P3-05 | Mensagens de loop periódicas | P | Agendamento periodico validado com relogio simulado; emissor autonomo pendente |
 | P3-06 | Preservação do proxy | C | Componentes originais reutilizados |
 | P3-07 | Preservação do servidor de ataque | N | Não demonstrado |
 | P3-08 | Indistinguibilidade das mensagens | N | Mensagens artificiais identificáveis |
@@ -147,7 +147,7 @@ da auditoria e não uma transcrição literal do enunciado.
 
 ## Estado de referência
 
-Auditoria atualizada sobre o commit 328c75e.
+Auditoria atualizada sobre o commit 249dfe4.
 
 A matriz deve ser atualizada após cada correção,
 preservando a distinção entre implementação,
@@ -157,9 +157,9 @@ validação funcional e eficácia experimental.
 
 | Estado | Quantidade |
 |---|---:|
-| Cumprido | 48 |
-| Parcial | 17 |
-| Nao demonstrado | 16 |
+| Cumprido | 51 |
+| Parcial | 19 |
+| Nao demonstrado | 11 |
 | Por verificar | 1 |
 | Total | 82 |
 
