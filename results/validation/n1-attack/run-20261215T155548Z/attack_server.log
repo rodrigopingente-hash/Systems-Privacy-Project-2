@@ -1,0 +1,18 @@
+ATTACK_SERVER_READY: 8080
+[*] victim=alice threshold=5 mix=127.0.0.1:9000 http=127.0.0.1:8080
+[ATTACK] Mensagem de 'bob' suprimida (drop #1) -> drop
+[ATTACK] Mensagem de 'carol' suprimida (drop #2) -> drop
+[ATTACK] Mensagem de 'dave' suprimida (drop #3) -> drop
+[ATTACK] Mensagem de 'eve' suprimida (drop #4) -> drop
+[ATTACK] Mensagem da vítima 'alice' intercetada (id=, to=bob) -> forward
+[ATTACK] A injetar 4 dummies no mix (127.0.0.1:9000)...
+[BATCH #1] Recebidas 5 mensagens (4 dummies conhecidas, 1 restantes).
+[ATTACK] Flood concluído: 4/4 dummies confirmados pelo mix.
+========================================
+ATTACK RESULT
+batch_number : 1
+from         : alice
+to           : bob
+body         : my secret
+id           : 726331eb
+========================================
