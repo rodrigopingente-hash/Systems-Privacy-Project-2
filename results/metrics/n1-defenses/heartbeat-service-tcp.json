@@ -1,0 +1,360 @@
+{
+  "localhost_only": true,
+  "real_tcp_transport": true,
+  "real_monotonic_clock": true,
+  "autonomous_execution": true,
+  "interval_seconds": 2.0,
+  "timeout_seconds": 1.0,
+  "poll_interval_seconds": 0.05,
+  "scenarios_passed": 3,
+  "total_heartbeats": 12,
+  "total_alerts": 8,
+  "total_application_bytes": 544,
+  "mix_integration_evaluated": false,
+  "attack_mitigation_demonstrated": false,
+  "results": [
+    {
+      "scenario": "normal",
+      "statistics": {
+        "pending": 0,
+        "completed": 4,
+        "expired": 0,
+        "registered": 4,
+        "alerts": 0,
+        "late_deliveries": 0
+      },
+      "request_bytes": 120,
+      "response_bytes": 92,
+      "total_application_bytes": 212,
+      "mean_delivery_latency_ms": 301.07847875024163,
+      "mean_detection_delay_ms": null,
+      "maximum_detection_delay_ms": null,
+      "server_stopped": true,
+      "transport_stopped": true,
+      "transfers": [
+        {
+          "identifier": "heartbeat-0",
+          "request_bytes": 30,
+          "response_bytes": 23,
+          "acknowledged": true
+        },
+        {
+          "identifier": "heartbeat-1",
+          "request_bytes": 30,
+          "response_bytes": 23,
+          "acknowledged": true
+        },
+        {
+          "identifier": "heartbeat-2",
+          "request_bytes": 30,
+          "response_bytes": 23,
+          "acknowledged": true
+        },
+        {
+          "identifier": "heartbeat-3",
+          "request_bytes": 30,
+          "response_bytes": 23,
+          "acknowledged": true
+        }
+      ],
+      "service_result": {
+        "duration_seconds": 7.800090204000298,
+        "emissions": [
+          {
+            "identifier": "heartbeat-0",
+            "scheduled_at": 32389.436366596,
+            "sent_at": 32389.436376845
+          },
+          {
+            "identifier": "heartbeat-1",
+            "scheduled_at": 32391.436366596,
+            "sent_at": 32391.44224426
+          },
+          {
+            "identifier": "heartbeat-2",
+            "scheduled_at": 32393.436366596,
+            "sent_at": 32393.450670933
+          },
+          {
+            "identifier": "heartbeat-3",
+            "scheduled_at": 32395.436366596,
+            "sent_at": 32395.459879413
+          }
+        ],
+        "deliveries": [
+          {
+            "identifier": "heartbeat-0",
+            "observed_at": 32389.737415878,
+            "status": "normal"
+          },
+          {
+            "identifier": "heartbeat-1",
+            "observed_at": 32391.743400351,
+            "status": "normal"
+          },
+          {
+            "identifier": "heartbeat-2",
+            "observed_at": 32393.751819714,
+            "status": "normal"
+          },
+          {
+            "identifier": "heartbeat-3",
+            "observed_at": 32395.760849423,
+            "status": "normal"
+          }
+        ],
+        "alerts": [],
+        "statistics": {
+          "pending": 0,
+          "completed": 4,
+          "expired": 0,
+          "registered": 4,
+          "alerts": 0,
+          "late_deliveries": 0
+        },
+        "running": false
+      }
+    },
+    {
+      "scenario": "missing",
+      "statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 4,
+        "registered": 4,
+        "alerts": 4,
+        "late_deliveries": 0
+      },
+      "request_bytes": 120,
+      "response_bytes": 0,
+      "total_application_bytes": 120,
+      "mean_delivery_latency_ms": null,
+      "mean_detection_delay_ms": 1003.85023599938,
+      "maximum_detection_delay_ms": 1005.0740459992085,
+      "server_stopped": true,
+      "transport_stopped": true,
+      "transfers": [
+        {
+          "identifier": "heartbeat-0",
+          "request_bytes": 30,
+          "response_bytes": 0,
+          "acknowledged": false
+        },
+        {
+          "identifier": "heartbeat-1",
+          "request_bytes": 30,
+          "response_bytes": 0,
+          "acknowledged": false
+        },
+        {
+          "identifier": "heartbeat-2",
+          "request_bytes": 30,
+          "response_bytes": 0,
+          "acknowledged": false
+        },
+        {
+          "identifier": "heartbeat-3",
+          "request_bytes": 30,
+          "response_bytes": 0,
+          "acknowledged": false
+        }
+      ],
+      "service_result": {
+        "duration_seconds": 7.800153102998593,
+        "emissions": [
+          {
+            "identifier": "heartbeat-0",
+            "scheduled_at": 32397.270482225,
+            "sent_at": 32397.270502797
+          },
+          {
+            "identifier": "heartbeat-1",
+            "scheduled_at": 32399.270482225,
+            "sent_at": 32399.277708819
+          },
+          {
+            "identifier": "heartbeat-2",
+            "scheduled_at": 32401.270482225,
+            "sent_at": 32401.285709353
+          },
+          {
+            "identifier": "heartbeat-3",
+            "scheduled_at": 32403.270482225,
+            "sent_at": 32403.294909237
+          }
+        ],
+        "deliveries": [],
+        "alerts": [
+          {
+            "identifier": "heartbeat-0",
+            "event": "heartbeat_timeout",
+            "detected_at": 32398.273941536,
+            "detection_delay": 1.0034387390005577,
+            "response": "availability_alert"
+          },
+          {
+            "identifier": "heartbeat-1",
+            "event": "heartbeat_timeout",
+            "detected_at": 32400.281193911,
+            "detection_delay": 1.0034850919983,
+            "response": "availability_alert"
+          },
+          {
+            "identifier": "heartbeat-2",
+            "event": "heartbeat_timeout",
+            "detected_at": 32402.290783399,
+            "detection_delay": 1.0050740459992085,
+            "response": "availability_alert"
+          },
+          {
+            "identifier": "heartbeat-3",
+            "event": "heartbeat_timeout",
+            "detected_at": 32404.298312304,
+            "detection_delay": 1.0034030669994536,
+            "response": "availability_alert"
+          }
+        ],
+        "statistics": {
+          "pending": 0,
+          "completed": 0,
+          "expired": 4,
+          "registered": 4,
+          "alerts": 4,
+          "late_deliveries": 0
+        },
+        "running": false
+      }
+    },
+    {
+      "scenario": "late",
+      "statistics": {
+        "pending": 0,
+        "completed": 0,
+        "expired": 4,
+        "registered": 4,
+        "alerts": 4,
+        "late_deliveries": 4
+      },
+      "request_bytes": 120,
+      "response_bytes": 92,
+      "total_application_bytes": 212,
+      "mean_delivery_latency_ms": 1506.1643789995287,
+      "mean_detection_delay_ms": 1004.1593309997552,
+      "maximum_detection_delay_ms": 1005.0744469990605,
+      "server_stopped": true,
+      "transport_stopped": true,
+      "transfers": [
+        {
+          "identifier": "heartbeat-0",
+          "request_bytes": 30,
+          "response_bytes": 23,
+          "acknowledged": true
+        },
+        {
+          "identifier": "heartbeat-1",
+          "request_bytes": 30,
+          "response_bytes": 23,
+          "acknowledged": true
+        },
+        {
+          "identifier": "heartbeat-2",
+          "request_bytes": 30,
+          "response_bytes": 23,
+          "acknowledged": true
+        },
+        {
+          "identifier": "heartbeat-3",
+          "request_bytes": 30,
+          "response_bytes": 23,
+          "acknowledged": true
+        }
+      ],
+      "service_result": {
+        "duration_seconds": 7.800249762000021,
+        "emissions": [
+          {
+            "identifier": "heartbeat-0",
+            "scheduled_at": 32405.101445936,
+            "sent_at": 32405.101453808
+          },
+          {
+            "identifier": "heartbeat-1",
+            "scheduled_at": 32407.101445936,
+            "sent_at": 32407.110563038
+          },
+          {
+            "identifier": "heartbeat-2",
+            "scheduled_at": 32409.101445936,
+            "sent_at": 32409.118644531
+          },
+          {
+            "identifier": "heartbeat-3",
+            "scheduled_at": 32411.101445936,
+            "sent_at": 32411.126024626
+          }
+        ],
+        "deliveries": [
+          {
+            "identifier": "heartbeat-0",
+            "observed_at": 32406.608749397,
+            "status": "late"
+          },
+          {
+            "identifier": "heartbeat-1",
+            "observed_at": 32408.616747761,
+            "status": "late"
+          },
+          {
+            "identifier": "heartbeat-2",
+            "observed_at": 32410.624400546,
+            "status": "late"
+          },
+          {
+            "identifier": "heartbeat-3",
+            "observed_at": 32412.631445815,
+            "status": "late"
+          }
+        ],
+        "alerts": [
+          {
+            "identifier": "heartbeat-0",
+            "event": "heartbeat_timeout",
+            "detected_at": 32406.106528255,
+            "detection_delay": 1.0050744469990605,
+            "response": "availability_alert"
+          },
+          {
+            "identifier": "heartbeat-1",
+            "event": "heartbeat_timeout",
+            "detected_at": 32408.114714036,
+            "detection_delay": 1.0041509980001138,
+            "response": "availability_alert"
+          },
+          {
+            "identifier": "heartbeat-2",
+            "event": "heartbeat_timeout",
+            "detected_at": 32410.122421196,
+            "detection_delay": 1.0037766649984405,
+            "response": "availability_alert"
+          },
+          {
+            "identifier": "heartbeat-3",
+            "event": "heartbeat_timeout",
+            "detected_at": 32412.12965984,
+            "detection_delay": 1.003635214001406,
+            "response": "availability_alert"
+          }
+        ],
+        "statistics": {
+          "pending": 0,
+          "completed": 0,
+          "expired": 4,
+          "registered": 4,
+          "alerts": 4,
+          "late_deliveries": 4
+        },
+        "running": false
+      }
+    }
+  ]
+}
