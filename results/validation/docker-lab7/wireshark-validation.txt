@@ -1,0 +1,14 @@
+Platform: Windows
+Tool: Wireshark
+Validation method: manual inspection
+Client diagnostic PCAP: readable
+Exit diagnostic PCAP: readable
+Client captured packets: 8
+Exit captured packets: 14
+Confirmed by: project operator
+Validation date: 2026-12-15
+Wireshark version: not recorded
+Screenshot evidence: collected
+Client screenshot: wireshark-client-diagnostic.png
+Exit screenshot: wireshark-exit-diagnostic.png
+Screenshot format: PNG

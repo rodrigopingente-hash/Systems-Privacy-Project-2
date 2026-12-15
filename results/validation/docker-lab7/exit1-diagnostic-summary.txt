@@ -1,0 +1,14 @@
+11:13:46.133086 ARP, Request who-has 10.5.1.10 tell 10.5.1.30, length 28
+11:13:46.133154 ARP, Request who-has 10.5.1.30 tell 10.5.1.10, length 28
+11:13:46.133157 ARP, Reply 10.5.1.30 is-at 02:1b:57:c2:34:e8, length 28
+11:13:46.133160 ARP, Reply 10.5.1.10 is-at ee:72:b9:26:a8:b1, length 28
+11:13:50.219159 IP 10.5.1.30.60038 > 10.5.1.10.80: Flags [S], seq 744584223, win 64240, options [mss 1460,sackOK,TS val 62560094 ecr 0,nop,wscale 10], length 0
+11:13:50.219231 IP 10.5.1.10.80 > 10.5.1.30.60038: Flags [S.], seq 2964357987, ack 744584224, win 65160, options [mss 1460,sackOK,TS val 2618457358 ecr 62560094,nop,wscale 10], length 0
+11:13:50.219245 IP 10.5.1.30.60038 > 10.5.1.10.80: Flags [.], ack 1, win 63, options [nop,nop,TS val 62560094 ecr 2618457358], length 0
+11:13:50.219349 IP 10.5.1.30.60038 > 10.5.1.10.80: Flags [P.], seq 1:296, ack 1, win 63, options [nop,nop,TS val 62560094 ecr 2618457358], length 295: HTTP: GET /tor/status-vote/current/consensus/17F101+C9AA96+EF33D0.z HTTP/1.0
+11:13:50.219365 IP 10.5.1.10.80 > 10.5.1.30.60038: Flags [.], ack 296, win 64, options [nop,nop,TS val 2618457358 ecr 62560094], length 0
+11:13:50.219641 IP 10.5.1.10.80 > 10.5.1.30.60038: Flags [P.], seq 1:67, ack 296, win 64, options [nop,nop,TS val 2618457358 ecr 62560094], length 66: HTTP: HTTP/1.0 304 Not modified
+11:13:50.219685 IP 10.5.1.30.60038 > 10.5.1.10.80: Flags [.], ack 67, win 63, options [nop,nop,TS val 62560094 ecr 2618457358], length 0
+11:13:50.219723 IP 10.5.1.10.80 > 10.5.1.30.60038: Flags [F.], seq 67, ack 296, win 64, options [nop,nop,TS val 2618457358 ecr 62560094], length 0
+11:13:50.219851 IP 10.5.1.30.60038 > 10.5.1.10.80: Flags [F.], seq 296, ack 68, win 63, options [nop,nop,TS val 62560094 ecr 2618457358], length 0
+11:13:50.219883 IP 10.5.1.10.80 > 10.5.1.30.60038: Flags [.], ack 297, win 64, options [nop,nop,TS val 2618457358 ecr 62560094], length 0

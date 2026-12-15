@@ -1,0 +1,61 @@
+Experiment: Docker Lab 7
+Date UTC: 2026-12-15T10:58:18+00:00
+Git commit: 2b29ac5bda4fd84684661fc1f924167fe87c9ce2
+
+===== DOCKER =====
+Client: Docker Engine - Community
+ Version:           29.10.1
+ API version:       1.57
+ Go version:        go1.27.4
+ Git commit:        c48360f
+ Built:             Tue Nov 24 19:47:54 2026
+ OS/Arch:           linux/amd64
+ Context:           default
+
+Server: Docker Desktop 4.102.0 (247973)
+ Engine:
+  Version:          29.10.1
+  API version:      1.57 (minimum version 1.40)
+  Go version:       go1.27.4
+  Git commit:       54cd494
+  Built:            Tue Nov 24 19:44:43 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          v2.4.2
+  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+ runc:
+  Version:          1.5.3
+  GitCommit:        v1.5.3-0-g46365c62
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+Docker Compose version v5.8.1
+
+===== NETWORK =====
+Name=testing-tor Internal=true Subnet=10.5.0.0/16
+
+===== CONTAINERS =====
+NAME        IMAGE                                                                           COMMAND                  SERVICE     CREATED      STATUS         PORTS
+client1     testing-tor:latest                                                              "sudo -u debian-tor …"   client1     6 days ago   Up 8 minutes   
+da1         testing-tor:latest                                                              "sudo -u debian-tor …"   da1         6 days ago   Up 8 minutes   
+da2         testing-tor:latest                                                              "sudo -u debian-tor …"   da2         6 days ago   Up 8 minutes   
+da3         testing-tor:latest                                                              "sudo -u debian-tor …"   da3         6 days ago   Up 8 minutes   
+exit1       testing-tor:latest                                                              "sudo -u debian-tor …"   exit1       6 days ago   Up 8 minutes   
+guard1      testing-tor:latest                                                              "sudo -u debian-tor …"   guard1      6 days ago   Up 8 minutes   
+middle1     testing-tor:latest                                                              "sudo -u debian-tor …"   middle1     6 days ago   Up 8 minutes   
+webserver   nginx@sha256:6a3df739b6312289e87d70947d900669c1b3087474ece5814b9c01bbf2e6dde3   "/docker-entrypoint.…"   webserver   6 days ago   Up 8 minutes   80/tcp
+
+===== CAPTURE TOOLS =====
+tcpdump version 4.99.5
+libpcap version 1.10.5 (with TPACKET_V3)
+OpenSSL 3.5.10 1 Dec 2026
+64-bit build, 64-bit time_t
+tcpdump version 4.99.5
+libpcap version 1.10.5 (with TPACKET_V3)
+OpenSSL 3.5.10 1 Dec 2026
+64-bit build, 64-bit time_t
+
+===== STORAGE =====
+Filesystem      Size  Used Avail Use% Mounted on
+C:\             913G  500G  414G  55% /mnt/c
