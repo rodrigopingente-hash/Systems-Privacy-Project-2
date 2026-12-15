@@ -1,0 +1,40 @@
+{
+  "experiment": "Docker diagnostic capture characterization",
+  "matching_pair": false,
+  "capture_type": "sequential diagnostic captures",
+  "captures": {
+    "client1": {
+      "file": "data/raw/docker-lab7/run-01/client1-diagnostic.pcap",
+      "packet_count": 8,
+      "ipat_count": 7,
+      "observed_duration_seconds": 8.645427,
+      "mean_ipat_seconds": 1.235061,
+      "median_ipat_seconds": 9.7e-05,
+      "std_ipat_seconds": 1.949935662883998,
+      "min_ipat_seconds": 4.8000000000048004e-05,
+      "max_ipat_seconds": 5.510416,
+      "zero_ipat_count": 0,
+      "zero_ipat_percentage": 0.0
+    },
+    "exit1": {
+      "file": "data/raw/docker-lab7/run-01/exit1-diagnostic.pcap",
+      "packet_count": 14,
+      "ipat_count": 13,
+      "observed_duration_seconds": 4.086797,
+      "mean_ipat_seconds": 0.31436900000000007,
+      "median_ipat_seconds": 4.399999999993298e-05,
+      "std_ipat_seconds": 1.088775800187673,
+      "min_ipat_seconds": 2.9999999999999916e-06,
+      "max_ipat_seconds": 4.085999,
+      "zero_ipat_count": 0,
+      "zero_ipat_percentage": 0.0
+    }
+  },
+  "limitations": [
+    "Sequential captures",
+    "Small packet counts",
+    "Mixed network maintenance traffic",
+    "No established flow correspondence",
+    "No identification performance inferred"
+  ]
+}

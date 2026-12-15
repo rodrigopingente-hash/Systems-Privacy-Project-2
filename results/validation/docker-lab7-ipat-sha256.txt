@@ -1,0 +1,2 @@
+7138d0fc48765af60db863894e0e0f1b3cc1b78226c6a04a9a6efff96a7ffc2b  results/metrics/lab7/docker-diagnostic-ipat.json
+d1c20c264b9331228ac0bcf90bff30d99806edb0b2e2a221fa50f4c5158873d6  experiments/lab7/docker-diagnostic-ipat.md
