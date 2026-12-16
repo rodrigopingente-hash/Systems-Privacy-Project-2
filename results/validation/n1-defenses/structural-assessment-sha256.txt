@@ -1,0 +1,2 @@
+c940c605f62f2cbed706add726269dff903cecbab23ff81c0ac5bad3b82d5346  experiments/n1-defenses/structural-assessment.md
+694a9c481f3d605120e625087226f2a2f622864f6cbd7e8617c3f1c4774cd381  n1-defenses/src/defensive_mix.py
