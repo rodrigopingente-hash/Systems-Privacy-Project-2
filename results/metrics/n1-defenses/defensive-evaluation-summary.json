@@ -1,0 +1,68 @@
+{
+  "total_runs": 10,
+  "baseline_condition": "baseline",
+  "baseline_attack_success_rate": null,
+  "conditions": {
+    "baseline": {
+      "runs": 5,
+      "neutral_control_runs": 5,
+      "attack_evaluation_status": "not_applicable_neutral_control",
+      "attack_observed_count": 0,
+      "attack_success_rate": null,
+      "wilson_95_ci": [
+        null,
+        null
+      ],
+      "attack_reduction_vs_baseline_pp": null,
+      "alerts_mean": 0.0,
+      "alerts_median": 0.0,
+      "trial_duration_ms": {
+        "count": 5,
+        "mean": 1791.6988,
+        "median": 1815.262,
+        "stdev": 58.5660598017315
+      },
+      "end_to_end_latency_ms": {
+        "count": 0,
+        "mean": null,
+        "median": null,
+        "stdev": null
+      },
+      "unique_dummies_mean": 0.0,
+      "dummy_token_occurrences_mean": 0.0
+    },
+    "dummy": {
+      "runs": 5,
+      "neutral_control_runs": 5,
+      "attack_evaluation_status": "not_applicable_neutral_control",
+      "attack_observed_count": 0,
+      "attack_success_rate": null,
+      "wilson_95_ci": [
+        null,
+        null
+      ],
+      "attack_reduction_vs_baseline_pp": null,
+      "alerts_mean": 0.0,
+      "alerts_median": 0.0,
+      "trial_duration_ms": {
+        "count": 5,
+        "mean": 1754.5468,
+        "median": 1764.212,
+        "stdev": 39.69394178838881
+      },
+      "end_to_end_latency_ms": {
+        "count": 0,
+        "mean": null,
+        "median": null,
+        "stdev": null
+      },
+      "unique_dummies_mean": 0.0,
+      "dummy_token_occurrences_mean": 0.0
+    }
+  },
+  "methodological_notes": [
+    "Quando neutral_control_used=1, a taxa de sucesso do ataque \u00e9 reportada como N\u00e3o aplic\u00e1vel.",
+    "mean_trial_duration_ms mede a dura\u00e7\u00e3o do ensaio (incluindo esperas), n\u00e3o a lat\u00eancia individual por mensagem.",
+    "unique_dummies_mean contabiliza identificadores distintos no receiver.log, separando-os das ocorr\u00eancias textuais."
+  ]
+}

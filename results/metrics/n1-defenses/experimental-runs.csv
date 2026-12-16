@@ -1,0 +1,11 @@
+recorded_at_utc,run_id,condition,defense,threshold,neutral_control_used,attack_observed,alerts_count,mean_latency_ms,defensive_dummies_observed,batch_messages_observed,run_dir
+2026-12-15T23:31:33.565479+00:00,run-03,baseline,none,5,1,0,0,1770.948,0,0,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/run-03
+2026-12-15T23:31:37.667830+00:00,run-04,baseline,none,5,1,0,0,1846.293,0,0,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/run-04
+2026-12-15T23:31:42.603247+00:00,run-05,baseline,none,5,1,0,0,1815.262,0,0,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/run-05
+2026-12-15T23:31:46.511257+00:00,run-06,baseline,none,5,1,0,0,1826.658,0,0,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/run-06
+2026-12-15T23:31:50.319814+00:00,run-07,baseline,none,5,1,0,0,1699.333,0,0,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/run-07
+2026-12-15T23:31:54.132627+00:00,run-08,dummy,dummy,5,1,0,0,1697.267,6,0,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/run-08
+2026-12-15T23:31:57.965363+00:00,run-09,dummy,dummy,5,1,0,0,1783.279,6,0,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/run-09
+2026-12-15T23:32:01.836604+00:00,run-10,dummy,dummy,5,1,0,0,1795.006,6,0,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/run-10
+2026-12-15T23:32:05.643933+00:00,run-11,dummy,dummy,5,1,0,0,1732.97,6,0,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/run-11
+2026-12-15T23:32:09.471442+00:00,run-12,dummy,dummy,5,1,0,0,1764.212,6,0,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/run-12
