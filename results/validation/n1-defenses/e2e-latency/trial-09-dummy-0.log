@@ -1,0 +1,17 @@
+01:28:14  [MIX]  INFO     Mix server listening on 127.0.0.1:35903  (threshold=5)
+01:28:14  [MIX]  INFO     Waiting for messages…
+01:28:14  [MIX]  INFO     Connection from 127.0.0.1:41336
+01:28:14  [MIX]  INFO     Connection from 127.0.0.1:41352
+01:28:14  [MIX]  INFO     Waiter registered for recipient=synthetic-recipient (1 total waiters)
+01:28:14  [MIX]  INFO     Connection from 127.0.0.1:41368
+01:28:14  [MIX]  INFO     Pool: 1/5  (new msg id=90d69b2c from=synthetic-sender to=synthetic-recipient)
+01:28:14  [MIX]  INFO     Connection from 127.0.0.1:41378
+01:28:14  [MIX]  INFO     Pool: 2/5  (new msg id=fb43b8e8 from=synthetic-sender to=synthetic-recipient)
+01:28:14  [MIX]  INFO     Connection from 127.0.0.1:41392
+01:28:14  [MIX]  INFO     Pool: 3/5  (new msg id=690b0943 from=synthetic-sender to=synthetic-recipient)
+01:28:14  [MIX]  INFO     Connection from 127.0.0.1:41408
+01:28:14  [MIX]  INFO     Pool: 4/5  (new msg id=ebde740f from=synthetic-sender to=synthetic-recipient)
+01:28:14  [MIX]  INFO     Connection from 127.0.0.1:41418
+01:28:14  [MIX]  INFO     Pool: 5/5  (new msg id=de78cccb from=synthetic-sender to=synthetic-recipient)
+01:28:14  [MIX]  INFO     *** BATCH #1 FIRED — 5 messages (shuffled order) ***
+01:28:14  [MIX]  INFO     Delivered batch of 5 msgs to recipient=synthetic-recipient

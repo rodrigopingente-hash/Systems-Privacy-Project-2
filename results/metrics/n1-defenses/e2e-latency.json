@@ -1,0 +1,761 @@
+{
+  "localhost_only": true,
+  "synthetic_messages": true,
+  "threshold": 5,
+  "total_trials": 20,
+  "proxy_evaluated": false,
+  "security_effectiveness_evaluated": false,
+  "receipt_measurement": "application_batch_read",
+  "summary": {
+    "0": {
+      "trials": 10,
+      "legitimate_received": 50,
+      "artificial_received": 0,
+      "acceptance": {
+        "count": 50,
+        "mean_ms": 3.5695054600000002,
+        "median_ms": 3.426667,
+        "stdev_ms": 1.0151933346519988,
+        "minimum_ms": 1.711969,
+        "maximum_ms": 5.809569,
+        "p95_ms": 5.338748
+      },
+      "batch_receipt": {
+        "count": 50,
+        "mean_ms": 11.03857188,
+        "median_ms": 10.2508715,
+        "stdev_ms": 5.020487741396933,
+        "minimum_ms": 3.714944,
+        "maximum_ms": 20.90731,
+        "p95_ms": 19.411887
+      },
+      "mean_batch_application_bytes": 627.5
+    },
+    "2": {
+      "trials": 10,
+      "legitimate_received": 50,
+      "artificial_received": 20,
+      "acceptance": {
+        "count": 50,
+        "mean_ms": 3.86853256,
+        "median_ms": 3.6354369999999996,
+        "stdev_ms": 1.381763804056504,
+        "minimum_ms": 1.391378,
+        "maximum_ms": 7.95001,
+        "p95_ms": 7.183499
+      },
+      "batch_receipt": {
+        "count": 50,
+        "mean_ms": 11.811073500000001,
+        "median_ms": 11.0208945,
+        "stdev_ms": 5.813415178771247,
+        "minimum_ms": 3.934827,
+        "maximum_ms": 27.727323,
+        "p95_ms": 21.498301
+      },
+      "mean_batch_application_bytes": 953.5
+    }
+  },
+  "results": [
+    {
+      "trial": 1,
+      "dummy_count": 0,
+      "legitimate_received": 5,
+      "artificial_received": 0,
+      "batch_application_bytes": 627,
+      "samples": [
+        {
+          "message": "functional-1-0",
+          "acceptance_ms": 4.517682,
+          "batch_receipt_ms": 18.072768
+        },
+        {
+          "message": "functional-1-1",
+          "acceptance_ms": 4.174858,
+          "batch_receipt_ms": 13.456542
+        },
+        {
+          "message": "functional-1-2",
+          "acceptance_ms": 2.924182,
+          "batch_receipt_ms": 9.18898
+        },
+        {
+          "message": "functional-1-3",
+          "acceptance_ms": 1.711969,
+          "batch_receipt_ms": 6.183519
+        },
+        {
+          "message": "functional-1-4",
+          "acceptance_ms": 4.362249,
+          "batch_receipt_ms": 4.396604
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 1,
+      "dummy_count": 2,
+      "legitimate_received": 5,
+      "artificial_received": 2,
+      "batch_application_bytes": 953,
+      "samples": [
+        {
+          "message": "functional-1-0",
+          "acceptance_ms": 3.882938,
+          "batch_receipt_ms": 23.215784
+        },
+        {
+          "message": "functional-1-1",
+          "acceptance_ms": 4.932584,
+          "batch_receipt_ms": 19.199241
+        },
+        {
+          "message": "functional-1-2",
+          "acceptance_ms": 3.280199,
+          "batch_receipt_ms": 14.134817
+        },
+        {
+          "message": "functional-1-3",
+          "acceptance_ms": 2.723455,
+          "batch_receipt_ms": 10.73698
+        },
+        {
+          "message": "functional-1-4",
+          "acceptance_ms": 7.834597,
+          "batch_receipt_ms": 7.901407
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 2,
+      "dummy_count": 2,
+      "legitimate_received": 5,
+      "artificial_received": 2,
+      "batch_application_bytes": 953,
+      "samples": [
+        {
+          "message": "functional-2-0",
+          "acceptance_ms": 4.433239,
+          "batch_receipt_ms": 19.224422
+        },
+        {
+          "message": "functional-2-1",
+          "acceptance_ms": 2.776512,
+          "batch_receipt_ms": 14.653911
+        },
+        {
+          "message": "functional-2-2",
+          "acceptance_ms": 3.234202,
+          "batch_receipt_ms": 11.772263
+        },
+        {
+          "message": "functional-2-3",
+          "acceptance_ms": 3.008385,
+          "batch_receipt_ms": 8.432621
+        },
+        {
+          "message": "functional-2-4",
+          "acceptance_ms": 5.28453,
+          "batch_receipt_ms": 5.329219
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 2,
+      "dummy_count": 0,
+      "legitimate_received": 5,
+      "artificial_received": 0,
+      "batch_application_bytes": 627,
+      "samples": [
+        {
+          "message": "functional-2-0",
+          "acceptance_ms": 3.17634,
+          "batch_receipt_ms": 16.353656
+        },
+        {
+          "message": "functional-2-1",
+          "acceptance_ms": 3.205432,
+          "batch_receipt_ms": 13.057153
+        },
+        {
+          "message": "functional-2-2",
+          "acceptance_ms": 2.559903,
+          "batch_receipt_ms": 9.741958
+        },
+        {
+          "message": "functional-2-3",
+          "acceptance_ms": 2.514971,
+          "batch_receipt_ms": 7.08633
+        },
+        {
+          "message": "functional-2-4",
+          "acceptance_ms": 4.437712,
+          "batch_receipt_ms": 4.477832
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 3,
+      "dummy_count": 0,
+      "legitimate_received": 5,
+      "artificial_received": 0,
+      "batch_application_bytes": 627,
+      "samples": [
+        {
+          "message": "functional-3-0",
+          "acceptance_ms": 4.065544,
+          "batch_receipt_ms": 18.227168
+        },
+        {
+          "message": "functional-3-1",
+          "acceptance_ms": 5.081885,
+          "batch_receipt_ms": 14.025565
+        },
+        {
+          "message": "functional-3-2",
+          "acceptance_ms": 2.472237,
+          "batch_receipt_ms": 8.841413
+        },
+        {
+          "message": "functional-3-3",
+          "acceptance_ms": 2.000363,
+          "batch_receipt_ms": 6.246607
+        },
+        {
+          "message": "functional-3-4",
+          "acceptance_ms": 4.098317,
+          "batch_receipt_ms": 4.158867
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 3,
+      "dummy_count": 2,
+      "legitimate_received": 5,
+      "artificial_received": 2,
+      "batch_application_bytes": 953,
+      "samples": [
+        {
+          "message": "functional-3-0",
+          "acceptance_ms": 4.738676,
+          "batch_receipt_ms": 19.496101
+        },
+        {
+          "message": "functional-3-1",
+          "acceptance_ms": 4.427052,
+          "batch_receipt_ms": 14.622154
+        },
+        {
+          "message": "functional-3-2",
+          "acceptance_ms": 2.677879,
+          "batch_receipt_ms": 10.074539
+        },
+        {
+          "message": "functional-3-3",
+          "acceptance_ms": 2.117126,
+          "batch_receipt_ms": 7.311764
+        },
+        {
+          "message": "functional-3-4",
+          "acceptance_ms": 5.081907,
+          "batch_receipt_ms": 5.115204
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 4,
+      "dummy_count": 2,
+      "legitimate_received": 5,
+      "artificial_received": 2,
+      "batch_application_bytes": 953,
+      "samples": [
+        {
+          "message": "functional-4-0",
+          "acceptance_ms": 7.183499,
+          "batch_receipt_ms": 27.727323
+        },
+        {
+          "message": "functional-4-1",
+          "acceptance_ms": 4.837805,
+          "batch_receipt_ms": 20.318644
+        },
+        {
+          "message": "functional-4-2",
+          "acceptance_ms": 3.663613,
+          "batch_receipt_ms": 15.39155
+        },
+        {
+          "message": "functional-4-3",
+          "acceptance_ms": 3.377088,
+          "batch_receipt_ms": 11.6137
+        },
+        {
+          "message": "functional-4-4",
+          "acceptance_ms": 7.95001,
+          "batch_receipt_ms": 8.028283
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 4,
+      "dummy_count": 0,
+      "legitimate_received": 5,
+      "artificial_received": 0,
+      "batch_application_bytes": 627,
+      "samples": [
+        {
+          "message": "functional-4-0",
+          "acceptance_ms": 3.333829,
+          "batch_receipt_ms": 20.90731
+        },
+        {
+          "message": "functional-4-1",
+          "acceptance_ms": 3.795287,
+          "batch_receipt_ms": 17.396901
+        },
+        {
+          "message": "functional-4-2",
+          "acceptance_ms": 3.738976,
+          "batch_receipt_ms": 13.463668
+        },
+        {
+          "message": "functional-4-3",
+          "acceptance_ms": 3.762489,
+          "batch_receipt_ms": 9.602204
+        },
+        {
+          "message": "functional-4-4",
+          "acceptance_ms": 5.693263,
+          "batch_receipt_ms": 5.737752
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 5,
+      "dummy_count": 0,
+      "legitimate_received": 5,
+      "artificial_received": 0,
+      "batch_application_bytes": 627,
+      "samples": [
+        {
+          "message": "functional-5-0",
+          "acceptance_ms": 3.244575,
+          "batch_receipt_ms": 19.509348
+        },
+        {
+          "message": "functional-5-1",
+          "acceptance_ms": 3.239678,
+          "batch_receipt_ms": 16.142924
+        },
+        {
+          "message": "functional-5-2",
+          "acceptance_ms": 3.035531,
+          "batch_receipt_ms": 12.788846
+        },
+        {
+          "message": "functional-5-3",
+          "acceptance_ms": 3.519505,
+          "batch_receipt_ms": 9.497058
+        },
+        {
+          "message": "functional-5-4",
+          "acceptance_ms": 5.809569,
+          "batch_receipt_ms": 5.872342
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 5,
+      "dummy_count": 2,
+      "legitimate_received": 5,
+      "artificial_received": 2,
+      "batch_application_bytes": 953,
+      "samples": [
+        {
+          "message": "functional-5-0",
+          "acceptance_ms": 3.094762,
+          "batch_receipt_ms": 14.381546
+        },
+        {
+          "message": "functional-5-1",
+          "acceptance_ms": 2.769687,
+          "batch_receipt_ms": 11.170675
+        },
+        {
+          "message": "functional-5-2",
+          "acceptance_ms": 2.686479,
+          "batch_receipt_ms": 8.304187
+        },
+        {
+          "message": "functional-5-3",
+          "acceptance_ms": 1.391378,
+          "batch_receipt_ms": 5.522184
+        },
+        {
+          "message": "functional-5-4",
+          "acceptance_ms": 3.927163,
+          "batch_receipt_ms": 3.995278
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 6,
+      "dummy_count": 2,
+      "legitimate_received": 5,
+      "artificial_received": 2,
+      "batch_application_bytes": 953,
+      "samples": [
+        {
+          "message": "functional-6-0",
+          "acceptance_ms": 4.446589,
+          "batch_receipt_ms": 21.498301
+        },
+        {
+          "message": "functional-6-1",
+          "acceptance_ms": 4.98373,
+          "batch_receipt_ms": 16.445868
+        },
+        {
+          "message": "functional-6-2",
+          "acceptance_ms": 4.081029,
+          "batch_receipt_ms": 11.351826
+        },
+        {
+          "message": "functional-6-3",
+          "acceptance_ms": 2.907618,
+          "batch_receipt_ms": 7.144445
+        },
+        {
+          "message": "functional-6-4",
+          "acceptance_ms": 4.11064,
+          "batch_receipt_ms": 4.14879
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 6,
+      "dummy_count": 0,
+      "legitimate_received": 5,
+      "artificial_received": 0,
+      "batch_application_bytes": 627,
+      "samples": [
+        {
+          "message": "functional-6-0",
+          "acceptance_ms": 3.913214,
+          "batch_receipt_ms": 17.253068
+        },
+        {
+          "message": "functional-6-1",
+          "acceptance_ms": 4.629652,
+          "batch_receipt_ms": 13.223076
+        },
+        {
+          "message": "functional-6-2",
+          "acceptance_ms": 2.606263,
+          "batch_receipt_ms": 8.505595
+        },
+        {
+          "message": "functional-6-3",
+          "acceptance_ms": 2.022883,
+          "batch_receipt_ms": 5.820125
+        },
+        {
+          "message": "functional-6-4",
+          "acceptance_ms": 3.680778,
+          "batch_receipt_ms": 3.714944
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 7,
+      "dummy_count": 0,
+      "legitimate_received": 5,
+      "artificial_received": 0,
+      "batch_application_bytes": 627,
+      "samples": [
+        {
+          "message": "functional-7-0",
+          "acceptance_ms": 5.338748,
+          "batch_receipt_ms": 18.714569
+        },
+        {
+          "message": "functional-7-1",
+          "acceptance_ms": 2.851431,
+          "batch_receipt_ms": 13.161032
+        },
+        {
+          "message": "functional-7-2",
+          "acceptance_ms": 2.736888,
+          "batch_receipt_ms": 10.203053
+        },
+        {
+          "message": "functional-7-3",
+          "acceptance_ms": 3.151355,
+          "batch_receipt_ms": 7.365658
+        },
+        {
+          "message": "functional-7-4",
+          "acceptance_ms": 4.084438,
+          "batch_receipt_ms": 4.124658
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 7,
+      "dummy_count": 2,
+      "legitimate_received": 5,
+      "artificial_received": 2,
+      "batch_application_bytes": 953,
+      "samples": [
+        {
+          "message": "functional-7-0",
+          "acceptance_ms": 4.474226,
+          "batch_receipt_ms": 18.423304
+        },
+        {
+          "message": "functional-7-1",
+          "acceptance_ms": 3.492855,
+          "batch_receipt_ms": 13.828631
+        },
+        {
+          "message": "functional-7-2",
+          "acceptance_ms": 3.283268,
+          "batch_receipt_ms": 10.236633
+        },
+        {
+          "message": "functional-7-3",
+          "acceptance_ms": 2.45597,
+          "batch_receipt_ms": 6.8716
+        },
+        {
+          "message": "functional-7-4",
+          "acceptance_ms": 4.290607,
+          "batch_receipt_ms": 4.331388
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 8,
+      "dummy_count": 2,
+      "legitimate_received": 5,
+      "artificial_received": 2,
+      "batch_application_bytes": 953,
+      "samples": [
+        {
+          "message": "functional-8-0",
+          "acceptance_ms": 5.761272,
+          "batch_receipt_ms": 20.582795
+        },
+        {
+          "message": "functional-8-1",
+          "acceptance_ms": 3.607261,
+          "batch_receipt_ms": 14.616607
+        },
+        {
+          "message": "functional-8-2",
+          "acceptance_ms": 2.890206,
+          "batch_receipt_ms": 10.871114
+        },
+        {
+          "message": "functional-8-3",
+          "acceptance_ms": 2.661447,
+          "batch_receipt_ms": 7.891145
+        },
+        {
+          "message": "functional-8-4",
+          "acceptance_ms": 5.113661,
+          "batch_receipt_ms": 5.150556
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 8,
+      "dummy_count": 0,
+      "legitimate_received": 5,
+      "artificial_received": 0,
+      "batch_application_bytes": 627,
+      "samples": [
+        {
+          "message": "functional-8-0",
+          "acceptance_ms": 5.196013,
+          "batch_receipt_ms": 19.411887
+        },
+        {
+          "message": "functional-8-1",
+          "acceptance_ms": 3.633246,
+          "batch_receipt_ms": 14.017067
+        },
+        {
+          "message": "functional-8-2",
+          "acceptance_ms": 2.363789,
+          "batch_receipt_ms": 10.29869
+        },
+        {
+          "message": "functional-8-3",
+          "acceptance_ms": 2.92172,
+          "batch_receipt_ms": 7.817468
+        },
+        {
+          "message": "functional-8-4",
+          "acceptance_ms": 4.768111,
+          "batch_receipt_ms": 4.815029
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 9,
+      "dummy_count": 0,
+      "legitimate_received": 5,
+      "artificial_received": 0,
+      "batch_application_bytes": 627,
+      "samples": [
+        {
+          "message": "functional-9-0",
+          "acceptance_ms": 3.286784,
+          "batch_receipt_ms": 17.395776
+        },
+        {
+          "message": "functional-9-1",
+          "acceptance_ms": 3.554705,
+          "batch_receipt_ms": 13.990134
+        },
+        {
+          "message": "functional-9-2",
+          "acceptance_ms": 2.452562,
+          "batch_receipt_ms": 10.31723
+        },
+        {
+          "message": "functional-9-3",
+          "acceptance_ms": 2.908279,
+          "batch_receipt_ms": 7.767858
+        },
+        {
+          "message": "functional-9-4",
+          "acceptance_ms": 4.726787,
+          "batch_receipt_ms": 4.768523
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 9,
+      "dummy_count": 2,
+      "legitimate_received": 5,
+      "artificial_received": 2,
+      "batch_application_bytes": 953,
+      "samples": [
+        {
+          "message": "functional-9-0",
+          "acceptance_ms": 4.357419,
+          "batch_receipt_ms": 18.24037
+        },
+        {
+          "message": "functional-9-1",
+          "acceptance_ms": 3.592371,
+          "batch_receipt_ms": 13.699164
+        },
+        {
+          "message": "functional-9-2",
+          "acceptance_ms": 2.817137,
+          "batch_receipt_ms": 9.999184
+        },
+        {
+          "message": "functional-9-3",
+          "acceptance_ms": 2.416883,
+          "batch_receipt_ms": 7.091326
+        },
+        {
+          "message": "functional-9-4",
+          "acceptance_ms": 4.551026,
+          "batch_receipt_ms": 4.591459
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 10,
+      "dummy_count": 2,
+      "legitimate_received": 5,
+      "artificial_received": 2,
+      "batch_application_bytes": 958,
+      "samples": [
+        {
+          "message": "functional-10-0",
+          "acceptance_ms": 4.729504,
+          "batch_receipt_ms": 16.323783
+        },
+        {
+          "message": "functional-10-1",
+          "acceptance_ms": 2.926485,
+          "batch_receipt_ms": 11.439665
+        },
+        {
+          "message": "functional-10-2",
+          "acceptance_ms": 2.462821,
+          "batch_receipt_ms": 8.361826
+        },
+        {
+          "message": "functional-10-3",
+          "acceptance_ms": 1.796744,
+          "batch_receipt_ms": 5.805271
+        },
+        {
+          "message": "functional-10-4",
+          "acceptance_ms": 3.901094,
+          "batch_receipt_ms": 3.934827
+        }
+      ],
+      "server_stopped": true
+    },
+    {
+      "trial": 10,
+      "dummy_count": 0,
+      "legitimate_received": 5,
+      "artificial_received": 0,
+      "batch_application_bytes": 632,
+      "samples": [
+        {
+          "message": "functional-10-0",
+          "acceptance_ms": 4.302277,
+          "batch_receipt_ms": 17.712365
+        },
+        {
+          "message": "functional-10-1",
+          "acceptance_ms": 2.708336,
+          "batch_receipt_ms": 13.285455
+        },
+        {
+          "message": "functional-10-2",
+          "acceptance_ms": 2.304215,
+          "batch_receipt_ms": 10.470841
+        },
+        {
+          "message": "functional-10-3",
+          "acceptance_ms": 2.637659,
+          "batch_receipt_ms": 8.080855
+        },
+        {
+          "message": "functional-10-4",
+          "acceptance_ms": 5.218794,
+          "batch_receipt_ms": 5.260323
+        }
+      ],
+      "server_stopped": true
+    }
+  ]
+}
