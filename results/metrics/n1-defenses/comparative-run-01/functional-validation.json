@@ -1,0 +1,286 @@
+{
+  "scope": "offline_functional_log_validation",
+  "results": [
+    {
+      "run": "baseline-01",
+      "condition": "baseline",
+      "sent": 5,
+      "legitimate_observed": 5,
+      "artificial_observed": 0,
+      "batch_size": 5,
+      "client_latency_samples_ms": [
+        230.002,
+        235.697,
+        225.224,
+        184.827,
+        191.222
+      ],
+      "mean_client_latency_ms": 213.3944
+    },
+    {
+      "run": "baseline-02",
+      "condition": "baseline",
+      "sent": 5,
+      "legitimate_observed": 5,
+      "artificial_observed": 0,
+      "batch_size": 5,
+      "client_latency_samples_ms": [
+        202.521,
+        184.34,
+        191.321,
+        220.749,
+        192.326
+      ],
+      "mean_client_latency_ms": 198.2514
+    },
+    {
+      "run": "baseline-03",
+      "condition": "baseline",
+      "sent": 5,
+      "legitimate_observed": 5,
+      "artificial_observed": 0,
+      "batch_size": 5,
+      "client_latency_samples_ms": [
+        192.856,
+        185.536,
+        181.943,
+        184.052,
+        216.955
+      ],
+      "mean_client_latency_ms": 192.2684
+    },
+    {
+      "run": "baseline-04",
+      "condition": "baseline",
+      "sent": 5,
+      "legitimate_observed": 5,
+      "artificial_observed": 0,
+      "batch_size": 5,
+      "client_latency_samples_ms": [
+        224.141,
+        186.006,
+        194.215,
+        207.921,
+        179.318
+      ],
+      "mean_client_latency_ms": 198.3202
+    },
+    {
+      "run": "baseline-05",
+      "condition": "baseline",
+      "sent": 5,
+      "legitimate_observed": 5,
+      "artificial_observed": 0,
+      "batch_size": 5,
+      "client_latency_samples_ms": [
+        210.222,
+        174.796,
+        170.291,
+        182.693,
+        210.496
+      ],
+      "mean_client_latency_ms": 189.6996
+    },
+    {
+      "run": "dummy-01",
+      "condition": "dummy",
+      "sent": 5,
+      "legitimate_observed": 5,
+      "artificial_observed": 2,
+      "batch_size": 7,
+      "client_latency_samples_ms": [
+        272.783,
+        184.99,
+        210.847,
+        207.038,
+        177.458
+      ],
+      "mean_client_latency_ms": 210.6232
+    },
+    {
+      "run": "dummy-02",
+      "condition": "dummy",
+      "sent": 5,
+      "legitimate_observed": 5,
+      "artificial_observed": 2,
+      "batch_size": 7,
+      "client_latency_samples_ms": [
+        228.391,
+        188.991,
+        185.707,
+        197.344,
+        191.731
+      ],
+      "mean_client_latency_ms": 198.4328
+    },
+    {
+      "run": "dummy-03",
+      "condition": "dummy",
+      "sent": 5,
+      "legitimate_observed": 5,
+      "artificial_observed": 2,
+      "batch_size": 7,
+      "client_latency_samples_ms": [
+        200.715,
+        185.621,
+        212.678,
+        187.609,
+        277.249
+      ],
+      "mean_client_latency_ms": 212.7744
+    },
+    {
+      "run": "dummy-04",
+      "condition": "dummy",
+      "sent": 5,
+      "legitimate_observed": 5,
+      "artificial_observed": 2,
+      "batch_size": 7,
+      "client_latency_samples_ms": [
+        214.779,
+        183.692,
+        177.867,
+        173.578,
+        220.905
+      ],
+      "mean_client_latency_ms": 194.1642
+    },
+    {
+      "run": "dummy-05",
+      "condition": "dummy",
+      "sent": 5,
+      "legitimate_observed": 5,
+      "artificial_observed": 2,
+      "batch_size": 7,
+      "client_latency_samples_ms": [
+        230.445,
+        199.497,
+        185.745,
+        180.393,
+        181.029
+      ],
+      "mean_client_latency_ms": 195.4218
+    },
+    {
+      "run": "heartbeat-01",
+      "condition": "heartbeat",
+      "sent": 5,
+      "legitimate_observed": 5,
+      "artificial_observed": 0,
+      "batch_size": 5,
+      "client_latency_samples_ms": [
+        193.737,
+        173.63,
+        175.584,
+        233.768,
+        175.327
+      ],
+      "mean_client_latency_ms": 190.4092
+    },
+    {
+      "run": "heartbeat-02",
+      "condition": "heartbeat",
+      "sent": 5,
+      "legitimate_observed": 5,
+      "artificial_observed": 0,
+      "batch_size": 5,
+      "client_latency_samples_ms": [
+        188.913,
+        184.628,
+        178.467,
+        174.789,
+        182.519
+      ],
+      "mean_client_latency_ms": 181.8632
+    },
+    {
+      "run": "heartbeat-03",
+      "condition": "heartbeat",
+      "sent": 5,
+      "legitimate_observed": 5,
+      "artificial_observed": 0,
+      "batch_size": 5,
+      "client_latency_samples_ms": [
+        226.107,
+        179.178,
+        296.844,
+        172.286,
+        177.874
+      ],
+      "mean_client_latency_ms": 210.4578
+    },
+    {
+      "run": "heartbeat-04",
+      "condition": "heartbeat",
+      "sent": 5,
+      "legitimate_observed": 5,
+      "artificial_observed": 0,
+      "batch_size": 5,
+      "client_latency_samples_ms": [
+        198.669,
+        177.066,
+        175.121,
+        170.121,
+        189.363
+      ],
+      "mean_client_latency_ms": 182.068
+    },
+    {
+      "run": "heartbeat-05",
+      "condition": "heartbeat",
+      "sent": 5,
+      "legitimate_observed": 5,
+      "artificial_observed": 0,
+      "batch_size": 5,
+      "client_latency_samples_ms": [
+        189.073,
+        173.885,
+        172.824,
+        171.609,
+        178.501
+      ],
+      "mean_client_latency_ms": 177.1784
+    }
+  ],
+  "summary": {
+    "baseline": {
+      "trials": 5,
+      "sent": 25,
+      "legitimate_observed": 25,
+      "artificial_observed": 0,
+      "message_overhead_percent": 0.0,
+      "client_latency_samples": 25,
+      "mean_client_latency_ms": 198.3868,
+      "median_client_latency_ms": 192.326,
+      "stdev_client_latency_ms": 18.632323580273074,
+      "end_to_end_latency_validated": false,
+      "security_effectiveness_evaluated": false
+    },
+    "dummy": {
+      "trials": 5,
+      "sent": 25,
+      "legitimate_observed": 25,
+      "artificial_observed": 10,
+      "message_overhead_percent": 40.0,
+      "client_latency_samples": 25,
+      "mean_client_latency_ms": 202.28328,
+      "median_client_latency_ms": 191.731,
+      "stdev_client_latency_ms": 27.1934768595338,
+      "end_to_end_latency_validated": false,
+      "security_effectiveness_evaluated": false
+    },
+    "heartbeat": {
+      "trials": 5,
+      "sent": 25,
+      "legitimate_observed": 25,
+      "artificial_observed": 0,
+      "message_overhead_percent": 0.0,
+      "client_latency_samples": 25,
+      "mean_client_latency_ms": 188.39532,
+      "median_client_latency_ms": 178.467,
+      "stdev_client_latency_ms": 27.529861344426223,
+      "end_to_end_latency_validated": false,
+      "security_effectiveness_evaluated": false
+    }
+  }
+}

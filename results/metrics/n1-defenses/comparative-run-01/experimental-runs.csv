@@ -1,0 +1,16 @@
+recorded_at_utc,run_id,condition,defense,threshold,attack_executed,confirmed_identification,legit_messages_sent,legit_messages_delivered,mean_individual_latency_ms,overhead_messages,overhead_pct,detection_alerts,false_alerts,run_dir
+2026-12-16T00:57:37.846131+00:00,baseline-01,Sem defesa,none,5,0,0,5,1,191.22200000286102,0,0.0,N/A,N/A,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/baseline-01
+2026-12-16T00:57:41.900747+00:00,baseline-02,Sem defesa,none,5,0,0,5,1,192.3259999975562,0,0.0,N/A,N/A,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/baseline-02
+2026-12-16T00:57:45.855803+00:00,baseline-03,Sem defesa,none,5,0,0,5,1,216.95500000566244,0,0.0,N/A,N/A,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/baseline-03
+2026-12-16T00:57:49.795763+00:00,baseline-04,Sem defesa,none,5,0,0,5,1,179.3179999962449,0,0.0,N/A,N/A,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/baseline-04
+2026-12-16T00:57:53.644329+00:00,baseline-05,Sem defesa,none,5,0,0,5,1,210.49600000679493,0,0.0,N/A,N/A,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/baseline-05
+2026-12-16T00:57:57.656811+00:00,dummy-01,Dummy,dummy,5,0,0,5,1,177.45799999684095,0,0.0,N/A,N/A,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/dummy-01
+2026-12-16T00:58:01.931155+00:00,dummy-02,Dummy,dummy,5,0,0,5,1,191.7309999987483,0,0.0,N/A,N/A,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/dummy-02
+2026-12-16T00:58:06.949772+00:00,dummy-03,Dummy,dummy,5,0,0,5,1,277.24899999797344,0,0.0,N/A,N/A,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/dummy-03
+2026-12-16T00:58:10.931074+00:00,dummy-04,Dummy,dummy,5,0,0,5,1,220.9050000011921,0,0.0,N/A,N/A,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/dummy-04
+2026-12-16T00:58:14.822980+00:00,dummy-05,Dummy,dummy,5,0,0,5,1,181.02899999916553,0,0.0,N/A,N/A,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/dummy-05
+2026-12-16T00:58:18.845794+00:00,heartbeat-01,Heartbeat,heartbeat,5,0,0,5,1,175.32699999958277,0,0.0,0,0,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/heartbeat-01
+2026-12-16T00:58:22.734939+00:00,heartbeat-02,Heartbeat,heartbeat,5,0,0,5,1,182.51899999380112,0,0.0,0,0,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/heartbeat-02
+2026-12-16T00:58:26.785234+00:00,heartbeat-03,Heartbeat,heartbeat,5,0,0,5,1,177.87399999797344,0,0.0,0,0,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/heartbeat-03
+2026-12-16T00:58:30.708725+00:00,heartbeat-04,Heartbeat,heartbeat,5,0,0,5,1,189.36299999803305,0,0.0,0,0,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/heartbeat-04
+2026-12-16T00:58:34.567204+00:00,heartbeat-05,Heartbeat,heartbeat,5,0,0,5,1,178.50100000202656,0,0.0,0,0,/mnt/c/Users/João Simões/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/heartbeat-05

@@ -1,0 +1,53 @@
+{
+  "total_recorded_runs": 15,
+  "conditions": {
+    "Sem defesa": {
+      "trials": 5,
+      "executed_attack_trials": 0,
+      "confirmed_identifications": 0,
+      "success_rate_pct": null,
+      "wilson_95_ci_pct": null,
+      "legit_delivered_total": 5,
+      "legit_sent_total": 25,
+      "mean_individual_latency_ms": 198.0634000018239,
+      "median_individual_latency_ms": 192.3259999975562,
+      "stdev_individual_latency_ms": 15.350689135284604,
+      "overhead_messages_mean": 0.0,
+      "overhead_pct_mean": 0.0,
+      "detection_alerts_total": null,
+      "false_alerts_total": null
+    },
+    "Dummy": {
+      "trials": 5,
+      "executed_attack_trials": 0,
+      "confirmed_identifications": 0,
+      "success_rate_pct": null,
+      "wilson_95_ci_pct": null,
+      "legit_delivered_total": 5,
+      "legit_sent_total": 25,
+      "mean_individual_latency_ms": 209.67439999878405,
+      "median_individual_latency_ms": 191.7309999987483,
+      "stdev_individual_latency_ms": 41.45139899704581,
+      "overhead_messages_mean": 0.0,
+      "overhead_pct_mean": 0.0,
+      "detection_alerts_total": null,
+      "false_alerts_total": null
+    },
+    "Heartbeat": {
+      "trials": 5,
+      "executed_attack_trials": 0,
+      "confirmed_identifications": 0,
+      "success_rate_pct": null,
+      "wilson_95_ci_pct": null,
+      "legit_delivered_total": 5,
+      "legit_sent_total": 25,
+      "mean_individual_latency_ms": 180.7167999982834,
+      "median_individual_latency_ms": 178.50100000202656,
+      "stdev_individual_latency_ms": 5.478273559039433,
+      "overhead_messages_mean": 0.0,
+      "overhead_pct_mean": 0.0,
+      "detection_alerts_total": 0,
+      "false_alerts_total": 0
+    }
+  }
+}

@@ -1,0 +1,5 @@
+55dfecad3f7dde4e9b90c7560bfb6bc21493d420c666a455c06dca7985d0be4a  experiments/n1-defenses/comparative-run-01.md
+c58fb13754c95ae69f613d1cf1c40b47dd2b416a683f9a29b3e8034e35938853  results/metrics/n1-defenses/comparative-run-01/experimental-runs.csv
+fb8da99af0039a25ed352802bca1c3ace187faf48a96d8c8d1459f6bd0ea3331  results/metrics/n1-defenses/comparative-run-01/experimental-runs.json
+f38a7bd49cd94a4cc16d89818b62b70be3ba3794481678b2acb5e23c43394498  results/metrics/n1-defenses/comparative-run-01/defensive-evaluation-summary.json
+9f6ab3050cdca298fb865b01f968aac77596ab8474a2c21cfd87ea6e05e54fe4  results/metrics/n1-defenses/comparative-run-01/functional-validation.json

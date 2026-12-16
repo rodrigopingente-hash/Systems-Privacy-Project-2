@@ -61,3 +61,11 @@ results/metrics/improved-correlation/robustness-summary.csv -text whitespace=cr-
 results/validation/docker-lab7/environment.txt -text -whitespace
 
 results/metrics/n1-defenses/experimental-runs.csv -text whitespace=cr-at-eol
+
+results/metrics/n1-defenses/comparative-run-01/experimental-runs.csv -text whitespace=cr-at-eol
+
+results/metrics/n1-defenses/comparative-run-01/experimental-runs.json -text whitespace=cr-at-eol
+
+results/metrics/n1-defenses/comparative-run-01/defensive-evaluation-summary.json -text whitespace=cr-at-eol
+
+results/metrics/n1-defenses/comparative-run-01/functional-validation.json -text whitespace=cr-at-eol
