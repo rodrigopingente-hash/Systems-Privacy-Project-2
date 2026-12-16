@@ -1,3 +1,110 @@
-% Tor, Shadow, Tornettools e threshold mixes.
-% IPAT, Pearson, cross-correlation e Spearman.
-% Ataques N-1 e mecanismos de defesa.
+\subsection{Encaminhamento Tor e simulação}
+
+O Tor utiliza circuitos compostos por vários nós,
+sendo normalmente considerados um nó de entrada,
+um nó intermédio e um nó de saída. Cada nó possui
+informação limitada sobre o percurso completo da
+comunicação~\cite{dingledine2004tor}.
+
+O Shadow permite executar aplicações reais num
+ambiente de rede simulado, controlando características
+como a latência e a capacidade das ligações.
+O TGen permite gerar tráfego experimental, enquanto
+o Tornettools auxilia na construção de topologias
+Tor representativas de dados históricos da rede.
+
+\subsection{Intervalos temporais entre pacotes}
+
+Os intervalos temporais entre chegadas de pacotes,
+designados por \textit{Inter-Packet Arrival Times}
+(IPAT), são obtidos a partir dos instantes de captura.
+
+Para uma sequência de $n$ pacotes, com instantes
+$t_1,\ldots,t_n$, define-se:
+
+\begin{equation}
+    \Delta t_i = t_{i+1}-t_i,
+    \qquad i=1,\ldots,n-1.
+\end{equation}
+
+Uma sequência de $n$ pacotes origina, portanto,
+$n-1$ intervalos. Os intervalos nulos são preservados,
+uma vez que podem resultar das características
+temporais da captura.
+
+\subsection{Métricas de correlação}
+
+O coeficiente de Pearson mede a associação linear
+entre duas variáveis. Para duas sequências $x$ e $y$
+de igual comprimento, é definido por:
+
+\begin{equation}
+r =
+\frac{
+\sum_i(x_i-\bar{x})(y_i-\bar{y})
+}{
+\sqrt{
+\sum_i(x_i-\bar{x})^2
+\sum_i(y_i-\bar{y})^2
+}
+}.
+\end{equation}
+
+O coeficiente varia entre $-1$ e $1$. Um valor
+próximo de zero indica uma associação linear reduzida,
+mas não demonstra independência estatística.
+
+A correlação cruzada permite estudar a associação
+entre sequências considerando diferentes deslocamentos.
+No caso particular de sequências de igual comprimento,
+a implementação utilizada considera apenas o
+deslocamento nulo.
+
+O coeficiente de Spearman~\cite{spearman1904correlation}
+é calculado a partir das posições ordenadas dos valores,
+permitindo medir associações monotónicas que não
+necessitam de ser lineares.
+
+As métricas não são definidas quando uma das
+sequências apresenta variância nula.
+
+\subsection{Redes de mistura e conjunto de anonimato}
+
+Uma rede de mistura baseada num limiar acumula
+mensagens antes de proceder à sua entrega.
+O conjunto de anonimato representa os participantes
+ou mensagens que não podem ser distinguidos entre
+si nas condições consideradas.
+
+Num modelo simplificado com $A$ candidatos
+equiprováveis, a entropia do conjunto é dada por:
+
+\begin{equation}
+    H = \log_2 A.
+\end{equation}
+
+Esta expressão depende do pressuposto de
+equiprobabilidade e não constitui uma medida direta
+do anonimato observado numa implementação real.
+
+\subsection{Padding e mecanismos de monitorização}
+
+O \textit{padding} consiste na introdução de tráfego
+adicional com o objetivo de alterar características
+observáveis da comunicação. A sua utilização implica
+um compromisso entre a alteração dos padrões de
+tráfego e o consumo adicional de recursos.
+
+As mensagens artificiais aplicadas às redes de
+mistura seguem um princípio semelhante. Contudo,
+a sua utilidade como mecanismo de anonimato depende
+da dificuldade de as distinguir das mensagens
+legítimas.
+
+Os \textit{heartbeats}, por outro lado, permitem
+monitorizar a continuidade da comunicação através
+de mensagens periódicas. A ausência de uma confirmação
+dentro de um intervalo definido pode originar um
+alerta. Esse alerta representa uma possível anomalia,
+não sendo suficiente para demonstrar a existência
+de um ataque.

@@ -1,2 +1,63 @@
-% Literatura científica sobre anonimato e correlação temporal.
-% Padding, mix networks e mecanismos de deteção.
+\subsection{Redes de anonimato e análise de tráfego}
+
+Chaum~\cite{chaum1981mix} apresentou o conceito de
+redes de mistura como forma de dificultar a associação
+entre emissores e destinatários. A reorganização das
+mensagens constitui um elemento importante desta
+abordagem, embora a sua eficácia dependa das condições
+em que o sistema funciona.
+
+O Tor~\cite{dingledine2004tor} segue uma abordagem
+diferente, baseada no encaminhamento através de
+vários nós e na utilização de cifragem em camadas.
+A sua arquitetura procura conciliar anonimato com
+uma latência adequada a aplicações interativas.
+
+Murdoch e Danezis~\cite{murdoch2005traffic}
+demonstraram a relevância da análise de tráfego
+no estudo das limitações do Tor. O presente trabalho
+parte desta problemática para comparar métricas
+estatísticas aplicadas a características temporais.
+
+\subsection{Mecanismos de proteção}
+
+A introdução de tráfego adicional é uma das abordagens
+utilizadas para dificultar a análise dos padrões de
+comunicação. Juarez et al.~\cite{juarez2016wtfpad}
+apresentaram uma defesa baseada em \textit{padding}
+adaptativo, procurando limitar os custos associados
+à proteção contra \textit{website fingerprinting}.
+
+Embora exista uma relação entre essa problemática
+e a análise temporal considerada neste trabalho,
+os respetivos objetivos e modelos experimentais
+não são equivalentes. As estratégias aqui avaliadas
+são modelos simplificados, não constituindo uma
+implementação integral do mecanismo WTF-PAD.
+
+Relativamente às redes de mistura, Serjantov et
+al.~\cite{serjantov2002mix} estudaram ataques ativos
+contra diferentes tipos de sistemas de mistura.
+O presente trabalho considera um cenário experimental
+mais restrito, avaliando o funcionamento de mensagens
+artificiais e mecanismos de deteção de interrupções.
+
+\subsection{Experimentação e validade dos resultados}
+
+O Shadow foi desenvolvido para permitir experiências
+controladas com aplicações de rede, incluindo o
+Tor~\cite{jansen2012shadow,jansen2022simulation}.
+A utilização de simulação facilita a repetição de
+experiências e o controlo das condições experimentais.
+
+Contudo, a possibilidade de repetir uma experiência
+não garante, por si só, a validade estatística das
+conclusões. Jansen et al.~\cite{jansen2021inference}
+destacam a importância de considerar a variabilidade
+dos resultados em experiências com o Tor.
+
+Neste trabalho, procurou-se seguir esse princípio
+através da utilização de sementes pseudoaleatórias
+registadas, repetições experimentais e da separação
+entre resultados simulados, validações funcionais
+e observações obtidas a partir de capturas de tráfego.

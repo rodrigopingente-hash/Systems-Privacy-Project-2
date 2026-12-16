@@ -1,2 +1,57 @@
-% Contextualização, motivação e problema de investigação.
-% Objetivos, contribuições e organização do artigo.
+A utilização de mecanismos de cifragem permite proteger
+o conteúdo das comunicações, mas não garante, por si só,
+o anonimato dos seus participantes. Mesmo quando um
+observador não consegue interpretar as mensagens
+transmitidas, características como o volume de tráfego,
+a frequência de envio e os intervalos temporais entre
+pacotes podem revelar informação sobre uma comunicação.
+
+As redes de anonimato procuram reduzir a possibilidade
+de estabelecer uma relação entre um emissor e um
+destinatário. Entre as abordagens existentes encontram-se
+as redes de mistura, inicialmente propostas por
+Chaum~\cite{chaum1981mix}, e o encaminhamento em camadas
+utilizado pelo Tor~\cite{dingledine2004tor}. Apesar das
+diferenças entre estas abordagens, ambas apresentam
+limitações perante determinados modelos de adversário.
+
+No caso do Tor, a necessidade de manter uma latência
+reduzida torna particularmente relevante a análise das
+características temporais do tráfego. Nas redes de
+mistura, a manipulação das condições de funcionamento
+do sistema pode comprometer o conjunto de anonimato
+dos participantes.
+
+O objetivo deste trabalho consiste em estudar estas
+duas classes de ameaças e avaliar mecanismos que
+permitam reduzir os riscos associados. Para esse efeito,
+foram construídos ambientes experimentais isolados,
+desenvolvidas ferramentas de análise estatística e
+implementados mecanismos de geração de tráfego
+adicional e de monitorização de comunicações.
+
+As principais contribuições do trabalho são:
+
+\begin{itemize}
+    \item A construção de ambientes experimentais
+    Tor com Docker e Shadow, permitindo estudar
+    diferentes condições de funcionamento.
+
+    \item A implementação e comparação de métricas
+    de correlação temporal, incluindo uma avaliação
+    da sua sensibilidade ao ruído.
+
+    \item A avaliação de três estratégias de
+    \textit{padding}, considerando as alterações
+    temporais e o custo adicional de comunicação.
+
+    \item O estudo de ataques N-1 em redes de mistura
+    e a validação funcional de mecanismos defensivos
+    baseados em mensagens artificiais e
+    \textit{heartbeats}.
+\end{itemize}
+
+O trabalho procura identificar os benefícios e as
+limitações destas técnicas, sem assumir que a alteração
+dos padrões temporais ou a deteção de interrupções
+constitui, isoladamente, uma garantia de anonimato.

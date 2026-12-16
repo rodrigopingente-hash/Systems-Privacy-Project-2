@@ -1,2 +1,60 @@
-% Arquitetura experimental e entidades participantes.
-% Modelo de ameaça e pressupostos.
+O trabalho considera dois modelos de comunicação
+distintos: uma rede baseada no encaminhamento Tor
+e uma rede de mistura baseada num limiar de mensagens.
+
+\subsection{Rede Tor}
+
+No primeiro modelo, um cliente estabelece uma
+comunicação com um servidor através de um circuito
+constituído por vários nós intermédios. As autoridades
+de diretório disponibilizam informação sobre os nós
+da rede, permitindo aos clientes estabelecer circuitos.
+
+O ambiente experimental foi construído através de
+uma rede Docker isolada e complementado com experiências
+realizadas no simulador Shadow. Esta separação permite
+estudar o funcionamento dos componentes numa rede
+local e observar o comportamento de topologias
+simuladas de maior dimensão.
+
+Considera-se um adversário passivo com capacidade
+de observar características temporais do tráfego em
+diferentes pontos da comunicação. Não se assume que
+este adversário consiga decifrar o conteúdo transmitido
+ou comprometer os mecanismos criptográficos do Tor.
+
+O objetivo de segurança consiste em reduzir a informação
+que pode ser inferida a partir dos padrões temporais,
+mantendo um custo de comunicação aceitável.
+
+\subsection{Rede de mistura}
+
+O segundo modelo é constituído por emissores,
+destinatários, um proxy e um servidor de mistura.
+O servidor acumula mensagens até atingir um limiar
+predefinido, reorganizando posteriormente a sua ordem
+antes da entrega.
+
+Neste cenário considera-se um adversário ativo capaz
+de interferir com a disponibilidade das mensagens.
+O estudo centra-se no impacto que essa interferência
+pode ter sobre o conjunto de anonimato.
+
+São considerados dois mecanismos defensivos:
+a introdução de mensagens artificiais e a monitorização
+da continuidade da comunicação através de
+\textit{heartbeats}.
+
+\subsection{Pressupostos e objetivos}
+
+Todas as experiências foram realizadas em ambientes
+controlados, utilizando participantes e dados de teste.
+Não foram efetuadas experiências sobre utilizadores
+da rede Tor pública.
+
+A avaliação considera três dimensões principais:
+a proteção da informação temporal, a continuidade
+das comunicações e o custo introduzido pelos mecanismos
+defensivos. Estes objetivos são avaliados separadamente,
+uma vez que a melhoria de uma dimensão não implica
+necessariamente uma melhoria das restantes.
