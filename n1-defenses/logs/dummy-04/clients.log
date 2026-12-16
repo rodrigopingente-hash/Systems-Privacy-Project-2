@@ -1,0 +1,16 @@
+LEGIT_SENT_COUNT: 5
+MSG_SENT id=msg-1 ts_ms=40418203.936
+{"type": "ok"}
+MSG_LATENCY_MS id=msg-1: 214.779
+MSG_SENT id=msg-2 ts_ms=40418525.918
+{"type": "ok"}
+MSG_LATENCY_MS id=msg-2: 183.692
+MSG_SENT id=msg-3 ts_ms=40418820.496
+{"type": "ok"}
+MSG_LATENCY_MS id=msg-3: 177.867
+MSG_SENT id=msg-4 ts_ms=40419096.622
+{"type": "ok"}
+MSG_LATENCY_MS id=msg-4: 173.578
+MSG_SENT id=msg-5 ts_ms=40419392.703
+{"type": "ok"}
+MSG_LATENCY_MS id=msg-5: 220.905

@@ -1,0 +1,11 @@
+[bob] Waiting for next batch from mix at 127.0.0.1:9108…
+[bob] Batch arrived — 7 messages total, 2 addressed to you.
+
+  → YOU  from='eve'         to='bob'         body='msg-4'
+         from='bob'         to='carol'       body='msg-1'
+         from='carol'       to='dave'        body='msg-2'
+  → YOU  from='alice'       to='bob'         body='msg-5'
+         from='synthetic-mix'  to='synthetic-sink'  body='synthetic-test-message'
+         from='dave'        to='alice'       body='msg-3'
+         from='synthetic-mix'  to='synthetic-sink'  body='synthetic-test-message'
+MSG_DELIVERED id=msg-5 ts_ms=40419613.608
