@@ -1,0 +1,21 @@
+{
+  "recorded_at_utc": "2026-12-15T23:31:37.667830+00:00",
+  "run_id": "run-04",
+  "condition": "baseline",
+  "defense": "none",
+  "threshold": 5,
+  "run_dir": "/mnt/c/Users/Jo\u00e3o Sim\u00f5es/Desktop/RODRIGO/Systems Privacy Project 2/n1-defenses/logs/run-04",
+  "log_files_count": 5,
+  "neutral_control_used": 1,
+  "attack_observed": 0,
+  "alerts_count": 0,
+  "trial_duration_ms_samples": [
+    1846.293
+  ],
+  "mean_trial_duration_ms": 1846.293,
+  "end_to_end_latency_ms_samples": [],
+  "mean_end_to_end_latency_ms": null,
+  "dummy_token_occurrences_receiver": 0,
+  "unique_dummy_identifiers_count": 0,
+  "unique_dummy_identifiers": []
+}

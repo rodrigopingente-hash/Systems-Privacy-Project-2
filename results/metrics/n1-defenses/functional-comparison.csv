@@ -1,0 +1,3 @@
+condition,trials,accepted_messages,observed_batch_messages,additional_messages,message_overhead_percent,mean_trial_duration_ms,trial_duration_stdev_ms,mean_end_to_end_latency_ms,attack_success_rate
+baseline,5,25,25,0,0.0,1791.6988,58.5660598017315,,
+dummy,5,25,35,10,40.0,1754.5468,39.69394178838881,,

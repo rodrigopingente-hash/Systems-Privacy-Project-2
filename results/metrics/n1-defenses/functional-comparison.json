@@ -1,0 +1,38 @@
+{
+  "evaluation_type": "functional_comparison",
+  "neutral_control_used": true,
+  "total_trials": 10,
+  "source": "experiments/n1-defenses/functional-comparison-validation.md",
+  "conditions": [
+    {
+      "condition": "baseline",
+      "trials": 5,
+      "accepted_messages": 25,
+      "observed_batch_messages": 25,
+      "additional_messages": 0,
+      "message_overhead_percent": 0.0,
+      "mean_trial_duration_ms": 1791.6988,
+      "trial_duration_stdev_ms": 58.5660598017315,
+      "mean_end_to_end_latency_ms": null,
+      "attack_success_rate": null
+    },
+    {
+      "condition": "dummy",
+      "trials": 5,
+      "accepted_messages": 25,
+      "observed_batch_messages": 35,
+      "additional_messages": 10,
+      "message_overhead_percent": 40.0,
+      "mean_trial_duration_ms": 1754.5468,
+      "trial_duration_stdev_ms": 39.69394178838881,
+      "mean_end_to_end_latency_ms": null,
+      "attack_success_rate": null
+    }
+  ],
+  "limitations": [
+    "Manually validated aggregate evidence.",
+    "Trial duration is not end-to-end latency.",
+    "Message overhead is not byte overhead.",
+    "Security effectiveness was not evaluated."
+  ]
+}

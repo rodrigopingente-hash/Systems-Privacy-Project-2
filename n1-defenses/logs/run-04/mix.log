@@ -1,0 +1,20 @@
+23:31:33  [MIX]  INFO     Mix server listening on 127.0.0.1:9000  (threshold=5)
+23:31:33  [MIX]  INFO     Waiting for messages…
+23:31:34  [MIX]  INFO     Connection from 127.0.0.1:39342
+23:31:34  [MIX]  INFO     Connection from 127.0.0.1:39358
+23:31:34  [MIX]  INFO     Waiter registered for recipient=_proxy_ (1 total waiters)
+23:31:35  [MIX]  INFO     Connection from 127.0.0.1:39360
+23:31:35  [MIX]  INFO     Waiter registered for recipient=bob (2 total waiters)
+23:31:35  [MIX]  INFO     Connection from 127.0.0.1:39370
+23:31:35  [MIX]  INFO     Pool: 1/5  (new msg id=bd5e6e57 from=bob to=carol)
+23:31:35  [MIX]  INFO     Connection from 127.0.0.1:39386
+23:31:35  [MIX]  INFO     Pool: 2/5  (new msg id=0d20073d from=carol to=dave)
+23:31:36  [MIX]  INFO     Connection from 127.0.0.1:39392
+23:31:36  [MIX]  INFO     Pool: 3/5  (new msg id=72e55317 from=dave to=alice)
+23:31:36  [MIX]  INFO     Connection from 127.0.0.1:39400
+23:31:36  [MIX]  INFO     Pool: 4/5  (new msg id=27bfca0c from=eve to=bob)
+23:31:36  [MIX]  INFO     Connection from 127.0.0.1:54038
+23:31:36  [MIX]  INFO     Pool: 5/5  (new msg id=f47afcd0 from=alice to=bob)
+23:31:36  [MIX]  INFO     *** BATCH #1 FIRED — 5 messages (shuffled order) ***
+23:31:36  [MIX]  INFO     Delivered batch of 5 msgs to recipient=_proxy_
+23:31:36  [MIX]  INFO     Delivered batch of 5 msgs to recipient=bob

@@ -1,0 +1,507 @@
+{
+  "evaluation_type": "local_serialization_benchmark",
+  "total_trials": 60,
+  "summary": {
+    "0": {
+      "repetitions": 30,
+      "original_messages": 150,
+      "mean_serialized_bytes": 316,
+      "mean_processing_us": 6.4686,
+      "median_processing_us": 5.077,
+      "stdev_processing_us": 5.520120211084863
+    },
+    "2": {
+      "repetitions": 30,
+      "original_messages": 150,
+      "mean_serialized_bytes": 460,
+      "mean_processing_us": 6.6634,
+      "median_processing_us": 6.1385000000000005,
+      "stdev_processing_us": 1.9374008824480144
+    }
+  },
+  "serialized_byte_overhead_percent": 45.56962025316456,
+  "network_latency_measured": false,
+  "security_effectiveness_evaluated": false,
+  "trials": [
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 35.042,
+      "repetition": 1
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 15.932,
+      "repetition": 1
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 10.169,
+      "repetition": 2
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 6.35,
+      "repetition": 2
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 6.291,
+      "repetition": 3
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 6.746,
+      "repetition": 3
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 6.191,
+      "repetition": 4
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 4.99,
+      "repetition": 4
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 5.127,
+      "repetition": 5
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 6.475,
+      "repetition": 5
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 6.127,
+      "repetition": 6
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 5.551,
+      "repetition": 6
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 5.096,
+      "repetition": 7
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 6.196,
+      "repetition": 7
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 6.15,
+      "repetition": 8
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 5.044,
+      "repetition": 8
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 4.881,
+      "repetition": 9
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 5.922,
+      "repetition": 9
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 6.175,
+      "repetition": 10
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 5.287,
+      "repetition": 10
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 6.658,
+      "repetition": 11
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 6.156,
+      "repetition": 11
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 5.825,
+      "repetition": 12
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 4.973,
+      "repetition": 12
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 5.183,
+      "repetition": 13
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 6.002,
+      "repetition": 13
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 6.229,
+      "repetition": 14
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 4.912,
+      "repetition": 14
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 4.749,
+      "repetition": 15
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 5.773,
+      "repetition": 15
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 5.878,
+      "repetition": 16
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 4.809,
+      "repetition": 16
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 4.772,
+      "repetition": 17
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 5.99,
+      "repetition": 17
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 5.776,
+      "repetition": 18
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 4.74,
+      "repetition": 18
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 4.805,
+      "repetition": 19
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 5.823,
+      "repetition": 19
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 7.427,
+      "repetition": 20
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 5.748,
+      "repetition": 20
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 10.534,
+      "repetition": 21
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 6.6,
+      "repetition": 21
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 6.189,
+      "repetition": 22
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 5.099,
+      "repetition": 22
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 4.747,
+      "repetition": 23
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 5.98,
+      "repetition": 23
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 6.014,
+      "repetition": 24
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 4.915,
+      "repetition": 24
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 5.018,
+      "repetition": 25
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 5.956,
+      "repetition": 25
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 6.047,
+      "repetition": 26
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 7.501,
+      "repetition": 26
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 5.087,
+      "repetition": 27
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 6.051,
+      "repetition": 27
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 7.406,
+      "repetition": 28
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 4.917,
+      "repetition": 28
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 5.067,
+      "repetition": 29
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 6.651,
+      "repetition": 29
+    },
+    {
+      "dummy_count": 2,
+      "batch_size": 7,
+      "original_messages": 5,
+      "serialized_bytes": 460,
+      "processing_us": 6.046,
+      "repetition": 30
+    },
+    {
+      "dummy_count": 0,
+      "batch_size": 5,
+      "original_messages": 5,
+      "serialized_bytes": 316,
+      "processing_us": 6.165,
+      "repetition": 30
+    }
+  ]
+}

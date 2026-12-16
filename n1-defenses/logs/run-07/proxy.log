@@ -1,0 +1,17 @@
+23:31:47  [PROXY]  INFO     Proxy listening on 127.0.0.1:9001
+23:31:47  [PROXY]  INFO     Batch listener registered with mix
+23:31:47  [PROXY]  INFO     Forwarding to mix at 127.0.0.1:9000
+23:31:47  [PROXY]  INFO     Attack server at http://127.0.0.1:8080
+23:31:47  [PROXY]  INFO     Waiting for connections…
+23:31:48  [PROXY]  INFO     INTERCEPT  from='bob'  to='carol'
+23:31:48  [PROXY]  INFO     → FORWARD  from='bob'
+23:31:48  [PROXY]  INFO     INTERCEPT  from='carol'  to='dave'
+23:31:48  [PROXY]  INFO     → FORWARD  from='carol'
+23:31:48  [PROXY]  INFO     INTERCEPT  from='dave'  to='alice'
+23:31:48  [PROXY]  INFO     → FORWARD  from='dave'
+23:31:48  [PROXY]  INFO     INTERCEPT  from='eve'  to='bob'
+23:31:48  [PROXY]  INFO     → FORWARD  from='eve'
+23:31:49  [PROXY]  INFO     INTERCEPT  from='alice'  to='bob'
+23:31:49  [PROXY]  INFO     → FORWARD  from='alice'
+23:31:49  [PROXY]  INFO     Batch #1 received (5 messages) — notifying attack server
+23:31:50  [PROXY]  WARNING  Batch listener lost connection: Mix closed listener connection — reconnecting

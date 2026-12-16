@@ -1,0 +1,513 @@
+{
+  "evaluation_type": "local_tcp_payload_benchmark",
+  "localhost_only": true,
+  "total_trials": 60,
+  "mix_protocol_evaluated": false,
+  "security_effectiveness_evaluated": false,
+  "summary": {
+    "316": {
+      "repetitions": 30,
+      "confirmed_deliveries": 30,
+      "mean_ms": 0.0828488,
+      "median_ms": 0.057243,
+      "stdev_ms": 0.05644535838429086,
+      "minimum_ms": 0.043343,
+      "maximum_ms": 0.261978,
+      "p95_ms": 0.245164,
+      "application_bytes_per_trial": 318
+    },
+    "460": {
+      "repetitions": 30,
+      "confirmed_deliveries": 30,
+      "mean_ms": 0.09117306666666666,
+      "median_ms": 0.06800149999999999,
+      "stdev_ms": 0.05529932192945471,
+      "minimum_ms": 0.048204,
+      "maximum_ms": 0.256661,
+      "p95_ms": 0.229457,
+      "application_bytes_per_trial": 462
+    }
+  },
+  "trials": [
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.245164,
+      "delivery_confirmed": true,
+      "repetition": 1
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.162136,
+      "delivery_confirmed": true,
+      "repetition": 1
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.140031,
+      "delivery_confirmed": true,
+      "repetition": 2
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.153297,
+      "delivery_confirmed": true,
+      "repetition": 2
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.126298,
+      "delivery_confirmed": true,
+      "repetition": 3
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.256661,
+      "delivery_confirmed": true,
+      "repetition": 3
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.111223,
+      "delivery_confirmed": true,
+      "repetition": 4
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.16503,
+      "delivery_confirmed": true,
+      "repetition": 4
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.084394,
+      "delivery_confirmed": true,
+      "repetition": 5
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.099511,
+      "delivery_confirmed": true,
+      "repetition": 5
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.229457,
+      "delivery_confirmed": true,
+      "repetition": 6
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.261978,
+      "delivery_confirmed": true,
+      "repetition": 6
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.091196,
+      "delivery_confirmed": true,
+      "repetition": 7
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.123969,
+      "delivery_confirmed": true,
+      "repetition": 7
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.149011,
+      "delivery_confirmed": true,
+      "repetition": 8
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.108656,
+      "delivery_confirmed": true,
+      "repetition": 8
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.11369,
+      "delivery_confirmed": true,
+      "repetition": 9
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.072107,
+      "delivery_confirmed": true,
+      "repetition": 9
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.05103,
+      "delivery_confirmed": true,
+      "repetition": 10
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.047708,
+      "delivery_confirmed": true,
+      "repetition": 10
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.04859,
+      "delivery_confirmed": true,
+      "repetition": 11
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.16953,
+      "delivery_confirmed": true,
+      "repetition": 11
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.059105,
+      "delivery_confirmed": true,
+      "repetition": 12
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.056213,
+      "delivery_confirmed": true,
+      "repetition": 12
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.063288,
+      "delivery_confirmed": true,
+      "repetition": 13
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.052442,
+      "delivery_confirmed": true,
+      "repetition": 13
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.082143,
+      "delivery_confirmed": true,
+      "repetition": 14
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.057853,
+      "delivery_confirmed": true,
+      "repetition": 14
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.050125,
+      "delivery_confirmed": true,
+      "repetition": 15
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.061441,
+      "delivery_confirmed": true,
+      "repetition": 15
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.050488,
+      "delivery_confirmed": true,
+      "repetition": 16
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.047459,
+      "delivery_confirmed": true,
+      "repetition": 16
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.049916,
+      "delivery_confirmed": true,
+      "repetition": 17
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.068744,
+      "delivery_confirmed": true,
+      "repetition": 17
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.049156,
+      "delivery_confirmed": true,
+      "repetition": 18
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.068903,
+      "delivery_confirmed": true,
+      "repetition": 18
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.073075,
+      "delivery_confirmed": true,
+      "repetition": 19
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.050175,
+      "delivery_confirmed": true,
+      "repetition": 19
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.050789,
+      "delivery_confirmed": true,
+      "repetition": 20
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.050988,
+      "delivery_confirmed": true,
+      "repetition": 20
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.043343,
+      "delivery_confirmed": true,
+      "repetition": 21
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.050612,
+      "delivery_confirmed": true,
+      "repetition": 21
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.048204,
+      "delivery_confirmed": true,
+      "repetition": 22
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.044857,
+      "delivery_confirmed": true,
+      "repetition": 22
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.0491,
+      "delivery_confirmed": true,
+      "repetition": 23
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.048531,
+      "delivery_confirmed": true,
+      "repetition": 23
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.048628,
+      "delivery_confirmed": true,
+      "repetition": 24
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.048558,
+      "delivery_confirmed": true,
+      "repetition": 24
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.049198,
+      "delivery_confirmed": true,
+      "repetition": 25
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.048897,
+      "delivery_confirmed": true,
+      "repetition": 25
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.067259,
+      "delivery_confirmed": true,
+      "repetition": 26
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.056633,
+      "delivery_confirmed": true,
+      "repetition": 26
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.064991,
+      "delivery_confirmed": true,
+      "repetition": 27
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.097972,
+      "delivery_confirmed": true,
+      "repetition": 27
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.104406,
+      "delivery_confirmed": true,
+      "repetition": 28
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.054201,
+      "delivery_confirmed": true,
+      "repetition": 28
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.050719,
+      "delivery_confirmed": true,
+      "repetition": 29
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.062382,
+      "delivery_confirmed": true,
+      "repetition": 29
+    },
+    {
+      "payload_bytes": 460,
+      "ack_bytes": 2,
+      "application_bytes": 462,
+      "round_trip_ms": 0.069152,
+      "delivery_confirmed": true,
+      "repetition": 30
+    },
+    {
+      "payload_bytes": 316,
+      "ack_bytes": 2,
+      "application_bytes": 318,
+      "round_trip_ms": 0.060043,
+      "delivery_confirmed": true,
+      "repetition": 30
+    }
+  ]
+}

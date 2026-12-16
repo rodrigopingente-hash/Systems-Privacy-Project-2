@@ -1,0 +1,15 @@
+{
+  "recorded_at_utc": "2026-12-15T23:18:42.335272+00:00",
+  "run_id": "run-02",
+  "condition": "dummy",
+  "defense": "dummy",
+  "threshold": 5,
+  "run_dir": "n1-defenses/logs/run-02",
+  "log_files_count": 5,
+  "attack_observed": 0,
+  "alerts_count": 0,
+  "latency_samples_ms": [],
+  "mean_latency_ms": null,
+  "max_dummies_logged": 0,
+  "max_messages_logged": 23
+}
