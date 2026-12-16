@@ -1,2 +1,52 @@
-% Síntese das contribuições demonstradas.
-% Limitações e trabalho futuro.
+Este trabalho permitiu estudar diferentes ameaças
+ao anonimato em sistemas de comunicação, com
+particular atenção à análise temporal do tráfego
+e às vulnerabilidades das redes de mistura.
+
+A construção dos ambientes experimentais com Docker
+e Shadow permitiu estudar o funcionamento do Tor
+em condições controladas. A automatização das
+configurações e a preservação dos resultados
+contribuíram para a reprodutibilidade das experiências.
+
+Na comparação das métricas de correlação, verificou-se
+que Spearman apresenta vantagens na análise de
+associações monotónicas não lineares. No entanto,
+os resultados de classificação não demonstraram
+uma superioridade generalizada relativamente
+a Pearson.
+
+Relativamente às estratégias de padding, o modelo
+adaptativo apresentou um compromisso favorável
+entre o tráfego adicional e a redução dos maiores
+intervalos temporais em determinados perfis.
+Contudo, a alteração destes intervalos não demonstra,
+por si só, uma melhoria do anonimato.
+
+Nas redes de mistura, a introdução de mensagens
+artificiais permitiu preservar a entrega das
+mensagens legítimas nos ensaios realizados.
+O mecanismo de heartbeats permitiu identificar
+confirmações ausentes ou atrasadas, embora não
+permita distinguir diretamente um ataque de um
+atraso legítimo.
+
+As principais limitações do trabalho estão
+relacionadas com a ausência de correspondência
+inequívoca entre os fluxos capturados, as restrições
+de armazenamento durante a simulação de maior
+dimensão e a insuficiência de ensaios adversariais
+comparáveis para avaliar a eficácia das defesas.
+
+Como trabalho futuro, seria relevante realizar
+experiências com correspondências verificáveis
+entre fluxos, avaliar mecanismos de padding em
+tempo real e desenvolver mensagens artificiais
+que não sejam facilmente distinguíveis das
+mensagens legítimas.
+
+De forma geral, os resultados obtidos mostram
+a importância de considerar não apenas o
+funcionamento dos mecanismos de proteção, mas
+também os seus custos, a eficácia experimental
+e as limitações das metodologias utilizadas.
