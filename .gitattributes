@@ -59,3 +59,5 @@ results/metrics/improved-correlation/robustness-evaluations.csv -text whitespace
 results/metrics/improved-correlation/robustness-summary.csv -text whitespace=cr-at-eol
 
 results/validation/docker-lab7/environment.txt -text -whitespace
+
+results/metrics/n1-defenses/experimental-runs.csv -text whitespace=cr-at-eol
