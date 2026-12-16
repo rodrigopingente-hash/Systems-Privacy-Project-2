@@ -3,6 +3,27 @@ a distinguir a validação da infraestrutura, a
 comparação estatística e a avaliação funcional
 dos mecanismos defensivos.
 
+\subsection{Ambiente experimental}
+
+As experiências foram realizadas num computador
+com processador Intel Core Ultra 7 165H, utilizando
+Ubuntu 24.04.5 LTS através de WSL2, com uma
+capacidade de memória de aproximadamente 15 GiB
+atribuída ao ambiente Linux.
+
+A infraestrutura Docker utilizou Docker Engine
+29.10.1, Docker Compose 5.8.1 e Tor 0.4.9.18.
+As experiências de simulação utilizaram Shadow
+3.3.0, Tor 0.4.8.18 e TGen 1.1.2.
+
+A análise estatística foi desenvolvida em Python
+3.12.3, recorrendo a Scapy 2.8.0, NumPy 2.5.5
+e SciPy 1.18.1.
+
+A distinção entre as versões do Tor utilizadas
+nos dois ambientes é relevante para a reprodução
+das experiências.
+
 \subsection{Validação dos ambientes Tor}
 
 A rede Docker foi validada através do estabelecimento
@@ -126,6 +147,33 @@ globalmente superior a Pearson. A sua utilidade
 depende das características da associação
 presente nos dados.
 
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]
+    {../results/figures/improved-correlation/robustness-nonlinear.pdf}
+    \caption{Comportamento das métricas perante
+    associações não lineares e diferentes
+    intensidades de ruído em dados sintéticos.}
+    \label{fig:correlation-robustness}
+\end{figure}
+
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]
+    {../results/figures/improved-correlation/synthetic-classification/roc.pdf}
+    \caption{Curvas ROC da classificação de
+    pares sintéticos.}
+    \label{fig:classification-roc}
+\end{figure}
+
+As Figuras~\ref{fig:correlation-robustness}
+e~\ref{fig:classification-roc} complementam
+a comparação quantitativa das métricas.
+As curvas ROC dizem respeito exclusivamente
+ao conjunto sintético considerado, não
+constituindo uma estimativa do desempenho
+sobre comunicações Tor reais.
+
 \subsection{Avaliação das estratégias de padding}
 
 As estratégias de padding foram comparadas
@@ -177,6 +225,19 @@ alterações temporais introduzidas pelas estratégias.
 Contudo, não demonstram uma redução efetiva da
 taxa de identificação de comunicações Tor.
 
+\begin{figure}[htbp]
+    \centering
+    \includegraphics[width=\columnwidth]
+    {../results/figures/padding/stability/stability-bursty.pdf}
+    \caption{Comparação experimental das estratégias
+    de padding no perfil de tráfego em rajadas.}
+    \label{fig:padding-stability}
+\end{figure}
+
+A Figura~\ref{fig:padding-stability} complementa
+a análise do compromisso entre o custo adicional
+e as alterações temporais observadas.
+
 \subsection{Estudo do cenário N-1}
 
 O cenário N-1 foi estudado através de um modelo
@@ -220,6 +281,50 @@ das mensagens legítimas na implementação atual.
 Esta propriedade limita a sua eficácia como
 mecanismo de anonimato.
 
+Uma avaliação complementar utilizou vinte ensaios
+TCP locais, distribuídos igualmente pelas duas
+configurações. Foram recebidas cinquenta mensagens
+legítimas em cada condição.
+
+\begin{table}[htbp]
+\centering
+\caption{Desempenho aplicacional das mensagens artificiais.}
+\label{tab:dummy-latency}
+\small
+\begin{tabular}{lrr}
+\toprule
+Métrica & Baseline & Dummy \\
+\midrule
+Ensaios & 10 & 10 \\
+Mensagens legítimas & 50 & 50 \\
+Mensagens artificiais & 0 & 20 \\
+Aceitação média (ms) & 3,57 & 3,87 \\
+Receção média (ms) & 11,04 & 11,81 \\
+Mediana (ms) & 10,25 & 11,02 \\
+Desvio-padrão (ms) & 5,02 & 5,81 \\
+P95 (ms) & 19,41 & 21,50 \\
+Bytes médios por lote & 627,5 & 953,5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+A Tabela~\ref{tab:dummy-latency} evidencia um
+aumento de aproximadamente 7,00\% na latência
+média de receção observada e de 51,95\% no
+tamanho aplicacional médio dos lotes.
+
+A latência foi medida até à leitura do lote
+pela aplicação recetora, não correspondendo
+necessariamente ao instante de chegada dos
+dados à interface de rede.
+
+As mensagens pertencentes ao mesmo lote não
+constituem observações independentes. Por esse
+motivo, os resultados são apresentados como
+estatísticas descritivas, sem concluir que
+as diferenças observadas sejam estatisticamente
+significativas.
+
 \subsection{Avaliação dos heartbeats}
 
 O mecanismo de emissão periódica de heartbeats
@@ -259,6 +364,22 @@ bytes ao nível aplicacional, incluindo o pedido
 e a confirmação. Este valor não inclui os
 cabeçalhos dos protocolos de transporte e de rede.
 
+Nos cenários normal e atrasado, a latência
+média de entrega foi de 301,08 ms e 1506,16 ms,
+respetivamente. No cenário sem confirmação,
+não foram observadas respostas.
+
+Considerando um intervalo de emissão de dois
+segundos, o custo nominal em condições normais
+corresponde a 26,5 bytes por segundo ao nível
+aplicacional.
+
+A validação do serviço periódico autónomo foi
+realizada separadamente da rede de mistura.
+Assim, os resultados não demonstram o
+comportamento integral do mecanismo perante
+um adversário ativo nessa rede.
+
 \subsection{Discussão e limitações}
 
 Os resultados obtidos demonstram que os mecanismos
@@ -297,3 +418,35 @@ dos mecanismos defensivos.
 Estas limitações devem ser consideradas na
 interpretação dos resultados e constituem
 oportunidades para trabalho futuro.
+
+
+\subsection{Ameaças à validade}
+
+\paragraph{Validade interna.}
+As experiências locais estão sujeitas à
+variabilidade do escalonamento dos processos
+e à dependência entre mensagens do mesmo lote.
+A utilização de configurações controladas
+reduz algumas fontes de variabilidade, mas
+não elimina estes efeitos.
+
+\paragraph{Validade de construção.}
+A redução do maior IPAT caracteriza uma
+alteração temporal, não constituindo uma
+medida direta de anonimato. De forma
+semelhante, um alerta de heartbeat indica
+a ausência de confirmação dentro de um
+prazo, não identificando a sua causa.
+
+\paragraph{Validade externa.}
+Os resultados obtidos com dados sintéticos,
+redes isoladas e simulações de dimensão
+limitada não podem ser diretamente
+generalizados à rede Tor pública.
+
+\paragraph{Validade das conclusões.}
+As comparações descritivas permitem identificar
+diferenças nas condições avaliadas. Contudo,
+a ausência de ensaios adversariais comparáveis
+impede estabelecer conclusões quantitativas
+sobre a eficácia das defesas contra N-1.
