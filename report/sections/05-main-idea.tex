@@ -1,3 +1,119 @@
-% Fundamentação da abordagem proposta.
-% Correlação estatística e estratégias de padding.
-% Dummy messages e heartbeat.
+A abordagem desenvolvida encontra-se dividida em
+quatro componentes principais: a construção dos
+ambientes experimentais, a análise estatística do
+tráfego, a avaliação de estratégias de padding e
+o desenvolvimento de mecanismos defensivos para
+redes de mistura.
+
+\subsection{Ambientes experimentais}
+
+O primeiro ambiente foi implementado com Docker,
+utilizando uma rede privada constituída por três
+autoridades de diretório, três nós de encaminhamento,
+um cliente e um servidor Web.
+
+A configuração dos componentes foi automatizada,
+permitindo criar uma segunda instância independente
+da rede. Esta automatização procurou reduzir a
+dependência de configurações manuais e facilitar
+a reprodução das experiências.
+
+O segundo ambiente foi desenvolvido com Shadow,
+TGen e Tornettools. Foram realizadas experiências
+progressivas, começando por comunicações simples,
+seguindo-se uma rede Tor de pequena dimensão e,
+posteriormente, uma topologia baseada em dados
+históricos da rede Tor.
+
+\subsection{Análise estatística}
+
+A componente de análise foi implementada em Python,
+recorrendo a bibliotecas de processamento de capturas
+de rede e de cálculo estatístico.
+
+A implementação permite extrair intervalos temporais
+entre pacotes e calcular métricas de correlação.
+Para além do coeficiente de Pearson e da correlação
+cruzada, foi considerado o coeficiente de Spearman,
+com o objetivo de estudar associações monotónicas
+não lineares.
+
+A comparação foi realizada através de experiências
+com dados sintéticos, permitindo controlar fatores
+como o comprimento das sequências, o tipo de
+associação e a intensidade do ruído.
+
+As capturas de tráfego foram também utilizadas
+para estudar as características das distribuições
+temporais e identificar limitações dos dados
+experimentais.
+
+\subsection{Estratégias de padding}
+
+Foram implementados três modelos simplificados
+de geração de tráfego adicional:
+
+\begin{description}
+    \item[Random padding:] introdução de eventos
+    adicionais em instantes pseudoaleatórios.
+
+    \item[Constant padding:] introdução de eventos
+    em intervalos temporais sem atividade.
+
+    \item[Adaptive padding:] introdução de eventos
+    em função da existência de intervalos temporais
+    superiores a um limiar.
+\end{description}
+
+O modelo adaptativo utiliza informação disponível
+na sequência completa de eventos. Trata-se, por
+isso, de um modelo de avaliação offline e não de
+uma defesa diretamente aplicável a uma comunicação
+em tempo real.
+
+A comparação considera o número de eventos
+adicionais, a distribuição dos IPAT e a redução
+dos maiores intervalos temporais.
+
+O custo relativo em número de eventos é calculado
+através da expressão:
+
+\begin{equation}
+O_p =
+\frac{N_{\mathrm{adicional}}}
+     {N_{\mathrm{original}}}
+\times 100.
+\end{equation}
+
+O overhead em bytes é avaliado separadamente,
+uma vez que o número de eventos adicionais não
+representa necessariamente o volume de dados
+transmitido.
+
+\subsection{Mecanismos defensivos para redes de mistura}
+
+O estudo das redes de mistura incluiu um modelo
+teórico do conjunto de anonimato e uma implementação
+experimental baseada num limiar de mensagens.
+
+O primeiro mecanismo defensivo introduz mensagens
+artificiais nos lotes produzidos pelo servidor de
+mistura. A implementação permite avaliar o impacto
+desta introdução na entrega das mensagens legítimas
+e no volume adicional de comunicação.
+
+O segundo mecanismo utiliza heartbeats e confirmações
+de receção para monitorizar a continuidade da
+comunicação. Foram desenvolvidos componentes de
+emissão periódica, acompanhamento de confirmações
+e geração de alertas após a expiração de um prazo.
+
+A utilização de um relógio monotónico permite
+medir os intervalos decorridos sem depender de
+alterações ao relógio de calendário do sistema.
+
+Os mecanismos foram avaliados individualmente e
+através de experiências funcionais com os componentes
+da rede de mistura. A avaliação distingue o correto
+funcionamento da implementação da demonstração
+da sua eficácia enquanto mecanismo de segurança.

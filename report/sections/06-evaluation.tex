@@ -1,3 +1,299 @@
-% Ambiente experimental e metodologia.
-% Resultados quantitativos.
-% Overhead, limitações e ameaças à validade.
+A avaliação experimental foi organizada de forma
+a distinguir a validação da infraestrutura, a
+comparação estatística e a avaliação funcional
+dos mecanismos defensivos.
+
+\subsection{Validação dos ambientes Tor}
+
+A rede Docker foi validada através do estabelecimento
+de consenso entre as três autoridades de diretório,
+da inicialização dos componentes Tor e da realização
+de pedidos HTTP através da interface SOCKS.
+
+A reprodução da infraestrutura numa segunda rede
+isolada permitiu confirmar que a configuração não
+dependia exclusivamente das identidades e dos
+dados persistentes da primeira instalação.
+
+No Shadow foram realizadas experiências com
+comunicações HTTP, geração de tráfego TGen e uma
+rede Tor de pequena dimensão.
+
+Nesta última experiência foram concluídas dez
+transferências diretas e dez transferências através
+do Tor. A repetição da experiência, mantendo a
+configuração e a semente pseudoaleatória, produziu
+vinte ficheiros PCAP com conteúdo idêntico aos
+da execução anterior.
+
+Este resultado demonstra a reprodutibilidade
+observada naquela configuração específica, mas
+não permite generalizar essa propriedade a todas
+as experiências realizadas com Shadow.
+
+\subsection{Escalabilidade da simulação}
+
+A topologia gerada com Tornettools foi baseada
+em dados de outubro de 2026 e incluiu 303 hosts,
+dos quais 90 correspondiam a nós de encaminhamento
+Tor.
+
+A experiência piloto teve uma duração simulada
+de 420 segundos. Foram registados 20640 eventos
+de sucesso e 62 eventos de erro pelo TGen.
+Estes valores correspondem a eventos registados,
+não necessariamente a transferências independentes.
+
+A execução produziu aproximadamente 32,2 GiB
+de capturas de tráfego. Uma experiência de maior
+duração foi posteriormente interrompida devido
+ao consumo de armazenamento.
+
+Esta limitação impediu a obtenção de resultados
+completos para a configuração de 60 minutos.
+Os resultados da experiência piloto foram
+preservados, enquanto os da execução interrompida
+foram tratados como evidência parcial.
+
+\subsection{Caracterização das capturas}
+
+A análise das vinte capturas da rede Tor de
+pequena dimensão identificou onze ficheiros
+com pacotes e nove ficheiros sem registos de
+tráfego.
+
+Foram contabilizados 147578 pacotes e 147567
+intervalos temporais. Aproximadamente 89,44\%
+dos intervalos apresentavam valor nulo.
+
+A elevada frequência destes valores constitui
+uma limitação relevante, uma vez que reduz a
+variabilidade temporal disponível para análise.
+
+Não foi possível estabelecer uma correspondência
+inequívoca entre todas as comunicações observadas
+nos diferentes pontos de captura. Consequentemente,
+os resultados de classificação apresentados na
+secção seguinte foram obtidos com dados sintéticos
+controlados.
+
+\subsection{Comparação das métricas de correlação}
+
+A avaliação das métricas incluiu experiências com
+associações lineares, não lineares e sequências
+independentes, considerando diferentes comprimentos
+e intensidades de ruído.
+
+Num dos cenários sem ruído, com associação
+monotónica não linear, o coeficiente médio de
+Pearson foi aproximadamente 0,859, enquanto
+Spearman atingiu 1,000.
+
+Esta diferença é consistente com as propriedades
+das duas métricas. Contudo, a vantagem de Spearman
+não se manteve em todas as condições de ruído.
+
+Foi ainda realizada uma avaliação de classificação
+com 600 pares de calibração e 1200 pares de teste
+sintéticos, utilizando conjuntos distintos.
+
+\begin{table}[htbp]
+\centering
+\caption{Classificação de pares sintéticos.}
+\label{tab:correlation-results}
+\begin{tabular}{lrrr}
+\toprule
+Métrica & Exatidão & FPR & AUC \\
+\midrule
+Pearson & 91,08\% & 3,50\% & 0,967 \\
+Corr. cruzada & 91,08\% & 3,50\% & 0,967 \\
+Spearman & 90,92\% & 4,50\% & 0,965 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Os resultados da Tabela~\ref{tab:correlation-results}
+mostram um desempenho semelhante entre as métricas
+no cenário de classificação considerado.
+
+A igualdade entre Pearson e correlação cruzada
+resulta da utilização de sequências de igual
+comprimento, para as quais a implementação
+considera apenas o deslocamento nulo.
+
+Não se conclui, portanto, que Spearman seja
+globalmente superior a Pearson. A sua utilidade
+depende das características da associação
+presente nos dados.
+
+\subsection{Avaliação das estratégias de padding}
+
+As estratégias de padding foram comparadas
+utilizando perfis de tráfego regular, aleatório
+e concentrado em rajadas.
+
+A avaliação de estabilidade incluiu cem repetições
+por configuração, correspondendo a 2700 avaliações
+das estratégias consideradas.
+
+A Tabela~\ref{tab:padding-results} apresenta os
+resultados médios das configurações intermédias
+para os perfis de tráfego em rajadas e aleatório.
+
+\begin{table}[htbp]
+\centering
+\caption{Overhead em eventos e redução do maior IPAT.}
+\label{tab:padding-results}
+\begin{tabular}{llrr}
+\toprule
+Perfil & Estratégia & Overhead & Redução \\
+\midrule
+Rajadas & Random   & 61,17\% & 45,58\% \\
+Rajadas & Constant & 46,67\% & 85,42\% \\
+Rajadas & Adaptive & 30,00\% & 83,33\% \\
+\midrule
+Aleatório & Random   & 59,51\% & 30,69\% \\
+Aleatório & Constant & 11,36\% & 48,74\% \\
+Aleatório & Adaptive & 8,59\%  & 55,02\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+No perfil em rajadas, o modelo adaptativo apresentou
+um overhead inferior ao modelo constante, mantendo
+uma redução semelhante do maior intervalo temporal.
+
+No perfil aleatório, o modelo adaptativo apresentou
+simultaneamente menor overhead e maior redução do
+intervalo máximo, nas configurações consideradas.
+
+A avaliação foi complementada por experiências
+com ficheiros PCAP sintéticos e pela análise
+offline dos instantes temporais de uma captura
+Tor experimental.
+
+Os resultados permitem comparar o custo e as
+alterações temporais introduzidas pelas estratégias.
+Contudo, não demonstram uma redução efetiva da
+taxa de identificação de comunicações Tor.
+
+\subsection{Estudo do cenário N-1}
+
+O cenário N-1 foi estudado através de um modelo
+teórico do conjunto de anonimato e de uma
+experiência controlada com participantes sintéticos.
+
+Foi observado um caso experimental em que o
+conjunto de candidatos ficou reduzido a um
+único elemento.
+
+No modelo teórico equiprovável, a passagem de
+cinco candidatos para um corresponde a uma
+redução de 80\% do conjunto e a uma diminuição
+da entropia de aproximadamente 2,32 bits para
+zero.
+
+Estes valores são consequências do modelo
+matemático e não estimativas estatísticas da
+eficácia do ataque. A observação experimental
+isolada não permite determinar uma taxa de
+sucesso generalizável.
+
+\subsection{Avaliação das mensagens artificiais}
+
+A avaliação funcional comparou lotes com cinco
+mensagens legítimas com lotes que incluíam
+também duas mensagens artificiais.
+
+Nos cinco ensaios de cada condição foram
+observadas todas as 25 mensagens legítimas.
+Na condição com mensagens artificiais foram
+observadas dez mensagens adicionais, correspondendo
+a um overhead de 40\% em número de mensagens.
+
+Este resultado confirma a preservação da entrega
+das mensagens legítimas nos ensaios considerados.
+
+No entanto, as mensagens artificiais possuem
+características que permitem distingui-las
+das mensagens legítimas na implementação atual.
+Esta propriedade limita a sua eficácia como
+mecanismo de anonimato.
+
+\subsection{Avaliação dos heartbeats}
+
+O mecanismo de emissão periódica de heartbeats
+foi avaliado através de comunicações TCP locais,
+considerando confirmações normais, ausentes
+e atrasadas.
+
+Foram realizadas quatro emissões por condição,
+com um prazo de confirmação de um segundo.
+
+\begin{table}[htbp]
+\centering
+\caption{Validação do serviço periódico de heartbeats.}
+\label{tab:heartbeat-results}
+\begin{tabular}{lrrr}
+\toprule
+Condição & Emissões & Alertas & Deteção (ms) \\
+\midrule
+Normal & 4 & 0 & -- \\
+Ausente & 4 & 4 & 1003,85 \\
+Atrasada & 4 & 4 & 1004,16 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Os resultados da Tabela~\ref{tab:heartbeat-results}
+demonstram a capacidade do serviço para identificar
+a ausência de confirmação dentro do prazo definido.
+
+As confirmações atrasadas também originaram
+alertas. Isto evidencia a dificuldade de distinguir
+uma interrupção intencional de um atraso legítimo
+apenas com base no tempo de resposta.
+
+O custo observado por ciclo normal foi de 53
+bytes ao nível aplicacional, incluindo o pedido
+e a confirmação. Este valor não inclui os
+cabeçalhos dos protocolos de transporte e de rede.
+
+\subsection{Discussão e limitações}
+
+Os resultados obtidos demonstram que os mecanismos
+implementados permitem estudar diferentes aspetos
+da proteção das comunicações em ambientes
+controlados.
+
+A avaliação estatística evidencia que a escolha
+da métrica de correlação deve considerar o tipo
+de associação e o ruído presente nos dados.
+
+Relativamente ao padding, os resultados mostram
+que a adaptação às características temporais
+pode reduzir o overhead em determinados perfis.
+Contudo, a alteração da distribuição dos IPAT
+não constitui uma demonstração de anonimato.
+
+Nas redes de mistura, foi possível validar a
+entrega de mensagens legítimas na presença de
+mensagens artificiais e a deteção de confirmações
+ausentes ou atrasadas através de heartbeats.
+
+A avaliação funcional das defesas não foi
+acompanhada por um número suficiente de ensaios
+adversariais comparáveis. Não é, portanto,
+possível quantificar uma redução da taxa de
+sucesso do ataque N-1.
+
+As principais limitações do trabalho incluem
+a utilização de ambientes de pequena dimensão,
+a ausência de correspondência inequívoca entre
+todos os fluxos capturados, a interrupção da
+simulação de maior duração e a simplificação
+dos mecanismos defensivos.
+
+Estas limitações devem ser consideradas na
+interpretação dos resultados e constituem
+oportunidades para trabalho futuro.
