@@ -104,3 +104,22 @@ n1-defenses/scripts/consolidate_defensive_evidence.py
 
 Resultados:
 results/metrics/n1-defenses/consolidated-defensive-evidence.json
+
+## Atualização complementar de desempenho
+
+A avaliação complementar de latência incluiu
+20 ensaios TCP locais, sem passagem pelo proxy.
+
+O serviço autónomo de heartbeats foi avaliado
+separadamente da rede de mistura.
+
+Os resultados complementares encontram-se em:
+
+- results/metrics/n1-defenses/e2e-latency.json
+- results/metrics/n1-defenses/heartbeat-service-tcp.json
+
+A quantificação do custo aplicacional não representa
+uma medição do overhead total da rede.
+
+As conclusões anteriores sobre as limitações
+da eficácia de segurança permanecem válidas.
