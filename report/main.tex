@@ -1,34 +1,20 @@
-\documentclass[sigconf,nonacm]{acmart}
+\documentclass[sigconf]{acmart}
 
 \usepackage[portuguese]{babel}
 
-% Personalizacao do bloco de autoria para entrega academica.
-\makeatletter
-
-% Desativar o equilibrio automatico das colunas.
-\@ACM@balancefalse
-
-
-\patchcmd{\@typeset@author@bx}
-    {\centering}
-    {\raggedright}
-    {}
-    {\PackageError{report}{Author alignment patch failed}{}}
-
-\patchcmd{\@mkauthors@iii}
-    {\centering\hspace*{-1em}}
-    {\raggedright\noindent}
-    {}
-    {\PackageError{report}{Author block patch failed}{}}
-
-\makeatother
-
 \settopmatter{printacmref=false}
 \setcopyright{none}
+\acmConference[]{}{}{}
+
+\acmBooktitle{}
+\acmDOI{}
+\acmISBN{}
 \renewcommand\footnotetextcopyrightpermission[1]{}
 
-\title{Ameaças ao Anonimato em Sistemas de Comunicação:
-Análise Experimental e Mecanismos de Defesa}
+\title[Systems Privacy Project 2: Threats to Anonymity]
+{Systems Privacy Project 2: Threats to Anonymity}
+
+\subtitle{Análise Experimental e Mecanismos de Defesa}
 
 \author{Rodrigo Simões}
 \affiliation{
@@ -53,6 +39,10 @@ padding, redes de mistura, heartbeats}
 \ccsdesc[300]{Security and privacy~Network security}
 
 \maketitle
+
+% Remover apenas os campos de conferencia
+% apos a inicializacao do estilo ACM.
+\fancyhead[LE,RO]{}
 
 % Identificacao explicita do autor nos metadados PDF.
 \hypersetup{pdfauthor={Rodrigo Simões}}

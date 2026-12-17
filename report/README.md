@@ -2,8 +2,9 @@
 
 ## Identificação
 
-**Título:** Ameaças ao Anonimato em Sistemas de Comunicação:
-Análise Experimental e Mecanismos de Defesa.
+**Título:** Systems Privacy Project 2: Threats to Anonymity
+
+**Subtítulo:** Análise Experimental e Mecanismos de Defesa.
 
 **Autor:** Rodrigo Simões.
 
