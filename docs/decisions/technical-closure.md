@@ -124,3 +124,57 @@ da classificação académica.
 
 A transição para a redação científica não elimina
 as limitações experimentais identificadas.
+
+## Evidências complementares posteriores
+
+Após o encerramento técnico inicial, foram
+consolidadas avaliações adicionais de desempenho
+aplicacional e monitorização de disponibilidade.
+
+A emissão autónoma de heartbeats foi validada
+em TCP local, separadamente da rede de mistura.
+
+O custo aplicacional nominal foi quantificado.
+
+As limitações relativas à integração completa
+e à eficácia de segurança permanecem aplicáveis.
+
+## Estado documental posterior — auditoria M11
+
+As secções anteriores preservam o estado histórico
+do encerramento técnico e das primeiras auditorias.
+
+A matriz de conformidade atualizada apresenta:
+
+| Classificação | Quantidade |
+|---|---:|
+| Cumprido | 56 |
+| Parcialmente cumprido | 18 |
+| Não demonstrado | 8 |
+| Por verificar | 0 |
+| Total | 82 |
+
+A conformidade integral corresponde a 68,29%.
+A conformidade integral ou parcial corresponde a 90,24%.
+
+Estes indicadores não constituem uma estimativa
+da classificação académica.
+
+O ficheiro technical-closure.json representa
+o estado histórico do encerramento técnico.
+
+Os seus indicadores não devem ser interpretados
+como uma descrição integral do estado posterior.
+
+A emissão autónoma de heartbeats foi posteriormente
+validada em TCP local, separadamente do mix.
+
+A integração completa e a eficácia de segurança
+continuam por demonstrar.
+
+Consultar:
+
+- [Matriz atualizada](requirements-compliance.md)
+- [Resumo atualizado](../../results/metrics/requirements-compliance-summary.json)
+- [Matriz de evidência](article-evidence-matrix.md)
+- [Validação autónoma](../../results/metrics/n1-defenses/heartbeat-service-tcp.json)

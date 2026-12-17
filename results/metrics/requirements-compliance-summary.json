@@ -1,21 +1,92 @@
 {
-  "reference_commit": "249dfe4",
+  "reference_commit": "ea2942e",
   "total_requirements": 82,
   "previous_counts": {
-    "C": 48,
-    "P": 17,
-    "N": 16,
-    "V": 1
-  },
-  "current_counts": {
     "C": 51,
     "P": 19,
     "N": 11,
     "V": 1
   },
-  "fully_completed_percent": 62.19512195121951,
-  "completed_or_partial_percent": 85.36585365853658,
+  "current_counts": {
+    "C": 56,
+    "P": 18,
+    "N": 8,
+    "V": 0
+  },
+  "fully_completed_percent": 68.29268292682927,
+  "completed_or_partial_percent": 90.2439024390244,
   "changes": [
+    {
+      "requirement": "L8-09",
+      "previous": "N",
+      "current": "C",
+      "evidence": "Artigo: estudo do cenário N-1"
+    },
+    {
+      "requirement": "P1-11",
+      "previous": "P",
+      "current": "C",
+      "evidence": "Fundamentação de Spearman e bibliografia"
+    },
+    {
+      "requirement": "P3-05",
+      "previous": "P",
+      "current": "P",
+      "evidence": "Serviço autónomo TCP validado; integração parcial"
+    },
+    {
+      "requirement": "P3-11",
+      "previous": "P",
+      "current": "P",
+      "evidence": "Latência comparativa TCP local; sem proxy"
+    },
+    {
+      "requirement": "P3-12",
+      "previous": "P",
+      "current": "P",
+      "evidence": "Deteção quantificada em TCP local"
+    },
+    {
+      "requirement": "P3-13",
+      "previous": "P",
+      "current": "P",
+      "evidence": "Condições normais avaliadas; integração limitada"
+    },
+    {
+      "requirement": "L9-05",
+      "previous": "P",
+      "current": "P",
+      "evidence": "Onze referências; duas ressalvas BibTeX"
+    },
+    {
+      "requirement": "L9-06",
+      "previous": "N",
+      "current": "C",
+      "evidence": "Artigo integralmente redigido e compilado"
+    },
+    {
+      "requirement": "L9-07",
+      "previous": "V",
+      "current": "C",
+      "evidence": "8 páginas; limite oficial exclui referências"
+    },
+    {
+      "requirement": "L9-08",
+      "previous": "P",
+      "current": "P",
+      "evidence": "ACM sigconf; personalizações de autoria e equilíbrio"
+    },
+    {
+      "requirement": "L9-10",
+      "previous": "N",
+      "current": "C",
+      "evidence": "Autor, número de aluno e instituição identificados"
+    }
+  ],
+  "academic_grade_estimate": false,
+  "historical_reference_commit": "249dfe4",
+  "includes_uncommitted_changes": true,
+  "historical_changes": [
     {
       "requirement": "L6-06",
       "previous": "P",
@@ -51,6 +122,5 @@
       "previous": "N",
       "current": "P"
     }
-  ],
-  "academic_grade_estimate": false
+  ]
 }

@@ -156,3 +156,52 @@ com relógio simulado.
 Não foi demonstrada emissão autónoma em rede,
 indistinguibilidade das mensagens artificiais ou
 mitigação efetiva do ataque.
+
+## Atualização complementar das evidências defensivas
+
+O serviço autónomo de heartbeats foi validado
+através de transporte TCP local e relógio monotónico.
+
+Foi quantificado o custo aplicacional nominal
+em condições normais.
+
+A integração integral do serviço autónomo na rede
+de mistura permanece por demonstrar.
+
+A avaliação complementar das mensagens artificiais
+permitiu caracterizar a latência aplicacional
+e o volume adicional de dados.
+
+Estas avaliações não demonstram uma melhoria
+efetiva do anonimato nem a mitigação de ataques.
+
+## Distinção entre limitações históricas e atuais
+
+As referências anteriores à ausência de emissão
+autónoma de heartbeats correspondem ao estado
+experimental anterior à validação do serviço TCP.
+
+A emissão autónoma foi posteriormente demonstrada
+em TCP local, separadamente da rede de mistura.
+
+Foi também quantificado o custo aplicacional nominal
+em condições normais, sem contabilizar o overhead
+integral dos protocolos de transporte e rede.
+
+Permanecem por demonstrar a integração completa,
+a eficácia de segurança e o custo contínuo
+numa implantação integral da defesa.
+
+A avaliação comparativa histórica apresenta
+resultados incompletos e cinco logs de heartbeat
+vazios, cuja causa não foi estabelecida.
+
+Esses resultados não devem ser confundidos com
+as avaliações funcionais posteriores.
+
+Consultar:
+
+- [Proveniência histórica](../../results/metrics/n1-defenses/comparative-run-01/provenance/README.md)
+- [Validação autónoma](../../results/metrics/n1-defenses/heartbeat-service-tcp.json)
+- [Latência aplicacional](../../results/metrics/n1-defenses/e2e-latency.json)
+- [Matriz de evidência](article-evidence-matrix.md)

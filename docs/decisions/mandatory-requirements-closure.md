@@ -51,3 +51,26 @@ necessidade científica e uma estimativa de recursos.
 
 O encerramento administrativo de uma etapa não implica
 o cumprimento integral dos seus objetivos científicos.
+
+## Contextualização posterior do plano
+
+O plano anterior representa o estado de trabalho
+associado ao commit de referência d33c3f2.
+
+As classificações e os estados das etapas foram
+preservados como registo histórico de planeamento.
+
+Não representam necessariamente o estado atual
+dos requisitos nem a situação final do projeto.
+
+A avaliação atualizada encontra-se na matriz
+de conformidade e no respetivo resumo quantitativo.
+
+O encerramento documental não implica que todos
+os objetivos experimentais tenham sido demonstrados.
+
+Consultar:
+
+- [Matriz atualizada](requirements-compliance.md)
+- [Resumo quantitativo](../../results/metrics/requirements-compliance-summary.json)
+- [Limitações experimentais](experimental-gaps.md)

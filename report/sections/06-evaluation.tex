@@ -14,7 +14,8 @@ atribuída ao ambiente Linux.
 A infraestrutura Docker utilizou Docker Engine
 29.10.1, Docker Compose 5.8.1 e Tor 0.4.9.18.
 As experiências de simulação utilizaram Shadow
-3.3.0, Tor 0.4.8.18 e TGen 1.1.2.
+3.3.0, Tor 0.4.8.18, TGen 1.1.2 e Tornettools
+(revisão \texttt{e0b0b129}).
 
 A análise estatística foi desenvolvida em Python
 3.12.3, recorrendo a Scapy 2.8.0, NumPy 2.5.5
@@ -40,41 +41,40 @@ No Shadow foram realizadas experiências com
 comunicações HTTP, geração de tráfego TGen e uma
 rede Tor de pequena dimensão.
 
-Nesta última experiência foram concluídas dez
-transferências diretas e dez transferências através
-do Tor. A repetição da experiência, mantendo a
-configuração e a semente pseudoaleatória, produziu
-vinte ficheiros PCAP com conteúdo idêntico aos
-da execução anterior.
+Nesta última experiência foram registados dez
+eventos de sucesso em comunicações diretas e dez
+em comunicações através do Tor. A auditoria de
+integridade das capturas confirmou a verificação
+dos hashes dos vinte ficheiros PCAP analisados.
 
-Este resultado demonstra a reprodutibilidade
-observada naquela configuração específica, mas
-não permite generalizar essa propriedade a todas
-as experiências realizadas com Shadow.
+Esta verificação sustenta a integridade dos
+ficheiros preservados, mas não permite,
+isoladamente, demonstrar a identidade das capturas
+entre execuções distintas nem generalizar a
+reprodutibilidade a todas as experiências
+realizadas com Shadow.
 
 \subsection{Escalabilidade da simulação}
 
 A topologia gerada com Tornettools foi baseada
-em dados de outubro de 2026 e incluiu 303 hosts,
-dos quais 90 correspondiam a nós de encaminhamento
-Tor.
+em dados históricos da rede Tor. A caracterização
+da experiência piloto identificou 243 capturas
+elegíveis, das quais foram selecionadas seis,
+considerando um limite de dimensão de 100 MiB
+por ficheiro.
 
-A experiência piloto teve uma duração simulada
-de 420 segundos. Foram registados 20640 eventos
-de sucesso e 62 eventos de erro pelo TGen.
-Estes valores correspondem a eventos registados,
-não necessariamente a transferências independentes.
+Na amostra selecionada foram contabilizados
+124393 registos de pacotes e 124387 intervalos
+temporais, dos quais aproximadamente
+74,98\% apresentavam valor nulo.
+Estes resultados caracterizam exclusivamente
+a amostra analisada, não sendo necessariamente
+representativos da totalidade da simulação.
 
-A execução produziu aproximadamente 32,2 GiB
-de capturas de tráfego. Uma experiência de maior
-duração foi posteriormente interrompida devido
-ao consumo de armazenamento.
-
+Uma experiência de maior duração foi posteriormente
+interrompida devido ao consumo de armazenamento.
 Esta limitação impediu a obtenção de resultados
-completos para a configuração de 60 minutos.
-Os resultados da experiência piloto foram
-preservados, enquanto os da execução interrompida
-foram tratados como evidência parcial.
+completos para a configuração de maior duração.
 
 \subsection{Caracterização das capturas}
 
@@ -117,6 +117,9 @@ não se manteve em todas as condições de ruído.
 Foi ainda realizada uma avaliação de classificação
 com 600 pares de calibração e 1200 pares de teste
 sintéticos, utilizando conjuntos distintos.
+Esta separação distingue as duas fases da avaliação,
+mas não constitui, por si só, uma garantia de
+independência estatística entre observações.
 
 \begin{table}[htbp]
 \centering
@@ -136,26 +139,40 @@ Spearman & 90,92\% & 4,50\% & 0,965 \\
 Os resultados da Tabela~\ref{tab:correlation-results}
 mostram um desempenho semelhante entre as métricas
 no cenário de classificação considerado.
+A exatidão corresponde à proporção de classificações
+corretas relativamente ao total de observações.
+A FPR
+(\textit{False Positive Rate}) representa a taxa
+de falsos positivos, enquanto a AUC
+(\textit{Area Under the Curve}) corresponde à área
+sob a curva ROC.
 
 A igualdade entre Pearson e correlação cruzada
 resulta da utilização de sequências de igual
 comprimento, para as quais a implementação
 considera apenas o deslocamento nulo.
 
+A proximidade dos resultados constitui uma
+observação descritiva, não demonstrando equivalência
+estatística entre as métricas.
 Não se conclui, portanto, que Spearman seja
 globalmente superior a Pearson. A sua utilidade
 depende das características da associação
 presente nos dados.
 
-\begin{figure}[htbp]
+\begin{figure*}[t]
     \centering
-    \includegraphics[width=\columnwidth]
+    \includegraphics[width=\textwidth]
     {../results/figures/improved-correlation/robustness-nonlinear.pdf}
     \caption{Comportamento das métricas perante
     associações não lineares e diferentes
     intensidades de ruído em dados sintéticos.}
+    \Description{Gráfico comparativo do comportamento
+    das métricas de correlação em dados sintéticos,
+    considerando associações não lineares e diferentes
+    intensidades de ruído.}
     \label{fig:correlation-robustness}
-\end{figure}
+\end{figure*}
 
 \begin{figure}[htbp]
     \centering
@@ -163,6 +180,8 @@ presente nos dados.
     {../results/figures/improved-correlation/synthetic-classification/roc.pdf}
     \caption{Curvas ROC da classificação de
     pares sintéticos.}
+    \Description{Curvas ROC das métricas avaliadas
+    na classificação de pares de sequências sintéticas.}
     \label{fig:classification-roc}
 \end{figure}
 
@@ -180,9 +199,40 @@ As estratégias de padding foram comparadas
 utilizando perfis de tráfego regular, aleatório
 e concentrado em rajadas.
 
-A avaliação de estabilidade incluiu cem repetições
-por configuração, correspondendo a 2700 avaliações
-das estratégias consideradas.
+A avaliação de estabilidade incluiu 2700 avaliações
+sintéticas, distribuídas por 27 grupos de cem
+repetições. Foram preservadas 300 sequências
+de referência, com 150 eventos por repetição
+e uma janela temporal de 30 segundos.
+
+Foram calculados intervalos de confiança
+aproximados de 95\% para as médias, recorrendo
+à distribuição t de Student. Estes intervalos
+são marginais e não incluem correção para
+comparações múltiplas.
+
+As intensidades das estratégias não representam
+necessariamente níveis equivalentes de overhead.
+As comparações são, portanto, descritivas.
+
+A distância de Wasserstein de primeira ordem
+quantifica a diferença entre duas distribuições
+de probabilidade. No caso unidimensional,
+pode ser expressa por~\cite{vallender1974wasserstein}
+\begin{equation}
+W_1(P,Q)=\int_{-\infty}^{+\infty}
+|F_P(t)-F_Q(t)|\,dt,
+\end{equation}
+onde $P$ e $Q$ representam as distribuições
+dos IPAT antes e após o padding, e $F_P$ e
+$F_Q$ as respetivas funções de distribuição
+acumulada.
+
+A métrica conserva a unidade temporal dos
+dados analisados. Uma distância superior
+representa uma maior alteração da distribuição,
+não constituindo, isoladamente, uma medida
+de melhoria do anonimato.
 
 A Tabela~\ref{tab:padding-results} apresenta os
 resultados médios das configurações intermédias
@@ -192,24 +242,26 @@ para os perfis de tráfego em rajadas e aleatório.
 \centering
 \caption{Overhead em eventos e redução do maior IPAT.}
 \label{tab:padding-results}
+\small
+\setlength{\tabcolsep}{4pt}
 \begin{tabular}{llrr}
 \toprule
 Perfil & Estratégia & Overhead & Redução \\
 \midrule
-Rajadas & Random   & 61,17\% & 45,58\% \\
-Rajadas & Constant & 46,67\% & 85,42\% \\
-Rajadas & Adaptive & 30,00\% & 83,33\% \\
+Rajadas & Aleatório & 61,17\% & 45,58\% \\
+Rajadas & Constante & 46,67\% & 85,42\% \\
+Rajadas & Adaptativo & 30,00\% & 83,33\% \\
 \midrule
-Aleatório & Random   & 59,51\% & 30,69\% \\
-Aleatório & Constant & 11,36\% & 48,74\% \\
-Aleatório & Adaptive & 8,59\%  & 55,02\% \\
+Aleatório & Aleatório & 59,51\% & 30,69\% \\
+Aleatório & Constante & 11,36\% & 48,74\% \\
+Aleatório & Adaptativo & 8,59\%  & 55,02\% \\
 \bottomrule
 \end{tabular}
 \end{table}
 
 No perfil em rajadas, o modelo adaptativo apresentou
-um overhead inferior ao modelo constante, mantendo
-uma redução semelhante do maior intervalo temporal.
+menor overhead do que o modelo constante, com uma
+redução semelhante do maior intervalo temporal.
 
 No perfil aleatório, o modelo adaptativo apresentou
 simultaneamente menor overhead e maior redução do
@@ -228,15 +280,23 @@ taxa de identificação de comunicações Tor.
 \begin{figure}[htbp]
     \centering
     \includegraphics[width=\columnwidth]
-    {../results/figures/padding/stability/stability-bursty.pdf}
-    \caption{Comparação experimental das estratégias
-    de padding no perfil de tráfego em rajadas.}
+    {figures/stability-bursty.pdf}
+    \caption{Overhead médio em eventos e distância
+    média de Wasserstein no perfil em rajadas.
+    As barras verticais representam intervalos
+    de confiança aproximados de 95\%.}
+    \Description{Comparação do custo adicional e
+    das alterações temporais introduzidas pelas
+    estratégias de padding no perfil em rajadas.}
     \label{fig:padding-stability}
 \end{figure}
 
-A Figura~\ref{fig:padding-stability} complementa
-a análise do compromisso entre o custo adicional
-e as alterações temporais observadas.
+A Figura~\ref{fig:padding-stability} apresenta
+o custo adicional em eventos e a distância
+de Wasserstein, expressa em milissegundos.
+A interpretação é descritiva e não permite
+estabelecer uma relação causal entre a alteração
+temporal e a proteção do anonimato.
 
 \subsection{Estudo do cenário N-1}
 
@@ -293,30 +353,39 @@ legítimas em cada condição.
 \small
 \begin{tabular}{lrr}
 \toprule
-Métrica & Baseline & Dummy \\
+Métrica & Sem dummy & Com dummy \\
 \midrule
 Ensaios & 10 & 10 \\
 Mensagens legítimas & 50 & 50 \\
 Mensagens artificiais & 0 & 20 \\
 Aceitação média (ms) & 3,57 & 3,87 \\
 Receção média (ms) & 11,04 & 11,81 \\
-Mediana (ms) & 10,25 & 11,02 \\
-Desvio-padrão (ms) & 5,02 & 5,81 \\
-P95 (ms) & 19,41 & 21,50 \\
-Bytes médios por lote & 627,5 & 953,5 \\
+Mediana da receção (ms) & 10,25 & 11,02 \\
+Desvio-padrão da receção (ms) & 5,02 & 5,81 \\
+P95 da receção (ms) & 19,41 & 21,50 \\
+Bytes aplicacionais/lote & 627,5 & 953,5 \\
 \bottomrule
 \end{tabular}
 \end{table}
 
+As estatísticas de latência agregam 50 observações
+individuais de mensagens legítimas por condição,
+enquanto o tamanho médio aplicacional é calculado
+sobre dez lotes por condição.
+
 A Tabela~\ref{tab:dummy-latency} evidencia um
 aumento de aproximadamente 7,00\% na latência
-média de receção observada e de 51,95\% no
-tamanho aplicacional médio dos lotes.
+média de receção e de 51,95\% no tamanho
+aplicacional médio dos lotes. Estes valores
+não representam overhead total ao nível da rede.
 
 A latência foi medida até à leitura do lote
 pela aplicação recetora, não correspondendo
 necessariamente ao instante de chegada dos
-dados à interface de rede.
+dados à interface de rede. Esta avaliação
+TCP local não incluiu o proxy, pelo que
+não representa uma medição integral
+do percurso de comunicação.
 
 As mensagens pertencentes ao mesmo lote não
 constituem observações independentes. Por esse
@@ -334,14 +403,17 @@ e atrasadas.
 
 Foram realizadas quatro emissões por condição,
 com um prazo de confirmação de um segundo.
+O tempo de deteção inclui o prazo de confirmação
+e é contabilizado desde a emissão.
 
 \begin{table}[htbp]
 \centering
-\caption{Validação do serviço periódico de heartbeats.}
+\caption{Validação dos heartbeats e tempo médio
+de deteção dos alertas.}
 \label{tab:heartbeat-results}
 \begin{tabular}{lrrr}
 \toprule
-Condição & Emissões & Alertas & Deteção (ms) \\
+Condição & Emissões & Alertas & Média (ms) \\
 \midrule
 Normal & 4 & 0 & -- \\
 Ausente & 4 & 4 & 1003,85 \\
@@ -382,43 +454,20 @@ um adversário ativo nessa rede.
 
 \subsection{Discussão e limitações}
 
-Os resultados obtidos demonstram que os mecanismos
-implementados permitem estudar diferentes aspetos
-da proteção das comunicações em ambientes
-controlados.
+Os resultados evidenciam a importância de avaliar
+os mecanismos de proteção considerando o seu
+funcionamento, os custos associados e as limitações
+das métricas utilizadas.
 
-A avaliação estatística evidencia que a escolha
-da métrica de correlação deve considerar o tipo
-de associação e o ruído presente nos dados.
-
-Relativamente ao padding, os resultados mostram
-que a adaptação às características temporais
-pode reduzir o overhead em determinados perfis.
-Contudo, a alteração da distribuição dos IPAT
-não constitui uma demonstração de anonimato.
-
-Nas redes de mistura, foi possível validar a
-entrega de mensagens legítimas na presença de
-mensagens artificiais e a deteção de confirmações
-ausentes ou atrasadas através de heartbeats.
-
-A avaliação funcional das defesas não foi
-acompanhada por um número suficiente de ensaios
-adversariais comparáveis. Não é, portanto,
-possível quantificar uma redução da taxa de
-sucesso do ataque N-1.
-
-As principais limitações do trabalho incluem
-a utilização de ambientes de pequena dimensão,
-a ausência de correspondência inequívoca entre
-todos os fluxos capturados, a interrupção da
-simulação de maior duração e a simplificação
+A interpretação dos resultados está condicionada
+pela dimensão dos ambientes experimentais,
+pela ausência de correspondência inequívoca
+entre os fluxos capturados, pela interrupção
+da simulação de maior duração e pela simplificação
 dos mecanismos defensivos.
 
-Estas limitações devem ser consideradas na
-interpretação dos resultados e constituem
-oportunidades para trabalho futuro.
-
+A validação funcional não permite, por si só,
+quantificar a eficácia das defesas.
 
 \subsection{Ameaças à validade}
 
@@ -446,7 +495,12 @@ generalizados à rede Tor pública.
 
 \paragraph{Validade das conclusões.}
 As comparações descritivas permitem identificar
-diferenças nas condições avaliadas. Contudo,
+diferenças nas condições avaliadas.
+Na classificação sintética, os resultados dependem
+das características dos dados considerados.
+A ausência de uma demonstração de significância
+estatística limita as conclusões comparativas.
+Contudo,
 a ausência de ensaios adversariais comparáveis
 impede estabelecer conclusões quantitativas
 sobre a eficácia das defesas contra N-1.

@@ -1,35 +1,37 @@
-Este trabalho permitiu estudar diferentes ameaças
-ao anonimato em sistemas de comunicação, com
-particular atenção à análise temporal do tráfego
-e às vulnerabilidades das redes de mistura.
+Este trabalho permitiu estudar ameaças ao anonimato
+em sistemas de comunicação através de ambientes
+experimentais controlados com Docker e Shadow.
+A automatização das configurações e a preservação
+dos resultados contribuíram para a reprodutibilidade
+das experiências.
 
-A construção dos ambientes experimentais com Docker
-e Shadow permitiu estudar o funcionamento do Tor
-em condições controladas. A automatização das
-configurações e a preservação dos resultados
-contribuíram para a reprodutibilidade das experiências.
+\paragraph{Resposta às questões de investigação.}
 
-Na comparação das métricas de correlação, verificou-se
-que Spearman apresenta vantagens na análise de
-associações monotónicas não lineares. No entanto,
-os resultados de classificação não demonstraram
-uma superioridade generalizada relativamente
-a Pearson.
+\begin{description}
+    \item[QI1:] As métricas apresentam comportamentos
+    distintos perante diferentes tipos de associação
+    e intensidades de ruído, sem que os resultados
+    sustentem uma superioridade generalizada de
+    Spearman relativamente a Pearson.
 
-Relativamente às estratégias de padding, o modelo
-adaptativo apresentou um compromisso favorável
-entre o tráfego adicional e a redução dos maiores
-intervalos temporais em determinados perfis.
-Contudo, a alteração destes intervalos não demonstra,
-por si só, uma melhoria do anonimato.
+    \item[QI2:] O padding introduz um compromisso
+    entre o custo adicional e a alteração dos padrões
+    temporais. O modelo adaptativo apresentou
+    resultados favoráveis em determinados perfis
+    sintéticos, sem demonstrar diretamente uma
+    melhoria do anonimato.
 
-Nas redes de mistura, a introdução de mensagens
-artificiais permitiu preservar a entrega das
-mensagens legítimas nos ensaios realizados.
-O mecanismo de heartbeats permitiu identificar
-confirmações ausentes ou atrasadas, embora não
-permita distinguir diretamente um ataque de um
-atraso legítimo.
+    \item[QI3:] Nos ensaios realizados, as mensagens
+    artificiais preservaram a entrega das mensagens
+    legítimas, introduzindo custos adicionais de
+    comunicação. A sua eficácia como mecanismo
+    de anonimato não foi demonstrada.
+
+    \item[QI4:] Os heartbeats permitiram identificar
+    confirmações ausentes ou atrasadas dentro das
+    condições experimentais avaliadas, mas não
+    determinar inequivocamente a causa da anomalia.
+\end{description}
 
 As principais limitações do trabalho estão
 relacionadas com a ausência de correspondência

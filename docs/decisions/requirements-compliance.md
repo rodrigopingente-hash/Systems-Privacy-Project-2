@@ -61,7 +61,7 @@ não uma estimativa da classificação académica.
 | L8-06 | Servidor de ataque | C | Implementacao desenvolvida autonomamente; commit 249dfe4 |
 | L8-07 | Evidência ATTACK RESULT | C | Resultado experimental apresentado; logs preservados no commit 4ac33a8 |
 | L8-08 | Documentação de reprodução | P | RUNNING.md e registo experimental disponiveis; documentacao final por rever |
-| L8-09 | Secção do artigo | N | Redação pendente |
+| L8-09 | Secção do artigo | C | Artigo: estudo do cenário N-1 |
 
 ## Project 2 — Part 1: Improved Correlation
 
@@ -77,7 +77,7 @@ não uma estimativa da classificação académica.
 | P1-08 | True Positive Rate | P | TPR calculado em classificacao sintetica; avaliacao Tor pendente |
 | P1-09 | False Positive Rate | P | FPR calculado em classificacao sintetica; avaliacao Tor pendente |
 | P1-10 | Melhoria experimental demonstrada | P | Robustez e classificacao sintetica avaliadas; superioridade geral nao demonstrada |
-| P1-11 | Fundamentação bibliográfica | P | Bibliografia por consolidar |
+| P1-11 | Fundamentação bibliográfica | C | Fundamentação de Spearman e bibliografia |
 
 ## Project 2 — Part 2: Padding
 
@@ -105,15 +105,15 @@ não uma estimativa da classificação académica.
 | P3-02 | Integração Dummy Messages | C | integrated-dummy.json |
 | P3-03 | Modelo Heartbeat | C | n1-defenses/src/heartbeat_model.py |
 | P3-04 | Integração Heartbeat | P | HeartbeatObserver integrado com threshold 5; entrega normal validada |
-| P3-05 | Mensagens de loop periódicas | P | Agendamento periodico validado com relogio simulado; emissor autonomo pendente |
+| P3-05 | Mensagens de loop periódicas | P | Serviço autónomo validado em TCP local, com 12 emissões em três cenários; integração completa no mix não demonstrada. [Evidência](../../results/metrics/n1-defenses/heartbeat-service-tcp.json) |
 | P3-06 | Preservação do proxy | C | Componentes originais reutilizados |
 | P3-07 | Preservação do servidor de ataque | N | Não demonstrado |
 | P3-08 | Indistinguibilidade das mensagens | N | Mensagens artificiais identificáveis |
 | P3-09 | Resposta perante deteção | P | Alertas de indisponibilidade e registo de entregas tardias implementados |
 | P3-10 | Overhead | C | Resultados quantitativos disponíveis |
-| P3-11 | Latência adicional | P | Latencia integrada de 130.08 ms; overhead temporal comparativo por medir |
-| P3-12 | Tempo de deteção | P | 30 experiencias TCP; detecao media proxima de 1005 ms com timeout de 1 s |
-| P3-13 | Falsos alarmes | P | Modelo sintetico e experiencias TCP; avaliacao integrada limitada |
+| P3-11 | Latência adicional | P | Avaliação comparativa de latência aplicacional em 20 ensaios TCP locais, dez por condição; sem avaliação do proxy nem demonstração de eficácia de segurança. [Evidência](../../results/metrics/n1-defenses/e2e-latency.json) |
+| P3-12 | Tempo de deteção | P | Deteção de ausência e atraso quantificada em TCP local; validação separada do mix e sem demonstração de mitigação do ataque. [Evidência](../../results/metrics/n1-defenses/heartbeat-service-tcp.json) |
+| P3-13 | Falsos alarmes | P | Ausência de alertas nas quatro emissões do cenário normal; resultado limitado à amostra experimental e sem validação integral no mix. [Evidência](../../results/metrics/n1-defenses/heartbeat-service-tcp.json) |
 | P3-14 | Eficácia comparativa | N | Comparacao funcional consolidada; eficacia de seguranca nao demonstrada |
 | P3-15 | Logs de ataque falhado ou detetado | N | Evidência em falta |
 
@@ -125,12 +125,12 @@ não uma estimativa da classificação académica.
 | L9-02 | ACM sigconf | C | report/main.tex |
 | L9-03 | ACM-Reference-Format | C | report/main.tex |
 | L9-04 | Estrutura do artigo | C | report/sections |
-| L9-05 | Bibliografia completa | P | Consolidação pendente |
-| L9-06 | Redação científica | N | Pendente |
-| L9-07 | Limite de páginas | V | Verificar PDF final |
-| L9-08 | Formatação original ACM | P | Rever PDF final |
+| L9-05 | Bibliografia completa | P | Onze referências; duas ressalvas BibTeX |
+| L9-06 | Redação científica | C | Artigo integralmente redigido e compilado |
+| L9-07 | Limite de páginas | C | 8 páginas; limite oficial exclui referências |
+| L9-08 | Formatação original ACM | P | ACM sigconf; personalizações de autoria e equilíbrio |
 | L9-09 | Configuração de copyright | C | report/main.tex |
-| L9-10 | Identificação dos autores | N | Informação por completar |
+| L9-10 | Identificação dos autores | C | Autor, número de aluno e instituição identificados |
 
 ## Critérios de encerramento
 
@@ -147,7 +147,7 @@ da auditoria e não uma transcrição literal do enunciado.
 
 ## Estado de referência
 
-Auditoria atualizada sobre o commit 249dfe4.
+Auditoria M11 sobre o commit ea2942e e alterações locais.
 
 A matriz deve ser atualizada após cada correção,
 preservando a distinção entre implementação,
@@ -157,10 +157,10 @@ validação funcional e eficácia experimental.
 
 | Estado | Quantidade |
 |---|---:|
-| Cumprido | 51 |
-| Parcial | 19 |
-| Nao demonstrado | 11 |
-| Por verificar | 1 |
+| Cumprido | 56 |
+| Parcial | 18 |
+| Nao demonstrado | 8 |
+| Por verificar | 0 |
 | Total | 82 |
 
 A contagem nao representa uma classificacao academica.

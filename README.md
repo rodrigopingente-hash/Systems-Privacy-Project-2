@@ -26,7 +26,18 @@ através de experiências controladas e reproduzíveis.
 
 ## Estado do projeto
 
-Rede Tor experimental implementada e validada, incluindo a reconstrução automatizada de uma segunda instância.
+O projeto encontra-se em fase de validação final.
+
+A infraestrutura experimental, os modelos de análise,
+os mecanismos defensivos e o artigo científico foram
+desenvolvidos e avaliados com diferentes níveis de validação.
+
+A auditoria de conformidade distingue implementação,
+validação funcional e eficácia experimental.
+
+Consultar a [matriz de conformidade](docs/decisions/requirements-compliance.md)
+e a [matriz de evidência do artigo](docs/decisions/article-evidence-matrix.md)
+para identificar os resultados demonstrados e as limitações.
 
 ## Ambiente de desenvolvimento
 
@@ -74,7 +85,7 @@ para os resultados, limitações e localização dos dados.
 | Adaptive Padding | Modelo simplificado avaliado |
 | Dummy Messages | Validação funcional |
 | Heartbeat | Validação autónoma e integração pontual |
-| Artigo científico | Em preparação |
+| Artigo científico | Redigido e compilado; em revisão final |
 
 ### Correlação temporal
 
@@ -160,10 +171,22 @@ no mix permanece parcialmente demonstrada.
 
 ## Documentação complementar
 
+- [Ambientes experimentais](docs/environment/README.md)
+
+- [Componente de correlação](correlation/README.md)
+- [Estratégias de padding](padding/README.md)
+- [Mecanismos defensivos](n1-defenses/README.md)
+- [Matriz de conformidade](docs/decisions/requirements-compliance.md)
+- [Matriz de evidência científica](docs/decisions/article-evidence-matrix.md)
+- [Índice de evidências](docs/decisions/final-evidence-index.md)
+- [Limitações experimentais](docs/decisions/experimental-gaps.md)
+
 - [Instruções da rede Tor](tor-testnet/README.md)
 - [Experiência Tornettools](shadow/experiments/04-tornet-1percent/README.md)
 - [Instruções funcionais locais](n1-attack/RUNNING.md)
-- [Avaliação das defesas](experiments/n1-defenses/final-assessment.md)
+- [Avaliação consolidada das defesas](experiments/n1-defenses/consolidated-evidence.md)
+- [Avaliação histórica das defesas](experiments/n1-defenses/final-assessment.md)
+- [Avaliação da estabilidade do padding](experiments/padding/stability-assessment.md)
 - [Avaliação de latência](experiments/n1-defenses/e2e-latency.md)
 - [Artigo científico](report/README.md)
 
@@ -182,3 +205,15 @@ das ferramentas utilizadas.
 
 As experiências destinam-se exclusivamente
 a ambientes privados, locais e autorizados.
+
+## Síntese final das auditorias
+
+A síntese consolida a revisão documental, o estado
+da conformidade dos requisitos e as limitações
+científicas identificadas.
+
+- [Consultar a síntese final das auditorias](docs/decisions/final-audit-summary.md)
+
+O encerramento documental não implica a demonstração
+integral da eficácia de segurança nem a reprodução
+independente de todas as experiências.

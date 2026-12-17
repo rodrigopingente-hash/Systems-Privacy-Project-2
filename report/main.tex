@@ -1,6 +1,27 @@
-\documentclass[sigconf]{acmart}
+\documentclass[sigconf,nonacm]{acmart}
 
 \usepackage[portuguese]{babel}
+
+% Personalizacao do bloco de autoria para entrega academica.
+\makeatletter
+
+% Desativar o equilibrio automatico das colunas.
+\@ACM@balancefalse
+
+
+\patchcmd{\@typeset@author@bx}
+    {\centering}
+    {\raggedright}
+    {}
+    {\PackageError{report}{Author alignment patch failed}{}}
+
+\patchcmd{\@mkauthors@iii}
+    {\centering\hspace*{-1em}}
+    {\raggedright\noindent}
+    {}
+    {\PackageError{report}{Author block patch failed}{}}
+
+\makeatother
 
 \settopmatter{printacmref=false}
 \setcopyright{none}
@@ -9,11 +30,15 @@
 \title{Ameaças ao Anonimato em Sistemas de Comunicação:
 Análise Experimental e Mecanismos de Defesa}
 
-\author{Autor a confirmar}
+\author{Rodrigo Simões}
 \affiliation{
-    \institution{Universidade Autónoma de Lisboa}
+    \position{Número de aluno: 77481}
+    \institution{NOVA FCT -- Faculdade de Ciências e Tecnologia}
+    \department{Universidade NOVA de Lisboa}
+    \city{Caparica}
     \country{Portugal}
 }
+\renewcommand{\shortauthors}{Rodrigo Simões}
 
 \begin{document}
 
@@ -22,9 +47,16 @@ Análise Experimental e Mecanismos de Defesa}
 \end{abstract}
 
 \keywords{Anonimato, Tor, correlação temporal,
-padding, mix networks, heartbeat}
+padding, redes de mistura, heartbeats}
+
+\ccsdesc[500]{Security and privacy~Privacy protections}
+\ccsdesc[300]{Security and privacy~Network security}
 
 \maketitle
+
+% Identificacao explicita do autor nos metadados PDF.
+\hypersetup{pdfauthor={Rodrigo Simões}}
+\pdfinfo{/Author <FEFF0052006F0064007200690067006F002000530069006D00F500650073>}
 
 \section{Introdução}
 \input{sections/01-introduction}
